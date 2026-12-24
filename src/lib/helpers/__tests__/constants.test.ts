@@ -1,7 +1,6 @@
 import { describe, it, expect, beforeEach, afterEach, vi } from 'vitest';
 import {
 	searchContent,
-	getSlugFromModuleId,
 	loadSearchIndex,
 	resetSearchIndexCache,
 	type SearchableItem,
@@ -40,7 +39,8 @@ const mockSearchIndex: SearchableItem[] = [
 		title: 'Módulo de {{BRAND_NAME}}',
 		href: '/user-guide/brand',
 		type: 'Sistema {{BRAND_NAME}}',
-		content: 'Plataforma oficial disponible para consulta en {{SYSTEM_URL}} para todos los usuarios.',
+		content:
+			'Plataforma oficial disponible para consulta en {{SYSTEM_URL}} para todos los usuarios.',
 	},
 ];
 
@@ -271,27 +271,74 @@ describe('searchContent', () => {
 	});
 });
 
-describe('getSlugFromModuleId', () => {
-	it('procesa identificadores de módulos normales', () => {
-		expect(getSlugFromModuleId('21-Crear-Usuarios.md')).toBe('crear-usuarios');
-		expect(getSlugFromModuleId('modulo-simple.md')).toBe('modulo-simple');
+describe('searchContent con el índice por secciones', () => {
+	const secciones: SearchableItem[] = [
+		{
+			slug: 'arqueos-de-caja',
+			ancla: 'cerrar-la-caja',
+			title: 'Arqueos de Caja › Cerrar la caja',
+			type: 'Finanzas',
+			content: 'Contá la plata y tocá Cerrar Arqueo.',
+		},
+		{
+			slug: 'arqueos-de-caja',
+			ancla: 'abrir-la-caja',
+			title: 'Arqueos de Caja › Abrir la caja',
+			type: 'Finanzas',
+			content: 'Poné el importe inicial.',
+		},
+		{
+			slug: 'arqueos-de-caja',
+			ancla: 'reabrir',
+			title: 'Arqueos de Caja › Reabrir',
+			type: 'Finanzas',
+			content: 'Reabrí la caja para corregirla.',
+		},
+		{
+			slug: 'arca-y-facturacion',
+			ancla: '',
+			title: 'ARCA y facturación',
+			type: 'Configuración',
+			content: 'Para emitir facturas electrónicas.',
+		},
+	] as SearchableItem[];
+
+	beforeEach(() => {
+		resetSearchIndexCache();
+		vi.spyOn(globalThis, 'fetch').mockResolvedValue({
+			ok: true,
+			json: async () => secciones,
+		} as Response);
 	});
 
-	it('maneja cadenas vacías', () => {
-		expect(getSlugFromModuleId('')).toBe('');
+	afterEach(() => {
+		vi.restoreAllMocks();
+		resetSearchIndexCache();
 	});
 
-	it('procesa identificadores con tildes', () => {
-		expect(getSlugFromModuleId('32-Salón.md')).toBe('salon');
-		expect(getSlugFromModuleId('37-ARCA-y-Facturación.md')).toBe('arca-y-facturacion');
-		expect(getSlugFromModuleId('52-Buchón-Bot.md')).toBe('buchon-bot');
-		expect(getSlugFromModuleId('Menú-de-Configuración.md')).toBe('menu-de-configuracion');
+	it('encuentra con o sin acentos', async () => {
+		const [sin, con] = [await searchContent('facturacion'), await searchContent('facturación')];
+		expect(sin[0].href).toBe('/user-guide/arca-y-facturacion');
+		expect(con).toEqual(sin);
 	});
 
-	it('procesa identificadores con símbolos y caracteres especiales', () => {
-		expect(getSlugFromModuleId('40-Redes & Conectividad (v2.0)!.md')).toBe('redes-conectividad-v20');
-		expect(getSlugFromModuleId('!@#$%^&*()')).toBe('');
-		expect(getSlugFromModuleId('---archivo---con---guiones---.md')).toBe('archivo-con-guiones');
+	it('lleva a la sección exacta e ignora las palabras que no dicen nada', async () => {
+		const results = await searchContent('¿cómo hago para cerrar la caja?');
+		expect(results[0].href).toBe('/user-guide/arqueos-de-caja#cerrar-la-caja');
+	});
+
+	it('encuentra el singular cuando se busca en plural', async () => {
+		const results = await searchContent('importes iniciales');
+		expect(results[0].href).toBe('/user-guide/arqueos-de-caja#abrir-la-caja');
+	});
+
+	it('entiende otras formas de decir lo mismo', async () => {
+		const results = await searchContent('como cierro la caja');
+		expect(results[0].href).toBe('/user-guide/arqueos-de-caja#cerrar-la-caja');
+	});
+
+	it('muestra como máximo dos secciones de la misma página', async () => {
+		expect(await searchContent('caja')).toHaveLength(2);
 	});
 });
 
@@ -312,12 +359,12 @@ describe('loadSearchIndex', () => {
 		} as Response);
 
 		const firstCall = await loadSearchIndex();
-		expect(firstCall).toEqual(mockSearchIndex);
+		expect(firstCall.map((s) => s.item)).toEqual(mockSearchIndex);
 		expect(fetchSpy).toHaveBeenCalledTimes(1);
 
 		// Segunda llamada debe usar caché sin llamar a fetch de nuevo
 		const secondCall = await loadSearchIndex();
-		expect(secondCall).toEqual(mockSearchIndex);
+		expect(secondCall).toBe(firstCall);
 		expect(fetchSpy).toHaveBeenCalledTimes(1);
 	});
 

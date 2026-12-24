@@ -14,9 +14,11 @@ const config = {
 			strict: false, // Permitir rutas dinámicas no prerenderizadas
 		}),
 		prerender: {
-			handleHttpError: 'warn',
+			// Un enlace, un ancla o una imagen que no existe corta el build: no se publica roto
+			handleHttpError: 'fail',
+			handleMissingId: 'fail',
 			// Las rutas /api/llm/* se generan dinámicamente via entries() en +server.ts
-			// Las rutas /user-guide/[slug] se generan via entries() en +page.server.js
+			// Las rutas /user-guide/[slug] se generan via entries() en +page.server.ts
 			// '*' cubre todas las rutas estáticas descubiertas por el crawler
 			entries: ['*'],
 		},

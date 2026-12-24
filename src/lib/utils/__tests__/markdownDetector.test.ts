@@ -23,16 +23,14 @@ describe('markdownDetector', () => {
 				category: 'Comenzamos',
 				order: 10,
 			});
+			expect(categorizeByFolder('/routes/user-guide/Manual-Usuario/20-Ventas/21-Salon.md')).toEqual(
+				{
+					category: 'Ventas',
+					order: 20,
+				},
+			);
 			expect(
-				categorizeByFolder('/routes/user-guide/Manual-Usuario/20-Ventas/21-Salon.md'),
-			).toEqual({
-				category: 'Ventas',
-				order: 20,
-			});
-			expect(
-				categorizeByFolder(
-					'/routes/user-guide/Manual-Usuario/110-Configuracion/111-Info.md',
-				),
+				categorizeByFolder('/routes/user-guide/Manual-Usuario/110-Configuracion/111-Info.md'),
 			).toEqual({
 				category: 'Configuracion',
 				order: 110,
@@ -45,9 +43,7 @@ describe('markdownDetector', () => {
 				category: 'Biblioteca de Drivers',
 				order: 140,
 			});
-			expect(
-				categorizeByFolder('/routes/user-guide/Manual-Usuario/150-Extra/151-FAQ.md'),
-			).toEqual({
+			expect(categorizeByFolder('/routes/user-guide/Manual-Usuario/150-Extra/151-FAQ.md')).toEqual({
 				category: 'Extra',
 				order: 150,
 			});
@@ -70,9 +66,7 @@ describe('markdownDetector', () => {
 		it('maneja rutas con tildes, caracteres especiales y símbolos', () => {
 			// Tildes en la carpeta y en el archivo
 			expect(
-				categorizeByFolder(
-					'/Manual-Usuario/110-Configuración-Avanzada/112-ARCA-y-Facturación.md',
-				),
+				categorizeByFolder('/Manual-Usuario/110-Configuración-Avanzada/112-ARCA-y-Facturación.md'),
 			).toEqual({
 				category: 'Configuración Avanzada',
 				order: 110,
@@ -80,9 +74,7 @@ describe('markdownDetector', () => {
 
 			// Símbolos, espacios y caracteres especiales
 			expect(
-				categorizeByFolder(
-					'/Manual-Usuario/140-Drivers-(POS-&-Redes-v2.0)-#1/driver.md',
-				),
+				categorizeByFolder('/Manual-Usuario/140-Drivers-(POS-&-Redes-v2.0)-#1/driver.md'),
 			).toEqual({
 				category: 'Drivers (POS & Redes v2.0) #1',
 				order: 140,
@@ -244,9 +236,9 @@ describe('markdownDetector', () => {
 			expect(markdownFiles['iniciar-sesion']).toBeDefined();
 			expect(markdownFiles['iniciar-sesion'].fileName).toContain('sesión');
 
-			// '152-Buchón-Bot.md' debe tener slug 'buchon-bot'
-			expect(markdownFiles['buchon-bot']).toBeDefined();
-			expect(markdownFiles['buchon-bot'].fileName).toContain('Buchón');
+			// '13-Recuperar-contraseña.md' debe tener slug 'recuperar-contrasena'
+			expect(markdownFiles['recuperar-contrasena']).toBeDefined();
+			expect(markdownFiles['recuperar-contrasena'].fileName).toContain('contraseña');
 		});
 
 		it('remueve el encabezado H1 del contenido almacenado', async () => {
@@ -335,9 +327,7 @@ describe('markdownDetector', () => {
 
 				// Verificar orden de módulos
 				for (let i = 0; i < category.modules.length - 1; i++) {
-					const cmp = category.modules[i].fileName.localeCompare(
-						category.modules[i + 1].fileName,
-					);
+					const cmp = category.modules[i].fileName.localeCompare(category.modules[i + 1].fileName);
 					expect(cmp).toBeLessThanOrEqual(0);
 				}
 

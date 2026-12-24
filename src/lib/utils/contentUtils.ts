@@ -21,38 +21,8 @@ export function fileNameToSlug(fileName: string): string {
 }
 
 /**
- * Agrega botones de "copiar enlace" a los headers del HTML renderizado.
- * Busca patterns como: <h2>Título</h2><div id="ancla"></div>
- */
-export function addLinkIconsToHeaders(html: string): string {
-	const headerWithIdRegex =
-		/<(h[1-6])>([^<>]*(?:<[^>]+>[^<>]*<\/[^>]+>)*[^<>]*)<\/(h[1-6])>\s*<div id="([^"]+)"><\/div>/g;
-
-	return html.replace(
-		headerWithIdRegex,
-		(_match, headerTag, titleContent, _closingTag, idValue) => {
-			return `<${headerTag} class="relative">
-                ${titleContent}
-                <button 
-                    class="ml-1.5 text-gray-400 hover:text-blue-500 hover:bg-gray-100 focus:text-blue-500 focus:bg-gray-100 focus:outline-none transition-all duration-200 text-sm align-middle px-1 py-0.5 rounded"
-                    data-copy-section="${idValue}"
-                    title="Copiar enlace a esta sección"
-                    aria-label="Copiar enlace a esta sección"
-                >
-                    🔗
-                </button>
-            </${headerTag}>
-            <div id="${idValue}"></div>`;
-		},
-	);
-}
-
-/**
- * Resalta un término de búsqueda en el HTML renderizado.
+ * Resalta un término de búsqueda en el texto del HTML (nunca dentro de una etiqueta).
  * Limita a maxMatches ocurrencias para evitar sobrecarga visual.
- *
- * NOTA: esta implementación es simple y puede resaltar dentro de atributos HTML.
- * Para un sitio de documentación con contenido controlado esto es aceptable.
  */
 export function highlightTextInHtml(
 	html: string,
@@ -62,16 +32,13 @@ export function highlightTextInHtml(
 	if (!searchTerm || !html) return html;
 
 	const escapedTerm = searchTerm.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-	const regex = new RegExp(`(${escapedTerm})`, 'gi');
-
+	const regex = new RegExp(`<[^>]*>|(${escapedTerm})`, 'gi');
 	let matchCount = 0;
 
-	return html.replace(regex, (match) => {
-		if (matchCount >= maxMatches) {
-			return match;
-		}
+	return html.replace(regex, (match, termino) => {
+		if (!termino || matchCount >= maxMatches) return match;
 		matchCount++;
-		return `<span class="bg-gray-200 dark:bg-gray-600 text-gray-900 dark:text-gray-100 px-1 py-0.5 rounded-sm font-medium border-b border-gray-400 dark:border-gray-400">${match}</span>`;
+		return `<mark>${match}</mark>`;
 	});
 }
 

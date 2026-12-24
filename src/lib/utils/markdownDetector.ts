@@ -77,7 +77,11 @@ export function generateSEO(
 		.replace(/^#.+$/m, '')
 		.trim();
 
-	const firstParagraph = cleanContent.split('\n\n')[0] || '';
+	const firstParagraph =
+		cleanContent
+			.split(/\r?\n\r?\n/)
+			.find((bloque) => !/^\s*(>|---|#|!\[|\|)/.test(bloque))
+			?.replace(/\[([^\]]+)\]\([^)]+\)/g, '$1') || '';
 	const description =
 		firstParagraph.length > 160
 			? firstParagraph.substring(0, 157) + '...'

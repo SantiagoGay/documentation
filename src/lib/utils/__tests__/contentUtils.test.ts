@@ -99,15 +99,21 @@ describe('cleanMarkdownContent', () => {
 describe('highlightTextInHtml', () => {
 	it('resalta término en HTML', () => {
 		const result = highlightTextInHtml('<p>Hola mundo</p>', 'mundo');
-		expect(result).toContain('<span');
-		expect(result).toContain('mundo');
+		expect(result).toBe('<p>Hola <mark>mundo</mark></p>');
+	});
+
+	it('no toca los atributos ni las etiquetas', () => {
+		const html = '<a href="/user-guide/caja">Cerrar la caja</a>';
+		expect(highlightTextInHtml(html, 'caja')).toBe(
+			'<a href="/user-guide/caja">Cerrar la <mark>caja</mark></a>',
+		);
 	});
 
 	it('respeta maxMatches', () => {
 		const html = '<p>a a a a a a a a</p>';
 		const result = highlightTextInHtml(html, 'a', 2);
-		const spans = result.match(/<span/g) || [];
-		expect(spans.length).toBe(2);
+		const marcas = result.match(/<mark>/g) || [];
+		expect(marcas.length).toBe(2);
 	});
 
 	it('devuelve input sin cambios si searchTerm vacío', () => {

@@ -2,8 +2,7 @@
  * Funciones puras compartidas entre scripts de build Node.js.
  * 
  * REGLA: toda lógica de transformación de texto, slugs y detección de archivos
- * vive aquí. Los scripts de generación (generate-ai-files, generate-seo-files,
- * generate-search-index) IMPORTAN de este módulo. Nunca duplicar.
+ * vive aquí. Los scripts de generación (generate-ai-files, generate-seo-files) IMPORTAN de este módulo. Nunca duplicar.
  *
  * La versión equivalente para código SvelteKit está en src/lib/utils/contentUtils.ts.
  * Si se modifica la lógica de slug aquí, DEBE replicarse allá (y viceversa).
@@ -137,9 +136,13 @@ export function stripHtml(text) {
 		.replace(/<[^>]*>/g, '');
 }
 
+/** Rótulo de cada aviso `> [!OJO]`. Los mismos que en src/lib/server/renderManual.ts */
+const AVISOS = { DONDE: 'Dónde', LISTO: 'Quedó bien si', OJO: 'Ojo', DATO: 'Dato' };
+
 /** Elimina sintaxis Markdown preservando el texto plano */
 export function stripMarkdown(text) {
 	return text
+		.replace(/^>\s*\[!([A-Z]+)\]\s*/gm, (_match, tipo) => `${AVISOS[tipo]}: `)
 		.replace(/^#{1,6}\s+(.+)$/gm, '$1')
 		.replace(/\*\*([^*]+)\*\*/g, '$1')
 		.replace(/\*([^*]+)\*/g, '$1')
