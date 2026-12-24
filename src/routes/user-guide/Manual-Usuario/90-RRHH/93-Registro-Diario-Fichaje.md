@@ -1,46 +1,44 @@
-# Registro Diario de Fichaje
+# Registro Diario
 
-> **¿Dónde está en el sistema?:** Menú principal → **RRHH** → **General** → **Registro Diario**  
-> **¿Quién lo usa?:** Recursos Humanos y Encargados  
+Las entradas y salidas de un día, con sus horas. Acá se corrige lo que quedó mal marcado.
 
----
+> [!DONDE] RRHH › **Registro Diario**
 
-## 🎯 ¿Qué es y para qué sirve esta pantalla?
+Hace falta el permiso para editar fichadas. El dueño y el encargado ya lo tienen.
 
-Muestra el historial detallado de marcas de entrada y salida registradas en una fecha específica:
+## Buscar un día
 
-1. **Auditoría de marcaciones:** Hora de entrada, hora de salida, descansos/pausas y foto capturada en el fichador.
-2. **Correcciones manuales:** Permite ajustar un horario si hubo un error o falta de marcas.
+Usá las flechas con la fecha para ir para atrás o adelante. **Ir a hoy** te trae de vuelta.
 
----
+Podés filtrar por empleado, departamento o turno y tocar **Filtrar**.
 
-## 🔑 Requisitos para empezar a usarlo
+## Corregir una hora
 
-- Tener el permiso de **Auditoría y Edición de Fichajes Diarios** configurado en [Permisos por Rol](/user-guide/permisos-por-rol).
+1. Tocá el lápiz al lado de la hora.
+2. Cambiá la fecha y la hora.
+3. Tocá **Guardar**.
 
----
+> [!LISTO] la columna **Horas** muestra el total nuevo.
 
-## 🎨 Botones y Filtros: ¿Qué es cada cosa?
+## Completar una salida que falta
 
-| Botón / Filtro | ¿Dónde está? | ¿Qué hace al tocarlo? |
+1. Buscá la fila que dice **Pendiente** en **Egreso**.
+2. Tocá el **+** que está al lado.
+3. Poné la hora en que se fue.
+4. Tocá **Fichar**.
+
+> [!OJO] Una entrada sin salida suma cero horas. Arriba de la lista dice cuántas quedaron **sin egreso**: tiene que ser ninguna antes de pagar.
+
+## Cargar un día que nadie marcó
+
+1. Tocá **Fichar**, arriba.
+2. Elegí el empleado, la hora e **Ingreso**.
+3. Tocá **Fichar**.
+4. Completá después la salida, como arriba.
+
+## Si algo no da
+
+| Qué ves | Por qué pasa | Qué hacer |
 |---|---|---|
-| 📅 **Filtro Fecha** | Encabezado | Cambia el día visualizado. |
-| ✏️ **Editar Fichaje** | Al lado de la marca | Permite modificar la hora de entrada o salida. |
-
----
-
-## 📑 Guía Paso a Paso: ¿Cómo se usa?
-
-### Paso 1: Corregir un fichaje omitido
-1. Buscá al empleado en la fecha elegida.
-2. Tocá **Editar Fichaje**.
-3. Ingresá la hora correcta de salida.
-4. Tocá **Guardar**.
-
----
-
-## ⚠️ ¿Qué hacer si algo no sale bien? (Problemas Comunes)
-
-| ¿Qué te pasa? | ¿Por qué puede ser? | ¿Cómo se soluciona? |
-|---|---|---|
-| La foto de la marcación no coincide con el empleado. | Se usó el PIN de otro compañero. | Corregí la marcación y recordá al personal la confidencialidad del PIN. |
+| Marcó salida en vez de entrada | Se equivocó de botón | Antes de cargar la otra marca, tocá las dos flechas al lado de la hora |
+| La misma entrada está dos veces | Fichó de nuevo | Borrá la que sobra con el tacho |

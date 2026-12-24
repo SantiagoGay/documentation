@@ -1,42 +1,48 @@
-# Configuración de Inteligencia Artificial
+# Inteligencia Artificial
 
-> **¿Dónde está en el sistema?:** Menú principal → **Configuración** → **Sistema** → **Inteligencia Artificial**  
-> **¿Quién lo usa?:** Administradores  
+Encendé el asistente, la lectura de facturas con foto y las demás funciones de IA. Tiene costo por uso.
 
----
+> [!DONDE] Configuración › Configuración general › **Inteligencia Artificial**.
 
-## 🎯 ¿Qué es y para qué sirve esta pantalla?
+## Encender la IA
 
-Permite activar las funciones avanzadas asistidas por IA dentro de PaxaPOS:
+1. En **Activación y consumo**, leé **Cuánto cuesta**.
+2. Leé los términos y tildá **Leí y acepto los términos…**.
+3. Tocá **ENCENDER IA**.
+4. Esperá unos minutos y recargá la pantalla.
 
-1. **Funciones asistidas:** Asistente Buchón Bot, sugerencias automáticas de compras de stock, lectura OCR de facturas y análisis predictivo de ventas.
+> [!LISTO] el recuadro dice **IA ENCENDIDA**.
 
----
+> [!OJO] Pagás lo que usás, y se suma a tu liquidación mensual. Apagada, no se cobra nada.
 
-## 🔑 Requisitos para empezar a usarlo
+## Poner un tope de gasto
 
-- Tener el permiso de **Configuración de Funciones Asistidas por IA** configurado en [Permisos por Rol](/user-guide/permisos-por-rol).
+1. Tocá **Configurar el tope**.
+2. Cargá el tope mensual.
+3. Elegí si al llegar te avisa o se apaga.
 
----
+Lo puede hacer el dueño o el encargado de la cuenta.
 
-## 🎨 Botones y Pantallas: ¿Qué es cada cosa?
+## Darle personalidad al asistente
 
-| Botón / Campo | ¿Dónde está? | ¿Qué hace al tocarlo? |
+1. En **Personalidad**, completá **Nombre del asistente** y **Tono de conversación**.
+2. En **Especialidades del local**, escribí un producto por línea: son los que va a recomendar.
+3. Tocá **Guardar los cambios**.
+
+La carta no hace falta cargarla: el asistente ya la lee.
+
+## Evitar que el chat cambie datos
+
+Tildá **El chat solo consulta**. Responde preguntas, pero no carga ni modifica nada.
+
+## Apagar la IA
+
+Tocá **Apagar IA**. Lo que ya usaste se cobra igual.
+
+## Si algo no da
+
+| Qué ves | Por qué pasa | Qué hacer |
 |---|---|---|
-| 🤖 **Activar IA** | En la pantalla principal | Habilita el procesamiento inteligente en el sistema. |
-
----
-
-## 📑 Guía Paso a Paso: ¿Cómo se usa?
-
-### Paso 1: Activar las capacidades de IA
-1. Activá los servicios deseados (ej: *OCR de Facturas* y *Sugerencias de Stock*).
-2. Tocá **Guardar**.
-
----
-
-## ⚠️ ¿Qué hacer si algo no sale bien? (Problemas Comunes)
-
-| ¿Qué te pasa? | ¿Por qué puede ser? | ¿Cómo se soluciona? |
-|---|---|---|
-| El asistente no responde. | Conexión a internet interrumpida o credenciales de la API. | Verificá el estado de la conexión a internet. |
+| **Activando la IA…** | Se está preparando | Esperá unos minutos y recargá |
+| **No se pudo activar la IA** | Falló la preparación | Escribile a soporte. No se cobra nada |
+| **IA no configurada** | Falta la clave de IA | Escribile a soporte |

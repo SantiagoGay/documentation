@@ -1,38 +1,35 @@
 # Sam4S Giant - 100
 
-En el [siguiente enlace](http://www.sam4s.com/eng/asp/products_detail.asp?seq=41) podrás descargar el driver (controlador) de la impresora de comandas marca Sam4s modelo Giant - 100:
+Cómo instalar en Windows la comandera Sam4s Giant - 100 conectada por USB.
 
-Una vez allí, en el apartado 'Downloads' seleccionar la descarga del siguiente archivo:
+> [!DONDE] En la PC con Windows donde está enchufada la impresora.
 
-![Imagen: Sección Downloads](images/sam4s/1-web.webp)
+> [!DATO] Si está conectada por cable de red, no instales nada: cargala por su IP en [Impresoras](/user-guide/impresoras).
 
-Para instalar la impresora en la computadora hay que seguir estos pasos:
+## Bajar el driver
 
-![Imagen: Instrucciones generales](images/sam4s/2-home-instalador.webp)
+1. Abrí la [página de la Giant - 100](http://www.sam4s.com/eng/asp/products_detail.asp?seq=41).
+2. En **Download**, bajá el primero de la lista, el de Windows.
 
-✅ Paso 1: Abrir el instalador
-Abrir el archivo 'Sam4s Printer Installer'.
+![Página de Sam4s con la solapa Download y el primer driver señalado](images/sam4s/1-web.webp)
 
-✅ Paso 2: Seleccionar modelo
-Seleccionar el modelo 'Giant - 100'.
+## Instalarla
 
-![Imagen: Seleccionar modelo](images/sam4s/3-conector.webp)
+1. Abrí **Sam4s Printer Installer**.
+2. Elegí el modelo **GIANT-100** y tocá **Next**.
 
-Presionar 'Next'.
+   ![Instalador con el modelo GIANT-100 elegido en la lista](images/sam4s/2-home-instalador.webp)
 
-✅ Paso 3: Configurar conexión
-Seleccionar la conexión 'USB Connection'.
+3. Elegí **USB Connection** y tocá **Next**.
 
-![Imagen: Seleccionar USB Connection](images/sam4s/4-alert.webp)
+   ![Instalador con la opción USB Connection marcada](images/sam4s/3-conector.webp)
 
-Presionar 'Next'.
+4. Tocá **Aceptar** para confirmar.
 
-✅ Paso 4: Completar instalación
-Hacer clic en 'Aceptar' para comenzar la instalación de la impresora.
+   ![Aviso que pregunta si querés empezar la instalación](images/sam4s/4-alert.webp)
 
-Una vez que finaliza la instalación, reiniciar la impresora para que termine correctamente el proceso.
+5. Apagá la impresora y volvé a prenderla.
 
-![Imagen: Reiniciar impresora](images/sam4s/5-finish.webp)
+   ![Aviso de instalación completa que pide apagar y prender la impresora](images/sam4s/5-finish.webp)
 
-✅ ¡Listo!
-Tu impresora Sam4S Giant - 100 ya está instalada correctamente en tu computadora.
+> [!LISTO] la Giant - 100 aparece en las impresoras de Windows. Ahora [cargala en el sistema](/user-guide/impresoras#agregar-una-impresora) con ese mismo nombre.

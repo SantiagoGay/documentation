@@ -1,51 +1,35 @@
-# Cómo Recuperar la Contraseña
+# Recuperar contraseña
 
-<div id="recuperar-contrasena"></div>
+Si te olvidaste la contraseña, te llega un mail para crear una nueva. No hace falta que intervenga nadie más.
 
-> 🔒 **¿Olvidaste tu contraseña?**  
-> No te preocupes, es súper fácil recuperarla. Seguí estos pasos y en pocos minutos vas a tener acceso de nuevo.
+> [!DONDE] Pantalla de ingreso › **Olvidé la contraseña**
 
-## 📝 **Paso 1: Pedí el cambio de contraseña**
+## Crear una contraseña nueva
 
-1. En la pantalla de login, hacé clic en **"¿Olvidaste tu contraseña?"**
-2. Escribí tu **dirección de email**
-3. Hacé clic en **"Enviar"**
+1. Tocá **Olvidé la contraseña**.
+2. Escribí el **Email** con el que entrás.
+3. Tocá **Enviar Instrucciones**.
+4. Abrí el mail «Contraseña reiniciada» y tocá **Crear nueva contraseña**.
+5. Escribila en **Nueva contraseña** y en **Confirmar**. Mínimo 8 caracteres.
+6. Tocá **Guardar**.
 
-## 📧 **Paso 2: Revisá tu correo**
+> [!LISTO] aparece «Contraseña cambiada» y ya podés entrar con la nueva.
 
-1. **¡MUY IMPORTANTE!** Revisá tu **bandeja de entrada** de emails
-2. **TAMBIÉN** revisá la carpeta de **SPAM/No deseados** (a veces los correos automáticos llegan ahí)
-3. Abrí el email y seguí las instrucciones
+> [!OJO] El enlace sirve unas 12 horas, aunque el mail diga 24. Usalo enseguida.
 
-## 🔑 **Paso 3: Creá tu nueva contraseña**
+## Cambiarla si sabés la actual
 
-1. Hacé clic en el enlace del email para crear una nueva contraseña
-2. Escribí una contraseña nueva y fácil de recordar
-3. Guardá el cambio y volvé a iniciar sesión con tu nueva contraseña
+1. Tocá tu usuario, arriba a la derecha.
+2. Elegí **Editar mi perfil**.
+3. Tocá **Cambia tu password**.
+4. Completá **Contraseña anterior**, **Nueva contraseña** y **Confirmar**.
+5. Tocá **Enviar**.
 
-## 🚨 **¿Problemas comunes?**
+## Si no funciona
 
-### ❌ **¿No te llegó el email?**
-
-**Verificá estos puntos:**
-
-- ✅ ¿Está bien escrito el **email**? (sin espacios extras)
-- ✅ ¿Revisaste la carpeta de **SPAM/No deseados**?
-- ✅ ¿Tenés **conexión a internet**?
-- ✅ Probá **refrescar la página** (tecla F5) e intentar de nuevo
-
-### ❌ **¿El sistema no te acepta?**
-
-**Verificá estos puntos:**
-
-- ✅ ¿Está bien escrito el **usuario**? (sin espacios extras)
-- ✅ ¿Está bien escrita la **contraseña**? (cuidado con mayúsculas/minúsculas)
-- ✅ ¿Tenés **conexión a internet**?
-- ✅ Probá **refrescar la página** (tecla F5)
-
-### 📞 **¿Seguís sin poder entrar?**
-
-- Contactá a tu **administrador del sistema**
-- O escribí al **soporte técnico**
-
----
+| Qué ves | Por qué pasa | Qué hacer |
+|---|---|---|
+| No llega el mail | Puede estar en spam | Buscá «Contraseña reiniciada» en spam |
+| «No se encontró usuario con este mail» | Tu cuenta está con otro mail | Pedile al dueño que mire cuál figura en [Usuarios del Sistema](/user-guide/usuarios-del-sistema) |
+| «Token de restablecimiento de contraseña inválido» | El enlace venció | Pedí otro |
+| Entrás con PIN | El PIN no se recupera | Pedile al dueño o al encargado que te ponga uno nuevo en [Usuarios con PIN](/user-guide/usuarios-con-pin) |

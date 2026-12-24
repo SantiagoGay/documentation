@@ -1,47 +1,39 @@
-# Gestión de Empleados
+# Empleados
 
-> **¿Dónde está en el sistema?:** Menú principal → **RRHH** → **General** → **Empleados**  
-> **¿Quién lo usa?:** Recursos Humanos, Encargados y Administradores  
+La ficha de cada persona que trabaja en el local: datos, horas semanales y turno. De acá salen las horas trabajadas y las llegadas tarde.
 
----
+> [!DONDE] RRHH › **Empleados**
 
-## 🎯 ¿Qué es y para qué sirve esta pantalla?
+Un empleado no entra al sistema ni aparece en las ventas. Para eso se crea aparte un [usuario](/user-guide/usuarios-del-sistema) o un [mozo](/user-guide/mozos).
 
-Es la nómina y legajo digital de los empleados del establecimiento:
+## Cargar un empleado
 
-1. **Legajo de personal:** Nombre, DNI, legajo, fecha de ingreso, departamento, cargo, foto para reconocimiento facial y PIN de fichaje.
-2. **Alta y baja de trabajadores:** Gestión de estado activo o inactivo del personal.
+1. Tocá **Nuevo Empleado**.
+2. Completá **Nombre**, **Apellido** y **DNI**.
+3. En **Horas Semanales**, poné cuántas horas trabaja por semana.
+4. En **Turnos Asignados**, tildá su turno.
+5. Tocá **Registrar**.
 
----
+Lo demás es opcional. **Registrar y Fichar** además le marca la entrada en ese momento.
 
-## 🔑 Requisitos para empezar a usarlo
+> [!LISTO] aparece en la solapa **Activos**, con su turno.
 
-- Tener el permiso de **Administración de Legajos de Personal** configurado en [Permisos por Rol](/user-guide/permisos-por-rol).
+> [!OJO] Sin turno asignado, el sistema no cuenta llegadas tarde ni horas extras. Sin **Horas Semanales**, no calcula la diferencia de horas.
 
----
+## Dar de baja a alguien
 
-## 🎨 Botones y Pantallas: ¿Qué es cada cosa?
+1. Tocá el lápiz del empleado.
+2. En **Situación**, elegí el motivo de la baja.
+3. Tocá **Guardar Cambios**.
 
-| Botón / Campo | ¿Dónde está? | ¿Qué hace al tocarlo? |
+> [!LISTO] pasa a la solapa **Historial (Bajas)**.
+
+No uses el tacho para una baja: así no queda en el historial.
+
+## Si algo no da
+
+| Qué ves | Por qué pasa | Qué hacer |
 |---|---|---|
-| ➕ **Nuevo Empleado** | Esquina superior | Abre el formulario para dar de alta un trabajador. |
-| 📸 **Cargar Foto Facial** | Ficha del empleado | Registra la foto para la app de fichaje por reconocimiento facial. |
-| 🔢 **PIN de Fichaje** | Formulario | Código numérico único de ingreso. |
-
----
-
-## 📑 Guía Paso a Paso: ¿Cómo se usa?
-
-### Paso 1: Registrar un nuevo empleado
-1. Tocá el botón **Nuevo Empleado**.
-2. Ingresá el **Nombre y Apellido**, **DNI** y **Departamento** (ejemplo: *Cocina*).
-3. Asigná su **PIN de Fichaje**.
-4. Tocá **Guardar**.
-
----
-
-## ⚠️ ¿Qué hacer si algo no sale bien? (Problemas Comunes)
-
-| ¿Qué te pasa? | ¿Por qué puede ser? | ¿Cómo se soluciona? |
-|---|---|---|
-| El empleado no puede fichar con su PIN. | El PIN está asignado a otro trabajador o fue tipeado mal. | Verificá el PIN en el legajo del empleado. |
+| «El DNI ya existe en la base de datos» | Ya está cargado, quizá como baja | Buscalo en **Historial (Bajas)** y cambiale la **Situación** |
+| No encontrás a alguien | Está dado de baja | Mirá en **Historial (Bajas)** |
+| No puede fichar | El PIN de la app es del local, no de la persona | Mirá [Datos de Acceso a la App](/user-guide/datos-de-acceso-app) |

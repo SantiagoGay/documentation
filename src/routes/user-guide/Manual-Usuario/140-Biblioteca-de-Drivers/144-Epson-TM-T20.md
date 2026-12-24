@@ -1,43 +1,45 @@
 # Epson TM-T20
 
-En el [siguiente enlace](https://support.epson.net/setupnavi/?PINF=swlist&OSC=WS&LG2=ES&MKN=TM-T20) podrás descargar el driver (controlador) de la impresora de comandas marca Epson modelo TM -T20/T20II/T20III/T20IIIL.
+Cómo instalar en Windows la comandera Epson TM-T20, T20II, T20III o T20IIIL conectada por USB.
 
-✅ Paso 1: Aceptar licencia y descargar
-Una vez allí:
+> [!DONDE] En la PC con Windows donde está enchufada la impresora.
 
-Marcar la casilla 'Aceptar la licencia de software'.
-![Imagen](images/Epson/1-inicio.webp)
+> [!DATO] Si está conectada por cable de red, no instales nada: cargala por su IP en [Impresoras](/user-guide/impresoras).
 
-En el listado buscar 'EPSON Advanced Printer Driver 5 for TM -T20/T20II/T20III/T20IIIL. (Windows)'.
+## Bajar el driver
 
-Hacer clic en 'Descargar'.
+1. Abrí la [página de Epson para la TM-T20](https://support.epson.net/setupnavi/?PINF=swlist&OSC=WS&LG2=ES&MKN=TM-T20).
+2. Tildá **Aceptar la licencia del software**.
 
-✅ Paso 2: Abrir el instalador
-Selecciona el ícono de 'Descargas' en tu navegador y haz clic en ''Mostrar en carpeta' para abrir el archivo del instalador.
-![Imagen](images/Epson/2-descargar.webp)
+   ![Acuerdo de licencia de Epson con la casilla para aceptarlo abajo](images/Epson/1-inicio.webp)
 
-✅ Paso 3: Iniciar instalación
-Abre el instalador, y haz clic en 'Next'.
+3. Buscá **EPSON Advanced Printer Driver 5 for TM-T20/T20II/T20III/T20IIIL (Windows)**.
+4. Tocá **Descargar**.
 
-![Imagen](images/Epson/3-programa.webp)
+## Instalarlo
 
-Haz clic en Agree y luego clic en 'Install'.
+1. Abrí el archivo desde las descargas del navegador y tocá **Next**.
 
-![Imagen](images/Epson/4-install.webp)
+   ![Primera ventana del instalador de Epson](images/Epson/3-programa.webp)
 
-Haz clic en 'Next'.
-![Imagen](images/Epson/5-final.webp)
+2. Marcá **Agree** y tocá **Install**.
 
-✅ Paso 4: Configurar la impresora
-Se abrirá la siguiente ventana de configuración de impresora:
-![Imagen](images/Epson/6-inicio-programa.webp)
+   ![Licencia del instalador con Agree marcado](images/Epson/4-install.webp)
 
-En 'Port Type' haz clic en el desplegable y selecciona 'USB', luego haz clic en 'Set as Default Printer'.
-![Imagen](images/Epson/7-puerto.webp)
+3. Conectá la impresora, prendela y tocá **Next**.
 
-✅ Paso 5: Finalizar configuración
-Haz clic en 'Next'.
-![Imagen](images/Epson/8-final.webp)
+   ![Ventana que avisa que la impresora está lista para registrarse](images/Epson/5-final.webp)
 
-✅ ¡Listo!
-Tu impresora Epson TM-T20/T20II/T20III/T20IIIL ya está instalada correctamente en tu computadora.
+## Elegir el puerto USB
+
+1. En **Port Type**, elegí **USB**.
+2. Tildá **Set as Default Printer**.
+3. Tocá **Save Settings**.
+
+   ![Configuración con USB elegido en Port Type y la impresora como predeterminada](images/Epson/7-puerto.webp)
+
+4. Tocá **Next**.
+
+   ![La impresora figura como Installed y el botón Next queda habilitado](images/Epson/8-final.webp)
+
+> [!LISTO] arriba, la impresora figura como «Installed». Ahora [cargala en el sistema](/user-guide/impresoras#agregar-una-impresora) con ese mismo nombre.

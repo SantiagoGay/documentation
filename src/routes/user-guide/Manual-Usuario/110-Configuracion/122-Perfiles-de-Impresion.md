@@ -1,43 +1,39 @@
 # Perfiles de Impresión
 
-> **¿Dónde está en el sistema?:** Menú principal → **Configuración** → **Impresoras** → **Perfiles de Impresión**  
-> **¿Quién lo usa?:** Administradores  
+Deciden en qué impresora sale la cuenta, la factura y las compras según quién cobra. Te sirven si tenés más de una caja; con una sola alcanza el perfil «Default».
 
----
+> [!DONDE] Configuración › Impresoras › **Perfiles de Impresión**
 
-## 🎯 ¿Qué es y para qué sirve esta pantalla?
+> [!DATO] El perfil no decide dónde sale la comanda de cocina. Eso se elige [en cada producto](/user-guide/agregar-producto).
 
-Permite agrupar impresoras por comportamiento (ejemplo: *Perfil Cocina -> Imprime comanda sin precios; Perfil Caja -> Imprime pré-ticket y factura con precios*):
+## Crear un perfil
 
-1. **Agrupación de comportamiento de salida:** Define el estilo visual y copias para cada tipo de documento.
-
----
-
-## 🔑 Requisitos para empezar a usarlo
-
-- Tener el permiso de **Gestión de Perfiles de Impresión** configurado en [Permisos por Rol](/user-guide/permisos-por-rol).
-
----
-
-## 🎨 Botones y Pantallas: ¿Qué es cada cosa?
-
-| Botón / Campo | ¿Dónde está? | ¿Qué hace al tocarlo? |
-|---|---|---|
-| ➕ **Nuevo Perfil** | Esquina superior | Crea un grupo de reglas de impresión. |
-
----
-
-## 📑 Guía Paso a Paso: ¿Cómo se usa?
-
-### Paso 1: Crear perfil de comanda
 1. Tocá **Nuevo Perfil**.
-2. Escribí el nombre y desmarcá la opción "Mostrar precios".
-3. Tocá **Guardar**.
+2. Escribí el **Nombre del perfil**, por ejemplo «Caja Barra».
+3. En **Servidor de Impresión**, elegí la PC que imprime.
+4. En **Remitos / Comandas**, elegí la impresora de la cuenta.
+5. Si tenés impresora fiscal o cajón, elegilos.
+6. En **Al cerrar o facturar mesa**, elegí qué se imprime.
+7. Tocá **Guardar Perfil**.
 
----
+> [!LISTO] ves «Perfil guardado correctamente.» y el perfil aparece en la lista.
 
-## ⚠️ ¿Qué hacer si algo no sale bien? (Problemas Comunes)
+## Usarlo en esta caja
 
-| ¿Qué te pasa? | ¿Por qué puede ser? | ¿Cómo se soluciona? |
+1. Buscá el perfil en la lista.
+2. Tocá el ícono de persona para que sea el tuyo siempre. Con el de teléfono vale solo en este equipo, hasta que cierres sesión.
+
+> [!LISTO] arriba, **Perfil activo en este terminal** muestra el que elegiste.
+
+## Cambiar el que usan todos
+
+1. Tocá **Poner default** en el perfil.
+
+Se usa cuando nadie eligió otro. Si el mozo de la mesa tiene un perfil propio, gana el del mozo.
+
+## Si algo no da
+
+| Qué ves | Por qué pasa | Qué hacer |
 |---|---|---|
-| La comanda sale con los precios al cliente. | Se usó el perfil de caja en lugar del perfil de cocina. | Asigná el perfil de cocina al sector correspondiente. |
+| La cuenta sale en otra impresora | El mozo o la caja tiene otro perfil | Mirá **Perfil activo en este terminal** y elegí el correcto |
+| «No se puede eliminar el perfil por defecto…» | Es el default | Poné otro como default y después borralo |

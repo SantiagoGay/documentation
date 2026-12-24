@@ -43,16 +43,17 @@ El servidor estará disponible en `http://localhost:5173` (o el puerto disponibl
 ```txt
 src/
 ├── routes/
-│   ├── +layout.svelte          # Layout principal con navegación
-│   ├── +page.svelte            # Página de inicio
-│   ├── api/+page.svelte        # Documentación de API
-│   ├── user-guide/+page.svelte # Manual de usuario
-│   ├── admin-guide/+page.svelte # Guía de administrador
-│   ├── integration/+page.svelte # Guías de integración
-│   ├── sdk/+page.svelte        # SDKs y librerías
-│   └── troubleshooting/+page.svelte # Solución de problemas
-├── app.css                     # Estilos globales
-└── app.html                    # Template HTML base
+│   ├── +page.svelte                    # Índice del manual (igual que /user-guide)
+│   ├── search-index.json/+server.ts    # Índice de búsqueda, una entrada por sección
+│   └── user-guide/
+│       ├── [slug]/                     # Página del manual, armada al compilar
+│       └── Manual-Usuario/             # Los textos: un .md por página
+├── lib/
+│   ├── server/                         # Markdown → HTML, menú, alias y buscador
+│   ├── components/                     # Navegación, barra lateral, índice
+│   └── data/alias.json                 # Direcciones viejas → página actual
+└── app.css
+scripts/                                # Archivos para IA y SEO (corren antes del build)
 ```
 
 ## Funcionalidades
@@ -99,13 +100,47 @@ Se incluyen las siguientes tasks configuradas:
 - **DEV Documentation Site**: Ejecuta el servidor de desarrollo
 - Usa `Ctrl+Shift+P` → `Tasks: Run Task` para ejecutarlas
 
-## Contribuir
+## Escribir una página del manual
 
-1. Las páginas están en `src/routes/`
-2. Cada página es un componente Svelte independiente
-3. Se usa Tailwind CSS para estilos
-4. La navegación se configura en `+layout.svelte`
-5. Los contenidos de búsqueda en `searchableContent` del layout
+Cada archivo `.md` de `src/routes/user-guide/Manual-Usuario/` es una página. La carpeta es la sección
+del menú del sistema, el número ordena y el nombre arma la dirección: `71-Arqueos-de-Caja.md` se
+publica en `/user-guide/arqueos-de-caja`. No hay que tocar código.
+
+```md
+# Arqueos de Caja
+
+Una frase: para qué sirve. Sale en el índice y en el buscador.
+
+> [!DONDE] Finanzas › Caja › **Arqueos de Caja**
+
+## Abrir la caja
+
+1. Tocá **Iniciar nuevo arqueo**.
+2. Escribí el **Importe Inicial**.
+3. Tocá **Abrir Arqueo**.
+
+> [!LISTO] la caja aparece como abierta, con tu nombre.
+
+> [!OJO] Un error caro o que no se puede deshacer.
+
+## Si algo no da
+
+| Qué ves | Por qué pasa | Qué hacer |
+|---|---|---|
+```
+
+- El título es el nombre exacto de la entrada del menú. Cada `##` es una tarea: arma el índice de la
+  página y es un resultado del buscador.
+- Una acción por paso, con la etiqueta del botón en negrita y copiada tal cual de la app.
+- Solo lo que está comprobado en el sistema. Lo dudoso no se escribe.
+- 150 a 300 palabras. Sin emojis. La marca y la dirección van como `{{BRAND_NAME}}` y `{{SYSTEM_URL}}`.
+- Si renombrás o borrás una página, agregá la dirección vieja en `src/lib/data/alias.json`.
+
+El build se corta si hay un enlace, un ancla o una imagen que no existe. Antes de subir:
+
+```bash
+pnpm test && pnpm check && pnpm build
+```
 
 ## Tecnologías
 

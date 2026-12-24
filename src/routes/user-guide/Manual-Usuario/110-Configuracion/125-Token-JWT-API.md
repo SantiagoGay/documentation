@@ -1,43 +1,31 @@
 # Mi Token JWT API
 
-> **¿Dónde está en el sistema?:** Menú principal → **Configuración** → **Acceso/Seguridad** → **Mi Token JWT API**  
-> **¿Quién lo usa?:** Desarrolladores e Integradores  
+Una clave para que otro programa se conecte a tu organización. Si nadie te la pidió, no la necesitás.
 
----
+> [!DONDE] Configuración › Acceso y Seguridad › **Mi Token JWT API**
 
-## 🎯 ¿Qué es y para qué sirve esta pantalla?
+La ven quienes administran usuarios.
 
-Muestra las claves y tokens de acceso JWT requeridos para conectar aplicaciones externas o integraciones personalizadas con la API de PaxaPOS:
+## Generar un token
 
-1. **Generación de credenciales API:** Token de autorización seguro para consultas externas de stock o ventas.
+1. En **Cantidad** y **Unidad**, elegí cuánto dura. El máximo es 1 año.
+2. Tocá **Generar Token**.
+3. Tocá **Copiar token**.
+4. Pegalo en el programa que te lo pidió.
 
----
+> [!LISTO] ves el token con la fecha en **Vence**.
 
-## 🔑 Requisitos para empezar a usarlo
+> [!OJO] El token vale como tu usuario: quien lo tenga puede hacer lo mismo que vos. No lo mandes por chat ni por mail.
 
-- Tener el permiso de **Generación de Tokens de Integración API** configurado en [Permisos por Rol](/user-guide/permisos-por-rol).
+## Anular un token
 
----
+1. Tocá **Ver / revocar mis tokens**.
+2. Tocá **Revocar TODAS las sesiones**.
 
-## 🎨 Botones y Pantallas: ¿Qué es cada cosa?
+Se anulan todos tus tokens y también se cierra tu sesión en todos los dispositivos.
 
-| Botón / Campo | ¿Dónde está? | ¿Qué hace al tocarlo? |
+## Si algo no da
+
+| Qué ves | Por qué pasa | Qué hacer |
 |---|---|---|
-| 🔑 **Generar Token** | Esquina superior | Crea un nuevo token de acceso API. |
-| 📋 **Copiar Token** | Al lado del token | Copia la clave al portapapeles. |
-
----
-
-## 📑 Guía Paso a Paso: ¿Cómo se usa?
-
-### Paso 1: Obtener un token API
-1. Tocá **Generar Token**.
-2. Tocá **Copiar Token** para usarlo en la integración externa.
-
----
-
-## ⚠️ ¿Qué hacer si algo no sale bien? (Problemas Comunes)
-
-| ¿Qué te pasa? | ¿Por qué puede ser? | ¿Cómo se soluciona? |
-|---|---|---|
-| La integración da error 401. | El token expiró o fue regenerado. | Generá un nuevo token y actualizalo en la aplicación externa. |
+| El otro programa da error 401 | El token venció o lo anulaste | Generá otro y reemplazalo |

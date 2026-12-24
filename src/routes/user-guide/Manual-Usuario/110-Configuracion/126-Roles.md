@@ -1,43 +1,46 @@
-# Roles del Sistema
+# Roles
 
-> **¿Dónde está en el sistema?:** Menú principal → **Configuración** → **Acceso/Seguridad** → **Roles**  
-> **¿Quién lo usa?:** Administradores  
+Un rol es una lista de permisos con nombre: Cajero, Mozo, Encargado. Se lo das a cada persona y define qué ve y qué puede tocar.
 
----
+> [!DONDE] Configuración › Acceso y Seguridad › **Roles**
 
-## 🎯 ¿Qué es y para qué sirve esta pantalla?
+## Elegir el rol correcto
 
-Permite administrar los perfiles o grupos de acceso del sistema (ejemplo: *Cajero, Mozo, Jefe de Cocina, Encargado, Contador, Administrador*):
+Los roles ya vienen creados. En la mayoría de los locales no hace falta tocar nada acá.
 
-1. **Definición de roles:** Creación de perfiles para luego asignarles permisos específicos por pantalla.
-
----
-
-## 🔑 Requisitos para empezar a usarlo
-
-- Tener el permiso de **Administración de Roles de Sistema** configurado en [Permisos por Rol](/user-guide/permisos-por-rol).
-
----
-
-## 🎨 Botones y Pantallas: ¿Qué es cada cosa?
-
-| Botón / Campo | ¿Dónde está? | ¿Qué hace al tocarlo? |
+| Rol | Puede | No puede |
 |---|---|---|
-| ➕ **Nuevo Rol** | Esquina superior | Registra un nuevo perfil de usuario. |
+| Dueño | Todo, siempre | |
+| Encargado | Casi todo: anular, corregir cobros, ver montos, crear usuarios | Crear otro dueño |
+| Cajero | Vender, cobrar, facturar, abrir y cerrar su caja | Anular mesas, ver reportes de ventas |
+| Mozo | Abrir y cerrar mesas, tomar pedidos | Confirmar cobros, hacer descuentos |
+| Cocinero | Mover los pedidos en la cocina, pedir mercadería | Ver el salón o la caja |
+| Auditor | Ver reportes, cajas y montos. También autoriza pagos | Vender, cobrar |
 
----
+Según el tipo de local, el Encargado puede figurar como «Administrador» y el Mozo como «Vendedor».
 
-## 📑 Guía Paso a Paso: ¿Cómo se usa?
+El rol se le da a cada persona en [Usuarios del Sistema](/user-guide/usuarios-del-sistema).
 
-### Paso 1: Crear un nuevo rol
-1. Tocá **Nuevo Rol**.
-2. Escribí el nombre (ejemplo: *Auditor Externo*).
-3. Tocá **Guardar**.
+## Crear un rol
 
----
+1. Tocá **Crear rol**.
+2. En **Nombre visible**, escribí cómo lo vas a llamar.
+3. En **Tipo base**, elegí el que más se parece. De ahí salen los permisos iniciales.
+4. Tocá **Crear y configurar permisos**.
+5. Ajustá los [permisos](/user-guide/permisos-por-rol) y tocá **Guardar**.
 
-## ⚠️ ¿Qué hacer si algo no sale bien? (Problemas Comunes)
+> [!LISTO] el rol aparece en la lista y lo podés tildar en un usuario.
 
-| ¿Qué te pasa? | ¿Por qué puede ser? | ¿Cómo se soluciona? |
+## Eliminar un rol
+
+> [!OJO] Eliminar un rol borra también todos los usuarios con PIN que lo tengan, sin avisarte. Antes, pasalos a otro rol en [Usuarios con PIN](/user-guide/usuarios-con-pin).
+
+1. Tocá el tacho del rol.
+2. Confirmá.
+
+## Si algo no da
+
+| Qué ves | Por qué pasa | Qué hacer |
 |---|---|---|
-| No podés eliminar un rol. | Hay usuarios asociados a ese rol. | Reasigná los usuarios a otro rol antes de eliminarlo. |
+| «Sin permisos asignados» en la lista | El rol usa los permisos de fábrica | Nada: funciona normal |
+| Una persona no puede hacer nada | No tiene ningún rol tildado | Tildáselo en su usuario |

@@ -1,64 +1,42 @@
-# Puestos de Comanda
+# Puestos
 
-> **Ubicacion en el sistema:** Menu principal → **Comandero** → **General** → **Puestos de Comanda**  
-> **Usuarios habilitados:** Administradores del Sistema
+Quién prepara cada cosa: Parrilla, Fríos, Barra. Un producto aparece en la pantalla de cocina solo si tiene un puesto.
 
----
+> [!DONDE] Comandero › **Puestos**
 
-## Descripcion General
+## Crear un puesto
 
-La seccion de Puestos de Comanda permite registrar y administrar las estaciones de trabajo y puestos de preparacion del local (como "vegetales", "parrilla", "horno", etc.). Cada puesto se vincula a un sector de produccion y define su capacidad operativa y sus estados de flujo de trabajo.
+Antes tiene que haber un [sector](/user-guide/sectores-de-comanda).
 
-![Listado de Puestos](images/comandero/puestos-listado.png)
-_Tabla de puestos registrados con su capacidad, unidad de medida, sector y estados asociados_
+1. Tocá **Crear Puesto**.
+2. Escribí el **Nombre**.
+3. Elegí el **Sector**.
+4. Tocá **Guardar**.
 
----
+> [!LISTO] ves «The puesto has been saved.» y el puesto trae tres estados: Pendiente, Elaborando y Listo.
 
-## Requisitos Previos
+**Capacidad** y **Unidad de Medida** son opcionales.
 
-- El usuario debe contar con permisos de administracion del sistema.
-- Los sectores de comanda deben estar previamente creados (ver seccion **Sectores de Comanda**).
+## Asignarle productos
 
----
+1. Andá a Productos › Menú.
+2. Tildá los productos que se preparan ahí.
+3. En la barra de abajo, tocá **Puesto** y elegilo.
+4. Tocá **Confirmar**.
 
-## Guia de Uso
+> [!LISTO] comandás uno de esos productos y aparece en [Comandas Activas](/user-guide/comandas-activas).
 
-### Registro de un nuevo puesto
+No hace falta un puesto por pantalla: en cada una elegís qué puesto mirar.
 
-1. Presionar el boton **Crear Puesto** ubicado en la esquina superior derecha.
-2. En el modal emergente completar los campos requeridos:
-   - **Nombre:** Denominacion del puesto (por ejemplo: "vegetales", "Platos Calientes", "Barra").
-   - **Capacidad:** Cantidad maxima de produccion simultanea estimada (por ejemplo: `1`).
-   - **Unidad de Medida:** Unidad utilizada para medir la carga de trabajo (por ejemplo: "Atado", "Unidad", "Porcion").
-   - **Sector:** Seleccionar el sector al que pertenece el puesto (por ejemplo: radio `cocina`).
-3. Presionar **Guardar** para confirmar el registro.
+## Cambiar sus estados
 
-![Modal de creacion de Puesto](images/comandero/puestos-crear.png)
-_Formulario para dar de alta un nuevo puesto de comanda_
+1. En la fila del puesto, tocá **Flujo de estados**.
+2. Seguí [Flujo del comandero](/user-guide/flujo-del-comandero).
 
-### Acciones sobre puestos existentes
+## Si algo no da
 
-- **Editar:** Permite actualizar el nombre, capacidad o unidad de medida del puesto.
-- **Borrar:** Elimina el puesto si no tiene dependencias activas.
-- **Agregar Estado:** Permite anadir un nuevo estado directamente al flujo de este puesto de trabajo.
-
----
-
-## Acciones Disponibles
-
-| Accion | Descripcion |
-|---|---|
-| **Crear Puesto** | Abre el formulario para dar de alta una nueva estacion de preparacion. |
-| **Editar** | Modifica los datos del puesto (nombre, capacidad, unidad). |
-| **Borrar** | Elimina el puesto del sistema. |
-| **Agregar Estado** | Crea e incorpora un nuevo estado al flujo especifico del puesto. |
-
----
-
-## Resolucion de Problemas
-
-| Situacion | Solucion |
-|---|---|
-| La pantalla del puesto muestra comandas de sectores que no corresponden. | Acceder a la configuracion del puesto y verificar que unicamente esten seleccionados los sectores deseados. Deseleccionar los sectores incorrectos y guardar los cambios. |
-| El dispositivo no muestra ninguna comanda. | Verificar que el puesto tenga al menos un sector asignado y que existan productos vinculados a ese sector. Comprobar ademas que la sesion del dispositivo este conectada al puesto correcto. |
-| Se necesita que un mismo sector se vea en mas de un dispositivo. | Crear un puesto de comanda para cada dispositivo y asignar el mismo sector a todos los puestos que deban visualizarlo. |
+| Qué ves | Por qué pasa | Qué hacer |
+|---|---|---|
+| «No hay sectores cargados…» | Falta el sector | Crealo primero y volvé |
+| La pantalla de cocina está vacía | Los productos no tienen puesto | Asignáselo |
+| Los tragos salen en papel pero no en pantalla | Tienen impresora y no puesto | Asignales el puesto |

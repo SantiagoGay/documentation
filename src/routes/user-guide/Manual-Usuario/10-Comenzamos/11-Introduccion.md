@@ -1,35 +1,35 @@
-# Bienvenido a tu software gastronómico
+# Dónde está cada cosa
 
-<div id="introduccion"></div>
+{{BRAND_NAME}} se maneja desde el menú de la izquierda. En el celular se abre con el botón de tres rayas.
 
-## ¿Qué es esta plataforma de gestión?
+> [!DONDE] Escribí lo que buscás en **Buscar...**, arriba del menú, y tocá el resultado.
 
-Imagináte tener todo tu restaurante, bar o café controlado desde una sola pantalla. Eso es lo que te ofrece.
+## Qué hay en cada sección del menú
 
-Este es PaxaPOS, tu **sistema gastronómico integral** pensado para adaptarse a las necesidades de tu comercio.
+| Sección | Para qué entrás |
+|---|---|
+| **Inicio** | Ver cómo va el día |
+| **Ventas** | Abrir mesas, vender, reservas, clientes, descuentos |
+| **Cobros electrónicos** | Terminales y cobros con tarjeta |
+| **Productos** | Precios, categorías, recetas |
+| **Compras y pagos** | Pedir mercadería, cargar gastos, pagar a proveedores |
+| **Stock** | Ver cuánto queda, corregirlo, anotar desperdicios |
+| **Finanzas** | Abrir y cerrar la caja, ver cobros, facturación |
+| **Comandero** | La pantalla de la cocina |
+| **RRHH** | Empleados, entradas y salidas, horas |
+| **Reportes** | Cuánto vendiste, qué se vende, qué deja |
+| **Configuración** | Usuarios, impresoras, datos fiscales, medios de cobro |
 
-Desde un solo lugar, permite administrar:
+## Por dónde empezar
 
-- **Toma de pedidos** - Registrá órdenes rápido y sin errores
-- **Control de stock** - Sabé siempre qué tenés disponible
-- **Facturación** - Cumplí con ARCA automáticamente
-- **Seguimiento de ventas** - Conocé tus números en tiempo real
-- **Gestión del personal** - Controlá quién hace qué
+- El local es nuevo: seguí [El primer día](/user-guide/primer-dia).
+- Ya está funcionando: mirá [La rutina del día](/user-guide/rutina-del-dia).
+- Un número no te cierra: andá a [Algo no me da](/user-guide/algo-no-me-da).
 
-Todo de forma **clara**, **rápida** y **sin complicaciones**.
+## No veo una sección
 
-Con una interfaz moderna e intuitiva, acompaña el trabajo diario, ayudando a reducir errores, optimizar tiempos y mantener una visión ordenada del funcionamiento general del negocio.
+Cada persona ve solo lo que su rol le deja. Pedile al dueño o al encargado que revise [tu usuario](/user-guide/usuarios-del-sistema).
 
-## ¿Qué podés hacer?
+Si el dueño tampoco la ve, esa parte está apagada en tu organización. La prende el soporte.
 
-**Gestión de ventas** | Cobra más rápido, sin errores  
-**Control de inventario** | Nunca te quedés sin stock  
-**Administración de personal** | Controlá quién vende qué  
-**Estadísticas en tiempo real** | Tomá decisiones con datos reales  
-**Gestión de clientes** | Conocé mejor a tus clientes  
-**Personalización total** | Adaptalo 100% a tu negocio  
-**Control remoto** | Monitoreá desde cualquier lugar
-
----
-
-**¿Necesitás ayuda?** Nuestro asistente virtual está disponible 24/7 en la esquina inferior derecha.
+> [!DATO] Los nombres cambian según el tipo de local. «Mozos» puede decir «Vendedores» o «Cajeros», y «Mesa» puede decir «Pedido» o «Remito».

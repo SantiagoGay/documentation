@@ -1,43 +1,29 @@
 # Clasificación de Gastos
 
-> **¿Dónde está en el sistema?:** Menú principal → **Configuración** → **Tablas Sistema** → **Clasif. de Gastos**  
-> **¿Quién lo usa?:** Contadores y Administradores  
+Las categorías con las que ordenás los gastos: alquiler, servicios, sueldos, mantenimiento.
 
----
+> [!DONDE] Configuración › Tablas del Sistema › **Clasificación de Gastos**
 
-## 🎯 ¿Qué es y para qué sirve esta pantalla?
+## Crear una clasificación
 
-Permite administrar el plan de cuentas de gastos y egresos del comercio (ejemplo: *Servicios Públicos, Alquileres, Mantenimiento, Papelería, Honorarios*):
-
-1. **Rubros de egreso:** Categorización de comprobantes para análisis de resultados contables.
-
----
-
-## 🔑 Requisitos para empezar a usarlo
-
-- Tener el permiso de **Configuración de Plan de Cuentas de Gastos** configurado en [Permisos por Rol](/user-guide/permisos-por-rol).
-
----
-
-## 🎨 Botones y Pantallas: ¿Qué es cada cosa?
-
-| Botón / Campo | ¿Dónde está? | ¿Qué hace al tocarlo? |
-|---|---|---|
-| ➕ **Nueva Clasificación** | Esquina superior | Registra una categoría de egreso. |
-
----
-
-## 📑 Guía Paso a Paso: ¿Cómo se usa?
-
-### Paso 1: Crear una categoría de gasto
 1. Tocá **Nueva Clasificación**.
-2. Escribí el nombre (ejemplo: *Mantenimiento de Equipos*).
-3. Tocá **Guardar**.
+2. Escribí el **Nombre**.
+3. Si va dentro de otra, elegila en **Clasificación padre**.
+4. Tocá **Guardar**.
 
----
+> [!LISTO] aparece en la lista y al [cargar un gasto](/user-guide/cargar-gasto), en **Más datos** › **Clasificación**.
 
-## ⚠️ ¿Qué hacer si algo no sale bien? (Problemas Comunes)
+**Tipo de costo** es opcional: dice si el gasto es fijo o variable.
 
-| ¿Qué te pasa? | ¿Por qué puede ser? | ¿Cómo se soluciona? |
-|---|---|---|
-| No figura la categoría al cargar una factura. | La categoría está deshabilitada. | Verificá que la casilla **Activa** esté seleccionada. |
+## Cambiar o borrar una clasificación
+
+1. Buscala en la lista y tocá **Editar**.
+2. Cambiá lo que haga falta y tocá **Guardar**.
+
+Para sacarla, tocá la flechita al lado de **Editar** y después **Borrar**. Para cambiar el orden, tocá **Reordenar**.
+
+## Clasificar un gasto ya cargado
+
+1. Buscalo en [Gastos](/user-guide/gastos).
+2. Tocá la flechita de la fila y **Editar**.
+3. Elegí la **Clasificación** y guardá.

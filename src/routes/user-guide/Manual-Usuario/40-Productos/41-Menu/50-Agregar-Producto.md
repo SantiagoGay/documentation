@@ -1,78 +1,56 @@
-# Agregar Producto al Menú
+# Agregar Producto
 
-> **Dónde está:** Productos → **Menú** → botón **➕ Agregar Producto**
-> **Para qué sirve:** crea un producto de venta y lo publica en el menú activo.
-> **Quién lo usa:** encargados de carta, administradores.
+Cargás algo que vendés y decidís a dónde llega cuando lo piden: al papel, a la pantalla de cocina o a los dos.
 
----
+> [!DONDE] Productos › Menú › botón **Agregar Producto**
 
-![El formulario completo, con sus 3 pasos](images/productos/41-menu-agregar-producto/04-formulario-completo.webp)
+## Decidir a dónde llega el pedido
 
-## 🧭 Antes de entrar acá
-
-Este formulario es la vía principal para **crear un producto de venta**. Se completa en tres pasos, y el sistema los muestra numerados en pantalla.
-
-Conviene tener listo:
-
-| Lo que vas a necesitar | Dónde se configura |
+| Querés que… | Tenés que elegir |
 |---|---|
-| La **categoría** donde va a aparecer | [Categorías](/user-guide/categorias) |
-| Las **variantes**, si el producto las lleva | [Variantes](/user-guide/variantes-grupo-sabores) |
-| La **impresora** y el **puesto (KDS)** del producto | Configuración → Impresoras · Comandero → Puestos |
+| salga en papel | una impresora |
+| aparezca en la pantalla de cocina | un puesto |
+| las dos cosas | una impresora y un puesto |
+| ninguna de las dos | nada: se vende igual |
 
----
+Esos campos aparecen solo si ya cargaste [impresoras](/user-guide/impresoras) y [puestos](/user-guide/puestos-de-comanda). Conviene hacerlo antes.
 
-## ▶️ Paso 1: Información Básica (obligatoria)
+## Cargar el producto
 
-![Paso 1: Información Básica](images/productos/41-menu-agregar-producto/01-paso1-informacion-basica.webp)
+1. Elegí el menú arriba a la izquierda y tocá **Agregar Producto**.
+2. En **Nombre del Producto**, elegí uno de la lista o escribí uno nuevo.
+3. Elegí la **Categoría**.
+4. Escribí el **Precio de Venta**.
 
-> "Completá estos campos para poder agregar el producto al menú"
+   ![Paso 1 del formulario: nombre, categoría, precio de venta, moneda e impuesto](images/productos/41-menu-agregar-producto/01-paso1-informacion-basica.webp)
 
-| Campo | Qué es |
-|---|---|
-| **Nombre del Producto** ⃰ | Buscá un producto que ya exista en el maestro, o escribí un nombre nuevo para crearlo. |
-| **Categoría** ⃰ | Dónde aparecerá dentro del menú. |
-| **Precio de Venta** ⃰ | Cuánto se le cobra al cliente. |
-| **Moneda** | Por defecto, Peso argentino. |
-| **Impuesto / IVA** | La alícuota impositiva del producto (0%, 2,5%, 5%, 10,5%, 21%, 27%). |
+5. En **¿Dónde se imprime la comanda?**, tildá la impresora. Podés tildar más de una.
+6. En **Puesto (KDS)**, elegí quién lo prepara.
 
-> 💡 **El campo Nombre del Producto busca y crea a la vez.** Si escribís el nombre de un producto que ya existe en el [Maestro de Productos](/user-guide/maestro-de-productos), lo seleccionás de la lista y usás ese. Si escribís un nombre que no existe, el sistema lo crea nuevo al guardar. No hace falta pasar primero por el Maestro.
+   ![Paso 3 del formulario: dónde se imprime la comanda y puesto](images/productos/41-menu-agregar-producto/03-paso3-configuracion-operativa.webp)
 
----
+7. Tocá **Guardar Producto**.
 
-## ▶️ Paso 2: Variantes del producto
+> [!LISTO] ves «Producto agregado correctamente» y la fila muestra categoría, impresora y puesto.
 
-![Paso 2: Variantes del producto](images/productos/41-menu-agregar-producto/02-paso2-variantes.webp)
+> [!OJO] Un producto sin impresora no sale en papel, y al comandarlo no te avisa. En la tabla se ve como «Sin asignar».
 
-Las variantes son las opciones que el cliente puede elegir al pedir este producto: sabores, tamaños, agregados.
+Lo demás es opcional. Si lleva gustos o puntos de cocción, tildá su [variante](/user-guide/variantes-grupo-sabores) en el paso 2.
 
-Marcá las variantes que apliquen. Si te falta alguna, se crea desde [Variantes](/user-guide/variantes-grupo-sabores) y después volvés acá.
+## Probarlo antes de venderlo
 
----
+1. Abrí una mesa de prueba y agregá el producto.
+2. Tocá **Comandar** (o **Enviar Comanda**).
+3. Revisá que salga el papel o que aparezca en [Comandas Activas](/user-guide/comandas-activas).
 
-## ▶️ Paso 3: Configuración Operativa
+> [!OJO] No uses **Guardar sin imprimir** para la prueba. La comanda se suma a la cuenta, pero no llega a la cocina.
 
-![Paso 3: Configuración Operativa](images/productos/41-menu-agregar-producto/03-paso3-configuracion-operativa.webp)
+## Si algo no da
 
-Define por dónde se despacha el producto:
-
-| Campo | Qué es |
-|---|---|
-| **¿Dónde se imprime la comanda?** | La impresora del sector (Cocina, Barra, Parrilla…). |
-| **Puesto (KDS)** | La pantalla de cocina donde se muestra el pedido. |
-
----
-
-## ⚙️ Opciones adicionales
-
-Al pie del formulario hay un bloque **Opcional** que se despliega tocándolo, con el **Orden** de aparición y el **Nombre en Ticket**.
-
-> Si en cambio entrás a este mismo formulario desde el botón **Editar** de un producto que ya está en el menú, aparece además un bloque **Avanzado** para modificar los datos de fondo del producto (nombre, código de barras, imagen, stock, descripción) sin salir de esta pantalla.
-
----
-
-## 🔗 Cómo se conecta con el resto
-
-- Vuelve a: [Menú](/user-guide/menu)
-- Depende de: [Categorías](/user-guide/categorias) y [Variantes](/user-guide/variantes-grupo-sabores)
-- Puede crear un producto nuevo en el [Maestro de Productos](/user-guide/maestro-de-productos), o reutilizar uno existente
+| Qué ves | Por qué pasa | Qué hacer |
+|---|---|---|
+| «El producto ya está en el menú» | Ya lo habías cargado | Buscalo en la tabla y editalo |
+| No aparece el campo de impresora o de puesto | Todavía no hay ninguno cargado | Creálo y volvé a editar el producto |
+| No sale en papel | Está sin impresora, o la PC que imprime está apagada | Tocá el lápiz, tildá la impresora y revisá [Fiscalberry](/user-guide/fiscalberry) |
+| Sale en papel pero no en la pantalla | No tiene puesto | Tocá la celda **Puesto** y elegí uno |
+| Está en un menú y en otro no | Cada menú se carga aparte | Agregalo en el otro, con su precio, impresora y puesto |

@@ -1,43 +1,49 @@
-# Mozos del Salón
+# Mozos
 
-> **¿Dónde está en el sistema?:** Menú principal → **Configuración** → **Tablas Sistema** → **Mozos**  
-> **¿Quién lo usa?:** Encargados de Salón y Administradores  
+Los nombres que aparecen en cada venta y en el ranking. Un mozo no entra al sistema: para eso hace falta un [usuario](/user-guide/usuarios-del-sistema).
 
----
+> [!DONDE] Configuración › Tablas del Sistema › **Mozos**
 
-## 🎯 ¿Qué es y para qué sirve esta pantalla?
+Según el tipo de local puede llamarse «Vendedores», «Cajeros» o «Recepcionistas».
 
-Permite administrar la nómina de camareros o mozos activos que atienden las mesas en el salón de ventas:
+## Crear un mozo
 
-1. **Gestión de mozos:** Alta, asignación de código/número identificatorio y estado de actividad de los camareros.
+1. Tocá **Crear Mozo**.
+2. En **Alias / Identificador**, poné cómo lo conocen. Sale en los tickets.
+3. En **Punto de Venta**, elegí con cuál factura. Si hay uno solo, ya viene elegido.
+4. En **Visibilidad por Usuarios**, tildá quién lo puede usar.
+5. Tocá **Crear Mozo**.
 
----
+Lo demás es opcional.
 
-## 🔑 Requisitos para empezar a usarlo
+> [!LISTO] entrás con uno de esos usuarios y ves al mozo en el salón.
 
-- Tener el permiso de **Administración de Nómina de Mozos** configurado en [Permisos por Rol](/user-guide/permisos-por-rol).
+## Quién ve a cada mozo
 
----
+- El que tiene mozos tildados ve solo esos, aunque sea el dueño.
+- El dueño y el encargado sin ninguno tildado ven a todos.
+- Los demás, sin ninguno tildado, no ven a nadie y no pueden abrir mesas.
 
-## 🎨 Botones y Pantallas: ¿Qué es cada cosa?
+> [!OJO] Dejar un mozo sin tildes no lo muestra a todos. Lo ven solo el dueño y el encargado.
 
-| Botón / Campo | ¿Dónde está? | ¿Qué hace al tocarlo? |
+## Abrir mesas más rápido
+
+Tildá **Mozo Veloz**. Al abrir una mesa no pide descripción, nombre ni cubiertos.
+
+Si recibís pedidos online, necesitás al menos un mozo veloz: solo a él se le asignan.
+
+Si en lugar de esa casilla ves **Dónde atiende**, elegí **Solo en su columna, veloz**.
+
+## Cuando un mozo se va
+
+En la lista, tocá el ojo (**Desactivar**). Deja de aparecer para vender y sus ventas quedan.
+
+> [!OJO] No uses el tacho: se pierde el historial del mozo.
+
+## Si algo no da
+
+| Qué ves | Por qué pasa | Qué hacer |
 |---|---|---|
-| ➕ **Nuevo Mozo** | Esquina superior | Registra un nuevo camarero en el salón. |
-
----
-
-## 📑 Guía Paso a Paso: ¿Cómo se usa?
-
-### Paso 1: Dar de alta un mozo
-1. Tocá **Nuevo Mozo**.
-2. Escribí el nombre y asigná un número de mozo.
-3. Tocá **Guardar**.
-
----
-
-## ⚠️ ¿Qué hacer si algo no sale bien? (Problemas Comunes)
-
-| ¿Qué te pasa? | ¿Por qué puede ser? | ¿Cómo se soluciona? |
-|---|---|---|
-| El mozo no figura al abrir la mesa. | Está marcado como inactivo. | Editá el mozo y asegurate de activar la casilla **Activo**. |
+| «No tenés mozos asignados» | Ese usuario no está tildado en ninguno | Tildalo en **Visibilidad por Usuarios** |
+| El dueño ve un solo mozo | Está tildado en ese | Destildalo y ve a todos |
+| Un mozo no aparece para vender | Está inactivo, o figura como alguien que solo entrega | Activalo, o revisá **Qué hace en la venta** |

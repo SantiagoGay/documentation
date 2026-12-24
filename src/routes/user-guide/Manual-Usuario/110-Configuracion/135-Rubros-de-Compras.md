@@ -1,43 +1,34 @@
 # Rubros de Compras
 
-> **¿Dónde está en el sistema?:** Menú principal → **Configuración** → **Tablas Sistema** → **Rubros de Compras**  
-> **¿Quién lo usa?:** Compradores y Administradores  
+Agrupan lo que comprás y a quién se lo comprás: carnes, bebidas, limpieza, servicios.
 
----
+> [!DONDE] Configuración › Tablas del Sistema › **Rubros de Compras**
 
-## 🎯 ¿Qué es y para qué sirve esta pantalla?
+## Crear un rubro
 
-Permite administrar las familias de materias primas e insumos comprados a proveedores (ejemplo: *Carnicería, Verdulería, Fiambrería, Lácteos, Bebidas, Desechables*):
-
-1. **Clasificación de insumos:** Estructura de materias primas para órdenes de compra y control de stock.
-
----
-
-## 🔑 Requisitos para empezar a usarlo
-
-- Tener el permiso de **Configuración de Rubros de Compras** configurado en [Permisos por Rol](/user-guide/permisos-por-rol).
-
----
-
-## 🎨 Botones y Pantallas: ¿Qué es cada cosa?
-
-| Botón / Campo | ¿Dónde está? | ¿Qué hace al tocarlo? |
-|---|---|---|
-| ➕ **Nuevo Rubro** | Esquina superior | Registra un nuevo grupo de materias primas. |
-
----
-
-## 📑 Guía Paso a Paso: ¿Cómo se usa?
-
-### Paso 1: Crear un rubro de compra
 1. Tocá **Nuevo Rubro**.
-2. Escribí el nombre (ejemplo: *Panadería y Pastelería*).
-3. Tocá **Guardar**.
+2. Escribí el **Nombre**.
+3. Elegí la **Naturaleza**.
+4. Elegí los proveedores que venden eso.
+5. Tocá **Guardar**.
 
----
+> [!LISTO] dice «El rubro se guardó correctamente.»
 
-## ⚠️ ¿Qué hacer si algo no sale bien? (Problemas Comunes)
+## Elegir la naturaleza
 
-| ¿Qué te pasa? | ¿Por qué puede ser? | ¿Cómo se soluciona? |
-|---|---|---|
-| No podés borrar un rubro. | Hay mercaderías asociadas a este rubro. | Reubica las mercaderías en otro rubro antes de borrarlo. |
+Le dice al sistema qué proponer cuando cargás una factura.
+
+| Naturaleza | Para qué |
+|---|---|
+| **Materia prima** | Lo que va al stock y a las recetas |
+| **Insumo operativo** | Limpieza, descartables, mantenimiento |
+| **Servicio** | Luz, gas, abonos, honorarios |
+
+## Cambiar un rubro
+
+1. Tocá **Edit** en la fila.
+2. Cambiá lo que haga falta y tocá **Guardar**.
+
+El botón **Delete** borra el rubro.
+
+Para ponerle rubro a lo que ya comprás, mirá [Mercaderías sin rubro](/user-guide/mercaderias-sin-rubro).

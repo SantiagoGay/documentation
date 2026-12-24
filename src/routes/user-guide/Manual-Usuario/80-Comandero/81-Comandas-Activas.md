@@ -1,65 +1,47 @@
-# Comandas Activas (KDS - Pantalla de Cocina)
+# Comandas Activas
 
-> **Ubicacion en el sistema:** Menu principal → **Comandero** → **General** → **Comandas Activas**  
-> **Usuarios habilitados:** Cocineros, Barmanes y Jefes de Cocina
+La pantalla de la cocina y la barra. Muestra lo que falta preparar, con lo más viejo primero.
 
----
+> [!DONDE] Comandero › **Comandas Activas**. Si no ves la sección Comandero, tu usuario no tiene permiso o el módulo está apagado.
 
-## Descripcion General
+Acá aparece solo lo que tiene [puesto](/user-guide/puestos-de-comanda) y se mandó con **Comandar** (o **Enviar Comanda**). La impresora no influye.
 
-La pantalla de Comandas Activas funciona como un sistema de visualizacion de cocina (KDS - Kitchen Display System). Su proposito principal es centralizar la recepcion y gestion de pedidos en una interfaz digital interactiva en tiempo real.
+## Preparar un pedido
 
-Cada comanda enviada desde el salon se muestra como una tarjeta con el nombre del mozo, la mesa, la hora, el identificador del pedido, el detalle de los productos y sus respectivos estados. En la barra superior es posible filtrar por un sector especifico o visualizar **Todos los sectores**.
+1. Tocá cada plato cuando lo empezás y cuando lo terminás. Cada toque lo pasa al estado siguiente.
+2. Si está todo, tocá el botón de abajo de la comanda, **Pasar a …**: avanza el pedido entero.
 
-![Pantalla KDS de Comandas Activas](images/comandero/kds-pantalla-activas.png)
-_Pantalla KDS en tiempo real con tarjetas de pedidos y acciones de cambio de estado_
+> [!LISTO] al terminar el último plato, la comanda se entrega sola y sale de la pantalla.
 
----
+El reloj de cada comanda avisa a los 10 minutos y la marca demorada a los 20.
 
-## Requisitos Previos
+## Volver atrás un toque
 
-- El puesto de comanda debe estar correctamente configurado y vinculado al sector de preparacion correspondiente (ver seccion **Puestos de Comanda**).
-- El dispositivo debe contar con conexion activa a la red local o a internet.
-- Los productos del menu deben tener asignado un sector de comanda (ver seccion **Sectores de Comanda**).
+1. Tocá **Deshacer**. Está unos segundos.
+2. Si ya no está, mantené apretado el plato y tocá **Volver al estado anterior**.
 
----
+Si la comanda ya salió de la pantalla, buscala en [Comandas Terminadas](/user-guide/comandas-terminadas).
 
-## Guia de Uso
+## Ver solo lo de tu puesto
 
-### Recepcion de pedidos y visualizacion
+1. Arriba, tocá **Todos los puestos** y elegí el tuyo.
+2. Para ver todo otra vez, tocá **Ver todo**.
 
-Al ingresar una comanda, esta aparece inmediatamente en la pantalla KDS. En el encabezado de cada tarjeta se puede observar:
-- **Mozo asignado** y **Mesa** (ej: "Mozo Omar", mesa "Jsjsj").
-- **Hora y N° de orden** (ej: `21:01 13/12 #7`).
-- **Estado actual** de la comanda (ej: *MARCHANDO*, *SALIENDO*).
+> [!LISTO] quedan solo los platos de ese puesto, y el botón de abajo dice **Todo lo de … listo**.
 
-### Avance de estados de la comanda
+## Poner sonido o pantalla completa
 
-Cada tarjeta dispone de un boton inferior dinamico que permite avanzar la comanda al siguiente estado configurado en el flujo:
-- Por ejemplo, presionar **CAMBIAR A SALIENDO** o **CAMBIAR A LISTO** para avanzar el ciclo del pedido.
-- El color de la cabecera de la tarjeta refleja el estado actual del pedido.
+1. Tocá el engranaje.
+2. Elegí **Sonido**, **Pantalla completa** o **Tema oscuro**.
 
-### Gestion de ítems individuales
+> [!OJO] En ese menú, **Entregar todo** saca todas las comandas pendientes del local, también las de otros puestos. Hay que recuperarlas una por una.
 
-Los productos individuales dentro de la tarjeta muestran su propio estado (por ejemplo, etiqueta **LISTO**), permitiendo al personal de cocina marcar productos que ya estan listos antes de despachar la orden completa.
+## Si algo no da
 
----
-
-## Elementos de la Interfaz
-
-| Elemento | Descripcion |
-|---|---|
-| **Selector de Sector** | Menu desplegable en la barra superior ("Todos los sectores", "cocina", etc.) para filtrar los pedidos segun la estacion. |
-| **Tarjeta de Comanda** | Contenedor principal con mozo, mesa, hora, numero de comanda y lista de productos solicitados. |
-| **Boton de Cambio de Estado** | Boton de accion rapida (ej: "CAMBIAR A SALIENDO", "CAMBIAR A LISTO") para avanzar la comanda en el flujo. |
-| **Indicador de Item** | Etiqueta de estado individual para cada plato o bebida dentro de la comanda. |
-
----
-
-## Resolucion de Problemas
-
-| Situacion | Solucion |
-|---|---|
-| Se finalizo un pedido de manera accidental. | Acceder al modulo de **Comandas Terminadas** y utilizar la opcion **Reabrir Comanda** para devolver el pedido a la pantalla activa. |
-| No se reciben comandas en la pantalla. | Verificar la conexion del dispositivo a la red local o a internet. Si la conexion es estable, actualizar la pagina del navegador. |
-| Un producto aparece en el sector incorrecto. | Revisar la configuracion del producto en el catalogo y corregir el sector de preparacion asignado (ver seccion **Sectores de Comanda**). |
+| Qué ves | Por qué pasa | Qué hacer |
+|---|---|---|
+| Un plato no aparece y sí salió en papel | No tiene puesto | [Asignáselo](/user-guide/menu#cambiar-la-impresora-o-el-puesto-de-muchos-productos) |
+| No aparece la comanda | Se guardó con **Guardar sin imprimir** | En el salón nuevo, abrí el menú de la comanda y tocá **Enviar a cocina** |
+| Falta una comanda que otro ve | Tenés un filtro puesto | Tocá **Ver todo** |
+| Una comanda vieja ya no está | Se muestran 48 horas | Buscala en Comandas Terminadas |
+| Se entrega sola y querés revisarla antes | Viene prendido así | Apagá **Entregar sola la comanda cuando todo está listo**, en Configuración general › Ventas y salón |

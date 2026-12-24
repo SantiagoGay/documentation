@@ -50,28 +50,12 @@ The site has a **global brand name replacement feature** allowing white-labeling
 
 ### Markdown Content Structure
 
-Markdown files follow a consistent pattern:
+See `README.md` → «Escribir una página del manual». In short: one H1 (the menu entry name), one
+line saying what it is for, `> [!DONDE]` with the menu path, one H2 per task with numbered steps,
+`> [!LISTO]` to check the result, and a problems table at the end. No emojis.
 
-```markdown
-# 💳 Title with Emoji
-
-<div id="anchor-id"></div>
-
-> 🎯 **Purpose callout**
-
-## 📋 Section Heading
-
-### Step 1: Action
-
-- Details
-- More details
-
----
-
-## 💡 Tips
-```
-
-**Important:** First `<div id="...">` becomes the anchor for deep linking. Headers auto-generate link icons via `addLinkIconsToHeaders()` in `[slug]/+page.svelte`.
+`src/lib/server/renderManual.ts` converts it to HTML at build time: heading anchors, notices
+(`[!DONDE]`, `[!LISTO]`, `[!OJO]`, `[!DATO]`; any other one fails the build), lazy images and tables.
 
 ## 🔧 Development Workflows
 
@@ -90,9 +74,10 @@ npm run preview       # Preview build output locally
 
 1. Create markdown file in appropriate `Manual-Usuario/` subfolder (e.g., `30-Módulos Principales/38-new-feature.md`)
 2. Use numbered prefix for ordering within folder (38 comes after 37)
-3. Add first-level heading with emoji: `# 🚀 New Feature`
+3. Add a first-level heading with the exact name of the menu entry
 4. No code changes needed - next build auto-discovers and generates routes
-5. **Verify** `svelte.config.js` doesn't need manual prerender entry (usually only for LLM API routes)
+5. If you rename or delete a page, add the old address to `src/lib/data/alias.json`
+6. The build fails on broken links, anchors or images
 
 ### Working with Styles
 
@@ -154,8 +139,8 @@ The `scripts/generate-ai-files.mjs` script performs aggressive cleaning:
 
 4. **Markdown rendering order:**
 
-    - Load markdown → Convert via `marked()` → Apply brand replacement → Fix image paths → Highlight search terms → Add header icons
-    - See `$effect()` in `[slug]/+page.svelte` for full pipeline
+    - At build time: load markdown → brand replacement → `renderManual()`. See `src/lib/server/manual.ts`
+    - In the browser: only the highlight of the search terms
 
 5. **Build script execution:** Always run `npm run dev` or `npm run build` (includes generation scripts). Running `vite dev` directly skips content generation.
 
@@ -168,8 +153,9 @@ The `scripts/generate-ai-files.mjs` script performs aggressive cleaning:
 | `src/lib/utils/markdownDetector.js`            | Content discovery, slug generation, SEO metadata |
 | `scripts/generate-ai-files.mjs`                | Creates LLM-optimized `.txt` files               |
 | `scripts/generate-seo-files.mjs`               | Generates sitemap, content index, metadata       |
-| `src/routes/user-guide/[slug]/+page.js`        | Loads markdown content dynamically               |
-| `src/routes/user-guide/[slug]/+page.server.js` | Generates static routes via `entries()`          |
+| `src/lib/server/manual.ts`                     | Menu, pages, aliases and search index            |
+| `src/lib/server/renderManual.ts`               | Markdown → HTML at build time                    |
+| `src/routes/user-guide/[slug]/+page.server.ts` | Generates static routes via `entries()`          |
 | `src/lib/helpers/textReplacer.ts`              | Brand name replacement system                    |
 | `svelte.config.js`                             | Adapter config, prerender settings               |
 

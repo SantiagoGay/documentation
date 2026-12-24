@@ -1,43 +1,25 @@
-# Gestión de Depósitos
+# Depósitos
 
-> **¿Dónde está en el sistema?:** Menú principal → **Stock** → **Depósitos y Reportes** → **Depósitos**  
-> **¿Quién lo usa?:** Administradores y Encargados de Logística  
+Los lugares donde guardás mercadería: cocina, barra, cámara.
 
----
+> [!DONDE] Stock › Depósitos y Reportes › **Depósitos**
 
-## 🎯 ¿Qué es y para qué sirve esta pantalla?
+> [!DATO] Es la pantalla anterior. La ves si en **Stock** te aparecen varias opciones. Si te aparece una sola, usá [Mover entre depósitos](/user-guide/mover-entre-depositos).
 
-Permite administrar los distintos lugares o espacios físicos de almacenamiento del establecimiento (ejemplo: *Depósito Central, Barra Principal, Cámara Frigorífica, Depósito Seco*):
+## Crear un depósito
 
-1. **Estructura de almacenes:** Alta y modificación de depósitos para segmentar el inventario.
-
----
-
-## 🔑 Requisitos para empezar a usarlo
-
-- Tener el permiso de **Administración de Depósitos y Almacenes** configurado en [Permisos por Rol](/user-guide/permisos-por-rol).
-
----
-
-## 🎨 Botones y Pantallas: ¿Qué es cada cosa?
-
-| Botón / Campo | ¿Dónde está? | ¿Qué hace al tocarlo? |
-|---|---|---|
-| 🏢 **Nuevo Depósito** | Esquina superior | Registra un nuevo espacio físico de almacenamiento. |
-
----
-
-## 📑 Guía Paso a Paso: ¿Cómo se usa?
-
-### Paso 1: Crear un nuevo depósito
-1. Tocá **Nuevo Depósito**.
-2. Escribí el nombre (ejemplo: *Cámara de Bebidas*).
+1. Tocá **Crear Nuevo Depósito**.
+2. Escribí el nombre.
 3. Tocá **Guardar**.
 
----
+> [!LISTO] el depósito aparece en la lista.
 
-## ⚠️ ¿Qué hacer si algo no sale bien? (Problemas Comunes)
+Para que una venta salga de ahí, [elegilo en el producto, en Menú](/user-guide/mover-entre-depositos#elegir-de-que-deposito-sale-una-venta).
 
-| ¿Qué te pasa? | ¿Por qué puede ser? | ¿Cómo se soluciona? |
-|---|---|---|
-| No podés eliminar un depósito. | Contiene mercaderías con stock acumulado. | Traspasá toda la mercadería a otro depósito antes de darlo de baja. |
+## Cambiar el nombre
+
+En la fila, tocá **Editar**, cambiá el nombre y tocá **Guardar**.
+
+## Borrar un depósito
+
+En la fila, tocá **borrar**. Si el botón no aparece, es el principal o todavía tiene mercadería.

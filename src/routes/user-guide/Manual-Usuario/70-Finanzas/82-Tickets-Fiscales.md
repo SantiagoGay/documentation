@@ -1,46 +1,50 @@
 # Tickets Fiscales
 
-> **¿Dónde está en el sistema?:** Menú principal → **Finanzas** → **Facturación AFIP** → **Tickets Fiscales**  
-> **¿Quién lo usa?:** Cajeros y Contadores  
+Todas las facturas y notas de crédito que emitiste. Acá las reimprimís, las anulás y las bajás para el contador.
 
----
+> [!DONDE] Finanzas › Facturación AFIP › **Tickets Fiscales**. Hace falta el permiso **AFIP**.
 
-## 🎯 ¿Qué es y para qué sirve esta pantalla?
+## Reimprimir o mandar una factura
 
-Permite visualizar el registro de todos los comprobantes y facturas electrónicas o fiscales autorizadas por AFIP/ARCA (CAE emitidos):
+1. Elegí las fechas y tocá **Filtrar**. También podés buscar por **Nº Mesa** o **Num Comprobante**.
+2. En la fila de la factura, tocá el ojo.
+3. Tocá **Reimprimir Ticket Fiscal**, **Enviar x Mail** o **Descargar**.
 
-1. **Control de CAE:** Auditoría de facturas A, B, Notas de Crédito y Débito con sus códigos de autorización (CAE).
-2. **Reimpresión fiscal:** Impresión de duplicados de facturas fiscales emitidas.
+## Anular una factura
 
----
+Una factura se anula con una nota de crédito, siempre por el total.
 
-## 🔑 Requisitos para empezar a usarlo
+1. Buscá la factura.
+2. Tocá **NC** en su fila.
+3. Aceptá la confirmación.
 
-- Tener configurado el punto de venta y certificado digital AFIP/ARCA.
-- Tener el permiso de **Emisión de Comprobantes Fiscales y Notas de Crédito** configurado en [Permisos por Rol](/user-guide/permisos-por-rol).
+> [!LISTO] dice **Nota de Crédito emitida correctamente**.
 
----
+> [!OJO] La nota de crédito no se puede deshacer. Tampoco devuelve la plata ni anula la mesa: eso se hace aparte.
 
-## 🎨 Botones y Filtros: ¿Qué es cada cosa?
+> [!OJO] La cruz de la fila borra la factura solo de este listado. En ARCA sigue vigente. Para anular, usá siempre **NC**.
 
-| Botón / Filtro | ¿Dónde está? | ¿Qué hace al tocarlo? |
+## Corregir una factura con el cliente equivocado
+
+1. Anulala con **NC**.
+2. Corregí el cliente de la mesa: CUIT y condición frente al IVA.
+3. Facturá la mesa de nuevo.
+
+Qué letra sale en cada caso está en [ARCA y facturación](/user-guide/arca-y-facturacion#saber-que-letra-sale).
+
+## Bajar el mes para el contador
+
+1. Elegí el primer y el último día del mes y tocá **Filtrar**.
+2. Tocá **Libro IVA Ventas** y elegí el formato, o **Descargar en Excel**.
+3. Para los PDF, tocá **Descargar Facturas en PDF**. Baja hasta 31 días.
+
+Si son muchas, usá **Recibir un mes completo por mail**. Puede tardar hasta 24 horas.
+
+## Si algo no da
+
+| Qué ves | Por qué pasa | Qué hacer |
 |---|---|---|
-| 🖨️ **Imprimir Duplicado** | Al lado de la factura | Reimprime la factura fiscal autorizada con su CAE. |
-| ↩️ **Emitir Nota de Crédito** | Al lado de la factura | Genera una nota de crédito fiscal para anular el comprobante. |
-
----
-
-## 📑 Guía Paso a Paso: ¿Cómo se usa?
-
-### Paso 1: Re-imprimir o anular una factura fiscal
-1. Buscá la factura por su número o nombre de cliente.
-2. Si deseás anularla fiscalmente, tocá **Emitir Nota de Crédito**.
-3. Confirmá la operación.
-
----
-
-## ⚠️ ¿Qué hacer si algo no sale bien? (Problemas Comunes)
-
-| ¿Qué te pasa? | ¿Por qué puede ser? | ¿Cómo se soluciona? |
-|---|---|---|
-| El comprobante no tiene CAE. | Fallo de conexión momentáneo con los servidores de AFIP/ARCA. | Tocá **Re-solicitar CAE** para reintentar la comunicación. |
+| Falta la factura de una mesa | ARCA la rechazó y la mesa quedó cerrada | Corregí el dato y facturá de nuevo |
+| Se cobró con un medio que factura solo y no hay factura | La factura automática falló sin avisar | Al cierre, compará este listado con los cobros y facturá las que falten |
+| «…ya autorizado por AFIP pero no se pudo guardar localmente…» | La factura existe en ARCA | No factures otra vez. Escribile a soporte |
+| Las ventas no igualan a lo facturado | No toda venta se factura | Es normal: mirá [Que las ventas den bien](/user-guide/que-las-ventas-den-bien) |

@@ -1,49 +1,33 @@
 # Citizen CT-S310II
 
-En el [siguiente enlace](https://www.citizen-systems.com/es/support/drivers-and-tools) podrás descargar el driver (controlador) de la impresora de comandas marca Citizen modelo CT-S310II.
+Cómo instalar en Windows la comandera Citizen CT-S310II conectada por USB.
 
-✅ Paso 1: Buscar el driver
-Una vez allí, en el buscador seleccionar:
+> [!DONDE] En la PC con Windows donde está enchufada la impresora.
 
-PDV.
+> [!DATO] Si está conectada por cable de red, no instales nada: cargala por su IP en [Impresoras](/user-guide/impresoras).
 
-CT-S310II.
+## Bajar el driver
 
-Windows 10.
+1. Abrí la [página de drivers de Citizen](https://www.citizen-systems.com/es/support/drivers-and-tools).
+2. En el buscador, elegí **PDV**, **CT-S310II** y **Windows 10**.
+3. Tocá **Buscar**.
+4. Marcá **Windows Driver - Versión 3.6.1.0**.
+5. Al final de la página, tocá **Descargar un solo archivo**.
 
-Hacer clic en 'Buscar'.
+![Página de Citizen con el botón Descargar un solo archivo al final](images/hasar/inicio.webp)
 
-✅ Paso 2: Descargar el archivo
-Seleccionar el archivo 'Windows Driver - Versión 3.6.1.0'.
+## Instalarla
 
-Debajo de todo en la página, hacer clic en 'Descargar un solo archivo'.
+1. Abrí el archivo que bajaste y tocá **Next**.
+2. Aceptá los términos y tocá **Next**.
+3. Tocá **Install**.
+4. Dejá el puerto que viene marcado y tocá **OK**.
 
-![Imagen: Sección Downloads](images/hasar/inicio.webp)
+   ![Ventana para elegir el puerto, con USB marcado](images/hasar/instalador.webp)
 
-✅ Paso 3: Iniciar instalación
-Abrir el archivo que se descargó en la computadora.
+5. Si Windows pregunta, tocá **Instalar**.
+6. Tocá **Finish**.
 
-Hacer clic en 'Next'.
+   ![Ventana final del instalador con el botón Finish](images/hasar/finish.webp)
 
-Aceptar los términos y condiciones.
-
-Hacer clic en 'Next'.
-
-✅ Paso 4: Instalar el driver
-Hacer clic en 'Install'.
-
-Seleccionar el puerto y la descripción por defecto.
-
-Hacer clic en 'OK'.
-
-![Imagen: Sección Downloads](images/hasar/instalador.webp)
-
-Si la seguridad de Windows consulta, permitir instalar este archivo haciendo clic en 'Instalar'.
-
-✅ Paso 5: Finalizar instalación
-Hacer clic en 'Finish'.
-
-![Imagen: Sección Downloads](images/hasar/finish.webp)
-
-✅ ¡Listo!
-Tu impresora Citizen CT-S310II ya está instalada correctamente en tu computadora.
+> [!LISTO] la CT-S310II aparece en las impresoras de Windows. Ahora [cargala en el sistema](/user-guide/impresoras#agregar-una-impresora) con ese mismo nombre.

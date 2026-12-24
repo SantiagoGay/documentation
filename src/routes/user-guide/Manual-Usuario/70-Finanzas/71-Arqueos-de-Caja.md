@@ -1,54 +1,69 @@
 # Arqueos de Caja
 
-> **¿Dónde está en el sistema?:** Menú principal → **Finanzas** → **Caja** → **Arqueos de Caja**  
-> **¿Quién lo usa?:** Cajeros, Encargados de Turno y Contadores  
+Abrís la caja al empezar y la cerrás contando el efectivo. El sistema te dice si falta o sobra.
 
----
+> [!DONDE] Finanzas › Caja › **Arqueos de Caja**
 
-## 🎯 ¿Qué es y para qué sirve esta pantalla?
+Los ingresos, retiros y reaperturas los hacen el encargado y el dueño. Se cambia en [Permisos por Rol](/user-guide/permisos-por-rol).
 
-Permite controlar las aperturas, retiros de dinero, ingresos y cierres ciegos de caja de cada turno de trabajo:
+## Cuánto efectivo tiene que haber
 
-1. **Apertura de caja:** Registro del fondo de caja inicial en efectivo (cambio).
-2. **Cierre y arqueo:** Conteo final de efectivo y comprobantes para determinar sobrantes o faltantes.
-3. **Retiros e ingresos de efectivo:** Registro de salidas parciales a caja fuerte o ingresos de cambio.
+Esperado = importe inicial + cobros en efectivo + ingresos − pagos en efectivo − retiros.
 
----
+Contás menos: **Faltante**. Contás más: **Sobrante**. Tarjeta, transferencia y QR no suman. Mirá el [ejemplo con números](/user-guide/que-la-caja-cierre).
 
-## 🔑 Requisitos para empezar a usarlo
+## Abrir la caja
 
-- Tener el permiso de **Apertura y Cierre de Arqueos de Caja** configurado en [Permisos por Rol](/user-guide/permisos-por-rol).
+1. Tocá la tarjeta de tu caja, **Iniciar nuevo arqueo**.
+2. En **Importe Inicial**, escribí el efectivo que hay.
+3. Tocá **Abrir Arqueo**.
 
----
+> [!LISTO] la caja aparece en **Arqueos Abiertos - Pendientes de Cierre**.
 
-## 🎨 Botones y Pantallas: ¿Qué es cada cosa?
+## Registrar un ingreso o un retiro
 
-| Botón / Campo | ¿Dónde está? | ¿Qué hace al tocarlo? |
+1. En el arqueo abierto, tocá el ojo.
+2. Tocá **Ingreso** o **Retiro**.
+3. Escribí el **Monto**.
+4. Si la plata va a otra caja, elegila en **A Caja (opcional)**.
+5. Tocá **Registrar Ingreso** o **Registrar Retiro**.
+
+> [!OJO] Un pago en efectivo a un proveedor ya resta. No lo cargues también como retiro.
+
+## Aceptar plata de otra caja
+
+1. En la caja que recibe, tocá el ojo.
+2. En **ingresos pendientes de aceptar**, tocá **Aceptar**.
+3. Contá la plata y confirmá.
+
+> [!LISTO] dice «Ingreso aceptado: ya suma en esta caja». No cargues además un **Ingreso**.
+
+## Cerrar la caja
+
+1. En el arqueo abierto, tocá el candado.
+2. Resolvé los avisos: **Aceptarlos en este arqueo**, **Aprobar** o **Traer a esta caja**.
+3. En **Contar Billetes**, cargá cuántos hay de cada uno.
+4. Tocá **Usar este total como Importe Final**.
+5. Tocá **Cerrar Arqueo**.
+
+> [!LISTO] dice «Se ha cerrado el arqueo exitosamente.»
+
+O escribí directo el **Importe Final (Efectivo en Caja)**. Las mesas abiertas no impiden cerrar.
+
+## Reabrir un arqueo cerrado
+
+1. En **Historial de Arqueos Cerrados**, tocá los tres puntos y **Ver**.
+2. En **Acciones**, tocá **Reabrir** y confirmá.
+3. Corregí lo que estaba mal.
+4. Cerralo de nuevo con lo contado.
+
+> [!OJO] Si esa caja ya tiene otro arqueo abierto, cerralo antes: quedarían dos.
+
+## Si algo no da
+
+| Qué ves | Por qué pasa | Qué hacer |
 |---|---|---|
-| 🔓 **Abrir Caja** | Esquina superior | Inicia el arqueo de un nuevo turno indicando el fondo inicial. |
-| 🔒 **Cerrar Caja** | Al lado del arqueo activo | Abre el formulario para contar el dinero y cerrar el turno. |
-| 💸 **Retiro** | Panel del arqueo | Registra un retiro de efectivo de la caja activa. |
-| 📥 **Ingreso** | Panel del arqueo | Ingresa efectivo adicional a la caja (ejemplo: *fondo de cambio*). |
-
----
-
-## 📑 Guía Paso a Paso: ¿Cómo se usa?
-
-### Paso 1: Abrir la caja al iniciar el turno
-1. Tocá el botón **Abrir Caja**.
-2. Seleccioná la **Caja** física (ejemplo: *Caja Principal*).
-3. Ingresá el **Monto Inicial** en efectivo disponible.
-4. Tocá **Confirmar Apertura**.
-
-### Paso 2: Cerrar la caja al finalizar el turno
-1. Tocá el botón **Cerrar Caja**.
-2. Ingresá la cantidad de billetes o el monto total contado en efectivo.
-3. Tocá **Finalizar Arqueo**. El sistema emitirá el reporte Z / resumen de cierre.
-
----
-
-## ⚠️ ¿Qué hacer si algo no sale bien? (Problemas Comunes)
-
-| ¿Qué te pasa? | ¿Por qué puede ser? | ¿Cómo se soluciona? |
-|---|---|---|
-| Hay un faltante de caja al cerrar. | Se realizó un retiro de efectivo sin registrarlo en el sistema. | Verificá con el botón **Retiro** si se abonaron proveedores con dinero de caja. |
+| **SALDO Faltante** con la caja abierta | Todavía no contaste | Nada: se ajusta al cerrar |
+| **Saldo de Caja** negativo | Sobra plata, aunque la leyenda diga «falta» | Buscá un ingreso sin cargar |
+| Falta lo de un pago cargado | Quedó en la caja de quien lo cargó, o en ninguna | [Pagos hechos](/user-guide/pagos-hechos): **Cambiar de caja** |
+| «No hay cajas configuradas» | Están todas abiertas | No crees otra: buscalas más abajo |

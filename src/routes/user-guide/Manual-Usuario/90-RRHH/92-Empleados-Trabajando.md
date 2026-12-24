@@ -1,41 +1,31 @@
 # Empleados Trabajando
 
-> **¿Dónde está en el sistema?:** Menú principal → **RRHH** → **General** → **Empleados Trabajando**  
-> **¿Quién lo usa?:** Encargados de Salón, Jefes de Turno y RRHH  
+Quiénes marcaron la entrada y todavía no la salida. También podés fichar vos por alguien que se olvidó.
 
----
+> [!DONDE] RRHH › **Empleados Trabajando**
 
-## 🎯 ¿Qué es y para qué sirve esta pantalla?
+## Marcar la entrada de alguien
 
-Muestra en tiempo real la lista del personal que ha registrado su ingreso (fichaje de entrada) y se encuentra actualmente presentes en el local:
+1. Tocá **Fichar Ingreso**.
+2. Elegí el empleado.
+3. Revisá la fecha y la hora. Cambialas si llegó antes.
+4. Tocá **Fichar**.
 
-1. **Monitoreo de asistencia en vivo:** Quiénes están trabajando en el turno activo, hora de ingreso y minutos acumulados de jornada.
+> [!LISTO] aparece su tarjeta y sube el número de **Presentes**.
 
----
+**Nuevo Registro** no ficha: abre la carga de un empleado nuevo.
 
-## 🔑 Requisitos para empezar a usarlo
+## Marcar la salida
 
-- Tener el permiso de **Monitoreo de Asistencia en Tiempo Real** configurado en [Permisos por Rol](/user-guide/permisos-por-rol).
+En su tarjeta, tocá **Egreso**. Queda con la hora de ese momento.
 
----
+Si se fue más temprano, corregí la hora en [Registro Diario](/user-guide/registro-diario-fichaje).
 
-## 🎨 Botones y Pantallas: ¿Qué es cada cosa?
+> [!OJO] **Egresar todos** pone la hora actual a todos los que no marcaron salida. También a los de días anteriores: les quedan horas de más y hay que corregirlos uno por uno.
 
-| Botón / Columna | ¿Dónde está? | ¿Qué hace al tocarlo? |
+## Si algo no da
+
+| Qué ves | Por qué pasa | Qué hacer |
 |---|---|---|
-| 🚪 **Fichar Salida** | Al lado del empleado | Registra manualmente el egreso si el empleado olvidó fichar al retirarse. |
-
----
-
-## 📑 Guía Paso a Paso: ¿Cómo se usa?
-
-### Paso 1: Consultar el personal presente
-1. Revisá la lista para verificar que todo el personal del turno haya marcado el ingreso.
-
----
-
-## ⚠️ ¿Qué hacer si algo no sale bien? (Problemas Comunes)
-
-| ¿Qué te pasa? | ¿Por qué puede ser? | ¿Cómo se soluciona? |
-|---|---|---|
-| Un empleado está trabajando pero no aparece en la lista. | Olvidó fichar al llegar. | Indicale que marque su entrada en la app de fichaje o cargala manualmente. |
+| Alguien está trabajando y no aparece | No marcó la entrada | Tocá **Fichar Ingreso** con la hora en que llegó |
+| Aparece alguien que ya se fue | No marcó la salida | Tocá **Egreso** y corregí la hora |

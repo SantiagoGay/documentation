@@ -1,45 +1,21 @@
 # Mis Sesiones Activas
 
-> **¿Dónde está en el sistema?:** Menú principal → **Configuración** → **Acceso/Seguridad** → **Mis Sesiones Activas**  
-> **¿Quién lo usa?:** Todos los Usuarios del Sistema  
+Los lugares donde tu cuenta está abierta. Sirve si perdiste un celular o te olvidaste la sesión abierta en otra computadora.
 
----
+> [!DONDE] Configuración › **Mis Sesiones Activas**
 
-## 🎯 ¿Qué es y para qué sirve esta pantalla?
+La ve cualquiera, y cada uno ve solo las suyas.
 
-Permite visualizar todas las sesiones abiertas con tu cuenta de usuario en diferentes navegadores, computadoras o dispositivos móviles:
+## Cerrar tu cuenta en todos lados
 
-1. **Seguridad de cuenta:** Muestra la dirección IP, navegador, dispositivo y última hora de actividad de cada sesión.
-2. **Cierre de sesión remoto:** Permite cerrar sesiones abiertas en otros dispositivos (ejemplo: *si olvidaste cerrar sesión en una computadora pública*).
+1. Mirá la lista: fecha, IP y navegador de cada sesión.
+2. Tocá **Revocar TODAS las sesiones**.
+3. Confirmá.
 
----
+No se puede cerrar una sola: se cierran todas, incluida la que estás usando.
 
-## 🔑 Requisitos para empezar a usarlo
+> [!LISTO] al volver a entrar te pide la contraseña.
 
-- Estar logueado en el sistema.
-- Tener el permiso de **Consulta y Cierre de Sesiones de Usuario** configurado en [Permisos por Rol](/user-guide/permisos-por-rol).
+Si pensás que alguien la sabe, [cambiala](/user-guide/recuperar-contrasena) también.
 
----
-
-## 🎨 Botones y Pantallas: ¿Qué es cada cosa?
-
-| Botón / Campo | ¿Dónde está? | ¿Qué hace al tocarlo? |
-|---|---|---|
-| 🚪 **Cerrar Sesión** | Al lado de cada dispositivo | Desconecta la sesión remota en ese dispositivo. |
-| 🚫 **Cerrar Todas las Demás Sesiones** | Pie de pantalla | Cierra la sesión en todos los demás dispositivos conservando la actual. |
-
----
-
-## 📑 Guía Paso a Paso: ¿Cómo se usa?
-
-### Paso 1: Cerrar sesiones abiertas en otros equipos
-1. Revisá el listado de dispositivos activos.
-2. Tocá **Cerrar Todas las Demás Sesiones**.
-
----
-
-## ⚠️ ¿Qué hacer si algo no sale bien? (Problemas Comunes)
-
-| ¿Qué te pasa? | ¿Por qué puede ser? | ¿Cómo se soluciona? |
-|---|---|---|
-| Reconocés una IP desconocida. | Posible acceso no autorizado o uso de datos móviles. | Cerrá la sesión sospechosa y cambiá tu contraseña inmediatamente. |
+Para cerrar un equipo que entra con PIN, usá **Cerrar sesiones** en [Usuarios con PIN](/user-guide/usuarios-con-pin).

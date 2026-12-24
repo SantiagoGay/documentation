@@ -1,43 +1,28 @@
-# Turnos de Mesa
+# Turnos
 
-> **¿Dónde está en el sistema?:** Menú principal → **Configuración** → **Tablas Sistema** → **Turnos**  
-> **¿Quién lo usa?:** Encargados de Salón y Administradores  
+Las franjas del día del local: almuerzo, merienda, cena. Con ellas se arma el reporte Ventas por Turnos.
 
----
+> [!DONDE] Configuración › Tablas del Sistema › **Turnos**
 
-## 🎯 ¿Qué es y para qué sirve esta pantalla?
+No abren ni cierran nada, y no son los horarios del personal: esos están en [Turnos y Horarios](/user-guide/turnos-y-horarios-fichaje).
 
-Permite definir las franjas horarias operativas de las mesas (ejemplo: *Almuerzo 12:00 a 16:00, Cena 20:00 a 01:00*):
+## Crear o cambiar un turno
 
-1. **Franjas operativas:** Segmenta las ventas de mesas por turno de servicio.
+1. Tocá **Nuevo Turno**, o **Editar** en uno que ya existe.
+2. Escribí el nombre.
+3. En **Hora inicio** y **Hora fin**, poné horas enteras, de 0 a 23.
+4. Tocá **Guardar Turno**.
 
----
+> [!LISTO] el turno aparece en la línea de tiempo, en su franja.
 
-## 🔑 Requisitos para empezar a usarlo
+Puede cruzar la medianoche: una cena de 20 a 2 se carga así.
 
-- Tener el permiso de **Configuración de Turnos de Servicio de Salón** configurado en [Permisos por Rol](/user-guide/permisos-por-rol).
+> [!OJO] No hagas que un turno empiece a la misma hora en que termina el anterior. El reporte cuenta la última hora completa: un turno de 12 a 16 llega hasta las 16:59. Empezá el siguiente a las 17, o esas ventas se cuentan dos veces.
 
----
+## Si algo no da
 
-## 🎨 Botones y Pantallas: ¿Qué es cada cosa?
-
-| Botón / Campo | ¿Dónde está? | ¿Qué hace al tocarlo? |
+| Qué ves | Por qué pasa | Qué hacer |
 |---|---|---|
-| ➕ **Nuevo Turno** | Esquina superior | Registra una nueva franja horaria para el salón. |
-
----
-
-## 📑 Guía Paso a Paso: ¿Cómo se usa?
-
-### Paso 1: Configurar franja de servicio
-1. Tocá **Nuevo Turno**.
-2. Escribí el nombre y fijá el horario de inicio y fin.
-3. Tocá **Guardar**.
-
----
-
-## ⚠️ ¿Qué hacer si algo no sale bien? (Problemas Comunes)
-
-| ¿Qué te pasa? | ¿Por qué puede ser? | ¿Cómo se soluciona? |
-|---|---|---|
-| Las mesas abiertas a la tarde no se computan. | Hay una brecha de horario no cubierta entre los turnos Almuerzo y Cena. | Ajustá los horarios para cubrir todo el rango operativo. |
+| «Este turno se solapa con otro turno existente» | Las horas se pisan | Cambiá el inicio o el fin |
+| Una venta no figura en ningún turno | Se abrió en una hora sin turno | Estirá uno de los turnos |
+| La suma de los turnos da más que las ventas | Un turno empieza a la hora en que termina otro | Dejá una hora de diferencia |

@@ -1,42 +1,45 @@
 # Cierres Contables
 
-> **¿Dónde está en el sistema?:** Menú principal → **Finanzas** → **Facturación AFIP** → **Cierres Contables**  
-> **¿Quién lo usa?:** Contadores y Gerentes de Finanzas  
+Juntás los gastos de un período, los trabás para que nadie los cambie y bajás los archivos para el contador.
 
----
+> [!DONDE] Finanzas › **Cierres Contables**
 
-## 🎯 ¿Qué es y para qué sirve esta pantalla?
+Aparece si la organización usa factura electrónica. No tiene que ver con el [cierre de caja](/user-guide/arqueos-de-caja).
 
-Permite realizar bloqueos o cierres contables periódicos (mensuales o anuales) para congelar la modificación de ventas y gastos pasados:
+## Armar un cierre
 
-1. **Inmovilización de períodos cerrados:** Impide que los usuarios editen o borren comprobantes de meses cuya declaración jurada ya fue presentada a AFIP.
+El cierre se arma desde la lista de gastos, no desde acá.
 
----
+1. Entrá a [Gastos](/user-guide/gastos).
+2. Filtrá con **Desde** y **Hasta**, y tocá **Buscar**.
+3. Tildá los gastos que van.
+4. Tocá **Aplicar a un cierre**, en la barra de abajo.
+5. Escribí el **Nombre del cierre nuevo**, por ejemplo «Cierre de abril».
+6. Tocá **Guardar**.
 
-## 🔑 Requisitos para empezar a usarlo
+> [!LISTO] dice «El cierre fue guardado correctamente» y cuántos gastos entraron.
 
-- Tener el permiso de **Ejecución y Bloqueo de Cierres Contables** configurado en [Permisos por Rol](/user-guide/permisos-por-rol).
+Entran solo los gastos que tildaste, no todo el mes.
 
----
+## Bajar los archivos para el contador
 
-## 🎨 Botones y Pantallas: ¿Qué es cada cosa?
+1. Entrá a **Cierres Contables** y buscá el cierre.
+2. Tocá **Libro IVA Compras** para el Excel.
+3. Tocá **TXT comprobantes** y **TXT de alícuotas** si te los pide el contador.
 
-| Botón / Campo | ¿Dónde está? | ¿Qué hace al tocarlo? |
+## Corregir o sacar un gasto ya cerrado
+
+Solo lo hace el dueño. Para corregirlo, lo edita desde [Gastos](/user-guide/gastos), como cualquier otro. Para sacarlo:
+
+1. Tocá **Ver** en el cierre.
+2. Buscá el gasto y tocá **Quitar del cierre**.
+
+> [!OJO] **Eliminar** un cierre suelta todos sus gastos. No se puede deshacer.
+
+## Si algo no da
+
+| Qué ves | Por qué pasa | Qué hacer |
 |---|---|---|
-| 🔒 **Cerrar Período** | Esquina superior | Congela las operaciones comprendidas hasta la fecha elegida. |
-
----
-
-## 📑 Guía Paso a Paso: ¿Cómo se usa?
-
-### Paso 1: Bloquear un período contable finalizado
-1. Seleccioná la fecha límite de cierre (ejemplo: *31/05/2026*).
-2. Tocá **Cerrar Período**.
-
----
-
-## ⚠️ ¿Qué hacer si algo no sale bien? (Problemas Comunes)
-
-| ¿Qué te pasa? | ¿Por qué puede ser? | ¿Cómo se soluciona? |
-|---|---|---|
-| Un usuario necesita corregir un comprobante cerrado. | El período está bloqueado. | Solamente un usuario administrador puede reabrir temporalmente un período contable. |
+| Falta un gasto en el Libro IVA | No se tildó al armar el cierre | El dueño lo tilda en **Gastos** y lo suma al cierre que ya existe |
+| No podés editar un gasto | Está en un cierre | Pedíselo al dueño |
+| Un gasto cerrado sigue a pagar | El cierre no cambia lo que se debe | Pagalo igual, desde [Pagar](/user-guide/pagar) |

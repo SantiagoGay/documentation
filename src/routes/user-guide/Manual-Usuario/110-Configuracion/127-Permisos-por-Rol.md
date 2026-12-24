@@ -1,59 +1,58 @@
-# Permisos por Rol (Matriz de Seguridad)
+# Permisos por Rol
 
-> **¿Dónde está en el sistema?:** Menú principal → **Configuración** → **Acceso/Seguridad** → **Permisos por Rol**  
-> **¿Quién lo usa?:** Administradores del Sistema  
+Acá cambiás qué puede hacer cada rol: quién cobra, quién hace descuentos, quién ve los montos.
 
----
+> [!DONDE] Configuración › Acceso y Seguridad › **Permisos por Rol**
 
-## 🎯 ¿Qué es y para qué sirve esta pantalla?
+La usan el dueño y el encargado. Los roles ya vienen con permisos: entrá solo si querés cambiar algo.
 
-La pantalla de **Permisos por Rol** es la matriz central de control de seguridad del sistema PaxaPOS:
+## Cambiar lo que puede un rol
 
-1. **Control de acceso por módulo:** Permite activar o desactivar casilla por casilla qué módulos y pantallas puede ver o usar cada rol (ejemplo: *impedir que un mozo vea el resumen de caja o que un cajero modifique precios del menú*).
-2. **Autorización de acciones críticas:** Define quiénes pueden anular productos, hacer descuentos, cerrar cajas o anular facturas.
-3. **Seguridad del local:** Garantiza la confidencialidad de la información financiera ajustando los niveles de visibilidad para cada puesto de trabajo.
+1. En **Seleccione un rol...**, elegí el rol.
+2. Tocá la solapa del tema: **Ventas**, **Finanzas**, **Reportes**.
+3. Buscá la función y tocá la flecha para ver sus permisos.
+4. Tildá o destildá lo que necesites.
+5. Tocá **Guardar**, arriba.
 
----
+> [!LISTO] aparece «Se guardaron N permisos correctamente».
 
-## 🔑 Requisitos para empezar a usarlo
+No se guarda solo. Si salís sin tocar **Guardar**, el cambio se pierde.
 
-- Tener la sesión iniciada con una cuenta que posea perfil **Administrador Principal**.
-- Tener creados los roles de usuario en el módulo de [Roles](/user-guide/roles).
+> [!OJO] El interruptor grande de una función prende todo, también eliminar. Para dar un solo permiso, usá la flecha.
 
----
+## Los cambios más pedidos
 
-## 🎨 Botones y Pantallas: ¿Qué es cada cosa?
-
-| Botón / Campo | ¿Dónde está? | ¿Qué hace al tocarlo / cambiarlo? |
+| Que el rol pueda… | Solapa › función | Tildá |
 |---|---|---|
-| 👥 **Selector de Rol** | Encabezado superior | Selecciona el perfil al que se le ajustarán los permisos (ejemplo: *Cajero, Mozo, Cocinero*). |
-| ☑️ **Casilla de Verificación (Checkbox)** | En la matriz de módulos | Activa (permitido) o desactiva (bloqueado) el acceso a una pantalla específica. |
-| 🟩 **Marcar Todo** | Encabezado de columna | Concede acceso completo a todas las pantallas de una categoría. |
-| 🟥 **Desmarcar Todo** | Encabezado de columna | Quita todos los accesos del rol seleccionado. |
-| 💾 **Guardar Matriz de Permisos** | Botón flotante inferior | Aplica y guarda los cambios de permisos inmediatamente. |
+| Hacer descuentos | Ventas › Salón | `agregar_descuento` |
+| Anular una mesa | Ventas › Salón | `anular_mesa` |
+| Confirmar cobros pendientes | Ventas › Cajero | `aprobar_pago` |
+| Abrir y cerrar caja | Finanzas › Arqueo de Caja | `abrir_arqueo` y `cerrar_arqueo` |
+| Ver los montos | Reportes › Números y Montos | El interruptor |
 
----
+## Copiar los permisos de otro rol
 
-## 📑 Guía Paso a Paso: ¿Cómo se usa?
+1. Elegí el rol que querés cambiar.
+2. Tocá **Clonar** y elegí de cuál copiar.
+3. Tocá **Clonar** otra vez.
 
-### Paso 1: Seleccionar el rol a configurar
-1. En la parte superior de la pantalla, elegí el **Rol** que querés editar en el listado desplegable (ejemplo: *Mozo*).
-2. La matriz mostrará todas las secciones del sistema (Ventas, Compras, Stock, Finanzas, Reportes, Configuración).
+Se aplica en el momento y reemplaza todo lo que tenía ese rol.
 
-### Paso 2: Activar o desactivar permisos específicos
-1. Navegá por los módulos de la matriz.
-2. Marcá la casilla ☑️ en los módulos donde querés dar acceso.
-3. Desmarcá la casilla ☐ en las funciones restringidas (ejemplo: desmarcar *Anulaciones de Venta* para el mozo).
+## Ver qué puede hacer una persona
 
-### Paso 3: Guardar y aplicar los cambios
-1. Tocá el botón verde **Guardar Matriz de Permisos** en el pie de la pantalla.
-2. Los cambios se aplicarán de inmediato para todos los usuarios pertenecientes a ese rol.
+- **Por usuario:** elegís a alguien y ves qué puede y por qué.
+- **¿Quién puede…?:** elegís un permiso y ves quiénes lo tienen.
 
----
+## Volver a los permisos de fábrica
 
-## ⚠️ ¿Qué hacer si algo no sale bien? (Problemas Comunes)
+Elegí el rol, tocá **Defaults** y después **Guardar**.
 
-| ¿Qué te pasa? | ¿Por qué puede ser? | ¿Cómo se soluciona? |
+> [!OJO] **Restablecer permisos por defecto** es otra cosa: borra los cambios de todos los roles y no se puede deshacer.
+
+## Si algo no da
+
+| Qué ves | Por qué pasa | Qué hacer |
 |---|---|---|
-| Un usuario sigue viendo un módulo desmarcado. | El usuario tiene la sesión abierta en su dispositivo. | Solicitale al usuario que cierre la sesión y vuelva a ingresar para refrescar sus permisos. |
-| Ningún usuario puede ingresar a una pantalla. | Se desmarcó por error la casilla para el rol Administrador. | Ingresá con la cuenta principal y volvé a marcar el permiso en la matriz. |
+| Le saqué todo a un rol y sigue pudiendo | Un rol vacío vuelve a los permisos de fábrica | Dejale al menos un permiso, o quitá a la persona |
+| Le saqué un permiso al Dueño y sigue igual | El dueño puede todo siempre | Dale otro rol a esa persona |
+| Un permiso está tildado y no se puede sacar | Lo incluye otro permiso | Leé **Incluido por** y destildá ese |
