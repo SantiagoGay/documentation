@@ -3,13 +3,18 @@
 <div id="arca-facturacion"></div>
 
 > 🎯 **¿Para qué sirve esto?**  
-> Para poder comenzar a facturar necesitamos que nos conectes con ARCA. Seguí estos pasos una única vez y ya queda configurado.
+> Para poder facturar desde el sistema. Los pasos 1 y 2 se hacen una sola vez en el sitio de ARCA (ex AFIP); el último, en el sistema: Menú principal → **Finanzas** → **Facturación AFIP** → **Puntos de Venta (PDVs)**.
 
 ---
 
 ## ⚠️ **REQUISITO OBLIGATORIO**
 
 > **Recordá que para realizar este trámite debés poseer clave fiscal de nivel 3 en ARCA.**
+
+Además, en el sistema:
+
+- Tener cargados la razón social, el CUIT y la condición frente al IVA en [Información Fiscal](/user-guide/info-fiscal-comercio).
+- Tener el permiso **AFIP** (solapa **Finanzas**) en [Permisos por Rol](/user-guide/permisos-por-rol).
 
 ---
 
@@ -30,7 +35,7 @@ _Pantalla de ingreso a ARCA con Clave Fiscal_
 
 **🔹 PASO 2:** **Ingresar el CUIT**, presionar "Siguiente" luego ingresar la clave y seleccionar "Ingresar"
 
-**🔹 PASO 3:** **Seleccionar la opción** "Administrador de Relaciones de Clave Fiscal"
+**🔹 PASO 3:** **Seleccionar la opción** "Administrador de relaciones"
 
 ![Administrador de Relaciones](images/afip/2-Administrador-relaciones.webp)
 _Menú principal con opción de Administrador de Relaciones_
@@ -68,17 +73,7 @@ _Menú desplegable de ARCA mostrando WebServices_
 
 <div id="elegir-servicio"></div>
 
-#### **🎯 Tipos de servicios disponibles:**
-
-| Tipo de Factura                          | Servicio que debés buscar                |
-| ---------------------------------------- | ---------------------------------------- |
-| **Facturas electrónicas A, B, C o M**    | "Facturación Electrónica"                |
-| **Facturas electrónicas de exportación** | "Facturación electrónica de exportación" |
-| **Facturas electrónicas T de turismo**   | "Web Service Comprobantes T"             |
-
-#### **⚠️ Importante:**
-
-_Si necesitás realizar distintos tipos de facturas (por Ej. A y E) debe repetir los pasos del 1.3A al 1.9 seleccionando en cada caso el servicio que corresponda al tipo de factura._
+**🔹 PASO ÚNICO:** **Seleccionar** el servicio "Facturación Electrónica". Sirve para las facturas A, B, C o M. Si hacés facturas de exportación o de turismo, consultá con soporte antes de seguir.
 
 ---
 
@@ -98,7 +93,7 @@ _Campo para buscar representante_
 ![Ingresar CUIT Representante](images/afip/7-Representante.webp)
 _Ingreso del CUIT del representante autorizado_
 
-**🔹 PASO 3:** **Se le indicará** que el CUIT pertenece a VILAR ALEJANDRO ERNESTO
+**🔹 PASO 3:** **Revisar** que el CUIT sea el que escribiste: ARCA muestra al lado el nombre de su titular. Presionar "Confirmar"
 
 #### **⚠️ Nota importante:**
 
@@ -112,10 +107,12 @@ _Ignorá el mensaje de ARCA en rojo sobre el computador fiscal y la "Advertencia
 
 #### **📋 Paso final:**
 
-**🔹 PASO FINAL:** **Presione confirmar** nuevamente
+**🔹 PASO FINAL:** **Presionar "Confirmar"** nuevamente
 
 ![Confirmar Relación](images/afip/8-Confirmar-representante.webp)
 _Botón de confirmación final de la relación_
+
+✅ **Quedó bien si:** en el sistema, **Puntos de Venta (PDVs)** ya no avisa que ARCA no autoriza. Puede tardar unos minutos.
 
 ---
 
@@ -135,7 +132,7 @@ Habilitar la opción "Administración de puntos de venta y domicilios".
 
 #### **📋 Paso a paso:**
 
-**🔹 PASO 1:** **Ingresar a** "Administrador de Relaciones de Clave Fiscal"
+**🔹 PASO 1:** **Ingresar a** "Administrador de relaciones"
 
 ![Administrador Relaciones](images/afip/2-Administrador-relaciones.webp)
 _Acceso al administrador de relaciones_
@@ -208,15 +205,8 @@ _Formulario completo para crear punto de venta_
 | -------------------------- | -------------------------------------------------- |
 | **MONOTRIBUTISTA**         | "Factura Electrónica - Monotributo - Web Services" |
 | **RESPONSABLE INSCRIPTO**  | "RECE para aplicativos y Web Services"             |
-| **FACTURA DE EXPORTACIÓN** | "Comprobantes de Exportación - Web Services"       |
 
-#### **⚠️ Importante:**
-
-_Asegurate de seleccionar la opción correcta en el campo "Sistema 1":_
-
-**🔸 Si sos MONOTRIBUTISTA:** "Factura Electrónica - Monotributo - Web Services"  
-**🔸 Si sos RESPONSABLE INSCRIPTO:** "RECE para aplicativos y web services"  
-**🔸 Si emites FACTURA DE EXPORTACIÓN:** "Comprobantes de Exportación - Web Services"
+⚠️ **Ojo:** ARCA trae otra opción ya elegida en "Sistema". Si la dejás, el punto de venta no sirve para facturar desde el sistema y hay que crear otro.
 
 ---
 
@@ -230,32 +220,25 @@ _Asegurate de seleccionar la opción correcta en el campo "Sistema 1":_
 
 ---
 
+### **🔄 2.5 Traer el punto de venta al sistema**
+
+#### **📋 Paso a paso:**
+
+**🔹 PASO 1:** **Entrar en el sistema** a **Finanzas** → **Facturación AFIP** → **Puntos de Venta (PDVs)** y bajar hasta **Puntos de venta en ARCA**. La lista se carga sola
+
+**🔹 PASO 2:** **Tocar Adoptar** en el que creaste. Tiene que decir **Habilitado**
+
+**🔹 PASO 3:** **Revisar los mozos tildados**, que son los que hoy no pueden facturar, y tocar **Asignar a los elegidos**
+
+**🔹 PASO 4:** **Tocar Editar**, completar **Fecha de inicio de actividades** e **Ingresos brutos** y tocar **Guardar**
+
+✅ **Quedó bien si:** el punto de venta dice **Habilitado** y que ya está en el sistema.
+
+⚠️ **Ojo:** no hay modo de prueba. La primera factura que hagas es real y se anula con una nota de crédito desde [Tickets Fiscales](/user-guide/tickets-fiscales).
+
+Más detalle en [Puntos de Venta](/user-guide/puntos-de-venta-pdv).
+
 ---
-
-### **📞 2.5 Notificar al soporte técnico**
-
-#### **📋 Paso obligatorio:**
-
-**🔹 IMPORTANTE:** **Una vez completados todos los pasos anteriores en ARCA**, deberás **notificarnos inmediatamente** para que podamos configurar el PVD (Punto de Venta) en tu comercio.
-
-#### **📧 ¿Cómo notificar?**
-
-- **WhatsApp:** <a href="https://wa.me/17867553113?text=Hola!%20Ya%20complet%C3%A9%20la%20configuraci%C3%B3n%20en%20ARCA%20y%20necesito%20que%20configuren%20mi%20PVD%20para%20facturaci%C3%B3n%20electr%C3%B3nica.%20Mi%20CUIT%20es:%20__%20y%20el%20punto%20de%20venta%20creado%20es:%20__" target="_blank">+1 (786) 755-3113</a> _¡Click para chatear directamente en nueva pestaña!_
-
-#### **📋 Información que debés proporcionar:**
-
-- ✅ **CUIT del comercio**
-- ✅ **Número del punto de venta creado** (ej: 3)
-- ✅ **Nombre fantasía asignado** (ej: "Factura Electrónica")
-- ✅ **Tipo de sistema seleccionado** (Monotributo/Responsable Inscripto/Exportación)
-
-#### **⏱️ Tiempo de configuración:**
-
-Una vez recibida la notificación, nuestro equipo técnico configurará tu PVD en **24-48 horas hábiles**.
-
-#### **⚠️ Recordá:**
-
-Sin esta notificación, **no podrás comenzar a facturar electrónicamente**, aunque hayas completado todos los pasos en ARCA.
 
 ## 🎯 **Resumen del proceso completo**
 
@@ -264,11 +247,11 @@ Sin esta notificación, **no podrás comenzar a facturar electrónicamente**, au
    ↓
 🔗 2. Habilitás el servicio de facturación electrónica
    ↓
-👤 3. Asignás a VILAR ALEJANDRO ERNESTO como representante
+👤 3. Asignás como representante al CUIT 20303683268
    ↓
 🏪 4. Creás un punto de venta electrónico
    ↓
-✅ 5. Confirmás toda la configuración
+✅ 5. Lo adoptás en el sistema y lo asignás a los mozos
 
 🎉 ¡Ya podés facturar electrónicamente!
 ```
@@ -279,12 +262,19 @@ Sin esta notificación, **no podrás comenzar a facturar electrónicamente**, au
 
 - **"No tengo clave fiscal nivel 3"** → Debés tramitarla en ARCA primero
 - **"No aparece el servicio"** → Verificá que estés en la sección correcta de WebServices
-- **"Error al asignar representante"** → Verificá que el CUIT 20306836268 esté bien escrito
+- **"Error al asignar representante"** → Verificá que el CUIT 20303683268 esté bien escrito
+- **"Falta la CUIT de la organización."** → Cargala en [Información Fiscal](/user-guide/info-fiscal-comercio)
+- **"ARCA todavía no autoriza…"** → Falta la sección 1, o la hiciste recién: esperá unos minutos y volvé a entrar
+- **"Tu organización no tiene puntos de venta para web service en ARCA."** → Creá uno con la sección 2 y revisá el campo "Sistema"
+- **El punto de venta dice "Es de CAEA…"** → Creá otro en ARCA con el "Sistema" de la tabla del punto 2.3
+- **Dice "Bloqueado"** → Desbloquealo en ARCA
+- **Dice "Dado de baja"** → Ya no sirve: creá otro en ARCA
+- **"No pudimos conectarnos con ARCA."** → Esperá unos minutos y tocá **Reintentar**
 
 ### **📞 ¿Necesitás ayuda?**
 
 Este proceso es técnico y específico de ARCA. Si tenés dudas, consultá con:
 
 - **Contador:** Para aspectos fiscales
-- **Soporte técnico:** Para la integración
+- **Soporte técnico:** Para la conexión con el sistema, por <a href="https://wa.me/17867553113" target="_blank">WhatsApp al +1 (786) 755-3113</a>
 - **ARCA:** Para problemas con la plataforma oficial

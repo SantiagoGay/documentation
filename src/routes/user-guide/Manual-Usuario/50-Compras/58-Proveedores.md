@@ -1,22 +1,19 @@
 # Proveedores
 
-> **¿Dónde está en el sistema?:** Menú principal → **Compras** → **Catálogo** → **Proveedores**  
-> **¿Quién lo usa?:** Compradores, Contadores y Administradores  
+> **¿Dónde está en el sistema?:** Menú principal → **Compras y pagos** → **Consultar** → **Proveedores**  
+> **¿Quién lo usa?:** Encargados, Compradores y Dueños  
 
 ---
 
 ## 🎯 ¿Qué es y para qué sirve esta pantalla?
 
-Permite administrar la agenda de proveedores del establecimiento:
-
-1. **Ficha de proveedores:** Razón Social, CUIT, teléfono, dirección, correo electrónico y datos bancarios para pagos.
-2. **Histórico comercial:** Vinculación directa con órdenes de compra, comprobantes ingresados y cuenta corriente.
+La agenda de quienes te venden: datos, CBU y los impuestos que traen sus facturas. Al [cargar un gasto](/user-guide/gasto-manual), un proveedor nuevo se crea solo: usá esta pantalla para completar la ficha.
 
 ---
 
 ## 🔑 Requisitos para empezar a usarlo
 
-- Tener el permiso de **Administración de Proveedores** configurado en [Permisos por Rol](/user-guide/permisos-por-rol).
+- Tener el permiso **Proveedores** (solapa **Finanzas**) en [Permisos por Rol](/user-guide/permisos-por-rol).
 
 ---
 
@@ -24,18 +21,36 @@ Permite administrar la agenda de proveedores del establecimiento:
 
 | Botón / Campo | ¿Dónde está? | ¿Qué hace al tocarlo? |
 |---|---|---|
-| ➕ **Nuevo Proveedor** | Esquina superior | Abre el formulario para registrar un proveedor. |
-| 📋 **Cuenta Corriente** | Al lado del proveedor | Muestra el estado de deudas y facturas impagas. |
+| ➕ **Nuevo Proveedor** | Arriba | Abre la ficha vacía. |
+| 🔎 **Traer datos de ARCA** | Ficha, al escribir el CUIT | Completa nombre y domicilio. |
+| 👁️ **Ver proveedor** | En cada fila | Muestra sus datos y la **Cuenta corriente**. |
+| ⌄ **Flechita** | Al lado de **Ver proveedor** | Abre **Editar**. |
+| 🔗 **Unificar** | Junto al buscador | Junta un proveedor cargado dos veces. |
 
 ---
 
 ## 📑 Guía Paso a Paso: ¿Cómo se usa?
 
 ### Paso 1: Registrar un nuevo proveedor
-1. Tocá el botón **Nuevo Proveedor**.
-2. Ingresá la **Razón Social**, **CUIT** y **Condición de IVA**.
-3. Añadí los datos de contacto y teléfonos de pedidos.
-4. Tocá **Guardar**.
+1. Tocá **Nuevo Proveedor**.
+2. En **Tipo Doc.** dejá CUIT y escribí el **Número**.
+3. Si aparece **Traer datos de ARCA**, tocalo.
+4. Completá lo que tengas y tocá **Guardar Proveedor**.
+
+✅ **Quedó bien si:** dice «El proveedor se guardó correctamente.»
+
+### Paso 2: Elegir qué impuestos traen sus facturas
+1. Tocá la flechita y **Editar**.
+2. En **Percepciones e Impuestos en Facturas**, tildá las percepciones y el IVA que trae su factura.
+3. Tocá **Guardar Proveedor**. Al cargar un gasto suyo, aparecen en **Más datos**.
+
+### Paso 3: Unir un proveedor repetido
+1. Tildá **Nombres Duplicados** y tocá **Buscar** para encontrarlos.
+2. Tocá **Unificar**.
+3. Elegí el que sobra en **Proveedor a eliminar** y el que queda en **Proveedor destino**.
+4. Tocá **Unificar**.
+
+⚠️ **Ojo:** fijate bien cuál es cuál: el de **Proveedor a eliminar** desaparece.
 
 ---
 
@@ -43,4 +58,7 @@ Permite administrar la agenda de proveedores del establecimiento:
 
 | ¿Qué te pasa? | ¿Por qué puede ser? | ¿Cómo se soluciona? |
 |---|---|---|
-| El CUIT ya se encuentra registrado. | El proveedor ya fue dado de alta con anterioridad. | Buscá en la barra de búsqueda por Razón Social o CUIT. |
+| «El Cuit ya existe». | Ya está cargado, quizás con otro nombre. | Buscalo por CUIT. |
+| «CUIT inválido». | Falta o sobra un número. | Copialo de la factura. |
+| «El CBU debe tener exactamente 22 dígitos». | Está incompleto. | Revisalo, o usá **Alias CBU**. |
+| Al cargar el gasto no sale una percepción. | No está tildada en el proveedor. | Tildala con el paso 2. |

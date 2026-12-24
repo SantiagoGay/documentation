@@ -1,21 +1,24 @@
 # Tipos de Impuesto
 
-> **¿Dónde está en el sistema?:** Menú principal → **Configuración** → **Tablas Sistema** → **Tipos de Impuesto**  
+> **¿Dónde está en el sistema?:** Esta pantalla la ve solo la administración de la plataforma. En tu local, el impuesto se elige en cada producto y en cada proveedor  
 > **¿Quién lo usa?:** Contadores y Administradores  
 
 ---
 
 ## 🎯 ¿Qué es y para qué sirve esta pantalla?
 
-Permite administrar las alícuotas impositivas aplicables a productos y gastos (ejemplo: *IVA 21%, IVA 10.5%, IVA 0% Exento, Percepciones IIBB, Impuestos Internos*):
+La lista de impuestos es la misma para todas las organizaciones y ya viene cargada (ejemplo: *IVA 21 %, 10,5 %, 27 %, 0 %, percepciones*). Vos solo elegís cuál usar:
 
-1. **Configuración impositiva:** Tabla de impuestos requerida para la facturación fiscal AFIP/ARCA y liquidación de tributos.
+1. **En lo que vendés:** El impuesto de cada producto.
+2. **En lo que comprás:** Las percepciones que trae la factura de cada proveedor.
+
+Tu condición frente al IVA está en [ARCA y Facturación](/user-guide/arca-y-facturacion).
 
 ---
 
 ## 🔑 Requisitos para empezar a usarlo
 
-- Tener el permiso de **Configuración de Alícuotas Impositivas** configurado en [Permisos por Rol](/user-guide/permisos-por-rol).
+- Tener permiso para editar productos o proveedores. Fijate cuál es en [Agregar Producto](/user-guide/agregar-producto) y en [Proveedores](/user-guide/proveedores).
 
 ---
 
@@ -23,17 +26,24 @@ Permite administrar las alícuotas impositivas aplicables a productos y gastos (
 
 | Botón / Campo | ¿Dónde está? | ¿Qué hace al tocarlo? |
 |---|---|---|
-| ➕ **Nuevo Impuesto** | Esquina superior | Registra una nueva alícuota o tipo de impuesto. |
+| 🧾 **Impuesto** | Ficha del producto | El IVA con el que se factura. |
+| 📋 **Percepciones e Impuestos en Facturas** | Ficha del proveedor | Los impuestos que traen sus facturas. |
 
 ---
 
 ## 📑 Guía Paso a Paso: ¿Cómo se usa?
 
-### Paso 1: Configurar una alícuota de IVA
-1. Tocá **Nuevo Impuesto**.
-2. Escribí la descripción y el porcentaje (ejemplo: 21.00).
-3. Asigná el código AFIP correspondiente.
-4. Tocá **Guardar**.
+### Paso 1: Elegir el IVA de un producto
+1. Abrí el producto, o creá uno en [Agregar Producto](/user-guide/agregar-producto).
+2. En **Impuesto**, elegí el que corresponde.
+3. Guardá.
+
+### Paso 2: Cargar las percepciones de un proveedor
+1. Abrí la ficha del [proveedor](/user-guide/proveedores).
+2. En **Percepciones e Impuestos en Facturas**, tildá los que traen sus facturas.
+3. Guardá.
+
+✅ **Quedó bien si:** al [cargar un gasto](/user-guide/gasto-manual) de ese proveedor, aparecen en **Más datos**.
 
 ---
 
@@ -41,4 +51,5 @@ Permite administrar las alícuotas impositivas aplicables a productos y gastos (
 
 | ¿Qué te pasa? | ¿Por qué puede ser? | ¿Cómo se soluciona? |
 |---|---|---|
-| La factura electrónica da error de alícuota. | El código AFIP del impuesto no coincide con los códigos reconocidos por el webservice. | Verificá el código AFIP (ejemplo: 5 para IVA 21%, 4 para IVA 10.5%). |
+| Un producto se factura con otro IVA. | Tiene elegido otro impuesto. | Cambialo en **Impuesto**, en la ficha del producto. |
+| Al cargar una factura no aparece la percepción. | No está tildada en ese proveedor. | Hacé el paso 2. |

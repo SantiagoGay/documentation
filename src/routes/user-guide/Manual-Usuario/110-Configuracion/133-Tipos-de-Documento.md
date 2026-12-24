@@ -1,21 +1,21 @@
 # Tipos de Documento
 
-> **¿Dónde está en el sistema?:** Menú principal → **Configuración** → **Tablas Sistema** → **Tipos de Documento**  
+> **¿Dónde está en el sistema?:** Menú principal → **Configuración** → **Tablas del Sistema** → **Tipos de Documento**  
 > **¿Quién lo usa?:** Administradores  
 
 ---
 
 ## 🎯 ¿Qué es y para qué sirve esta pantalla?
 
-Permite administrar la tabla de tipos de identificación tributaria y personal usados en el sistema (ejemplo: *DNI, CUIT, CUIL, Pasaporte, Cédula*):
+Es una lista solo para mirar: los tipos de documento son iguales para todas las organizaciones y los administra la plataforma. El de cada cliente se elige en [su ficha](/user-guide/clientes):
 
-1. **Documentación de clientes:** Configuración de formatos de documentos para la emisión fiscal.
+1. **Documentación de clientes:** Hay *CUIT, CUIL, DNI, Pasaporte, Cédula de Identidad, Libreta de Enrolamiento, Libreta Cívica* y *Sin identificar*.
 
 ---
 
 ## 🔑 Requisitos para empezar a usarlo
 
-- Tener el permiso de **Configuración de Tabla de Tipos de Documento** configurado en [Permisos por Rol](/user-guide/permisos-por-rol).
+- Para ver la lista, tener el permiso **Configuración General** (solapa **Sistema**) con `editar` tildado, en [Permisos por Rol](/user-guide/permisos-por-rol).
 
 ---
 
@@ -23,16 +23,18 @@ Permite administrar la tabla de tipos de identificación tributaria y personal u
 
 | Botón / Campo | ¿Dónde está? | ¿Qué hace al tocarlo? |
 |---|---|---|
-| ➕ **Nuevo Tipo de Documento** | Esquina superior | Registra una nueva identificación personal o fiscal. |
+| 🔎 **Buscar** | Arriba de la lista | Encuentra un tipo de documento. |
+| 🔒 **Nuevo**, **Editar** y **Borrar** | En la lista | No funcionan para tu organización: solo los usa la plataforma. |
 
 ---
 
 ## 📑 Guía Paso a Paso: ¿Cómo se usa?
 
-### Paso 1: Agregar un tipo de documento
-1. Tocá **Nuevo Tipo de Documento**.
-2. Escribí el nombre y código AFIP.
-3. Tocá **Guardar**.
+### Paso 1: Cargarle el documento a un cliente
+1. Entrá a [Clientes](/user-guide/clientes) y abrí la ficha.
+2. En **Tipo Documento**, elegí el que corresponde.
+3. Escribí el **Número de documento**.
+4. Elegí su **Iva Responsabilidad** y tocá **Actualizar**.
 
 ---
 
@@ -40,4 +42,5 @@ Permite administrar la tabla de tipos de identificación tributaria y personal u
 
 | ¿Qué te pasa? | ¿Por qué puede ser? | ¿Cómo se soluciona? |
 |---|---|---|
-| AFIP rechaza la facturación A. | El código AFIP asignado al tipo de documento es erróneo. | Verificá el código numérico asignado en las tablas de AFIP (80 para CUIT, 96 para DNI). |
+| ARCA rechaza la Factura A. | El cliente no tiene CUIT, o está incompleto. | Elegí **CUIT** en su ficha y escribí los 11 números. |
+| «Este catálogo es global…». | Quisiste crear, editar o borrar un tipo. | No hace falta: elegí uno de los que ya están. |

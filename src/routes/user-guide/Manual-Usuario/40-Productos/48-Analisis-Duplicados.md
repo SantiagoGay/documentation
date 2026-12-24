@@ -1,14 +1,16 @@
 # Buscar Duplicados
 
-> **Dónde está:** Productos → **Buscar Duplicados**
-> **Para qué sirve:** detecta automáticamente productos con nombres parecidos o iguales, y los fusiona.
+> **Dónde está:** Productos → Gestión Avanzada → **Buscar Duplicados**
+> **Para qué sirve:** encuentra productos cargados dos veces y los junta en uno, para que las ventas y el stock no queden repartidos.
 > **Quién lo usa:** administradores.
 
 ---
 
 ## 🧭 Antes de entrar acá
 
-Antes de crear un producto que ya podría existir con otro nombre, conviene chequear acá. Y si comprás lo mismo a otro proveedor o en otra presentación, la solución no es duplicar el producto — es agregarle una **mercadería** nueva desde el [Maestro de Productos](/user-guide/maestro-de-productos).
+⚠️ **Ojo:** **Unificar ahora** junta los productos en el momento: **no pide confirmación y no se puede deshacer**. «Harina 000» y «Harina 0000» se parecen, pero no son lo mismo.
+
+Para unificar tenés que tener el permiso **Productos** (solapa **Operaciones**), acción `gestionar`, en [Permisos por Rol](/user-guide/permisos-por-rol).
 
 ---
 
@@ -16,22 +18,18 @@ Antes de crear un producto que ya podría existir con otro nombre, conviene cheq
 
 ![Grupos de duplicados detectados](images/productos/48-duplicados/01-listado.webp)
 
-*"Detección automática de productos duplicados en todo el sistema"*
-
-El sistema agrupa automáticamente los productos que detecta como posibles duplicados. Por cada grupo:
+Al entrar, el sistema arma solo los grupos de productos parecidos. Por cada grupo:
 
 | Elemento | Qué es |
 |---|---|
-| **Razón de duplicación** | Por qué el sistema los agrupó (ej. "Nombres fonéticamente similares"). |
-| **Tabla de productos** | ID, nombre y acciones de cada producto del grupo. |
-| 👁️ **Ver** | Abre la ficha del producto. |
-| 🔍 **Duplicados** | Abre el detalle de similitud para ese producto puntual (ver abajo). |
-| **Analizar duplicados** | Vuelve a analizar ese grupo específico. |
-| **Unificar ahora** | Fusiona los productos de ese grupo. |
+| **Razón de duplicación** | Por qué los agrupó: nombres parecidos o el mismo código de barras. |
+| **Tabla de productos** | ID, nombre y acciones de cada producto. **El primero es el que queda.** |
+| 👁️ **Ver** | Abre la ficha: precio, categoría, receta y ventas. |
+| 🔍 **Duplicados** | Abre el detalle de ese producto, para que quede él (ver abajo). |
+| **Analizar duplicados** | Abre el detalle del primer producto del grupo. |
+| **Unificar ahora** | Junta todo el grupo **al instante, sin preguntar**. |
 
-> 💡 **"Analizar duplicados" y "Unificar ahora" son por grupo**, no una acción global: cada grupo detectado tiene su propio par de botones.
-
-Al pie de toda la pantalla: **Ejecutar nuevo análisis** (vuelve a analizar todo el sistema desde cero) y **Volver al listado**.
+Al pie: **Ejecutar nuevo análisis** (vuelve a buscar en todo el sistema) y **Volver al listado**.
 
 ---
 
@@ -39,15 +37,9 @@ Al pie de toda la pantalla: **Ejecutar nuevo análisis** (vuelve a analizar todo
 
 ![Detalle de duplicados de un producto](images/productos/48-duplicados/02-detalle-producto.webp)
 
-Al tocar **Duplicados** en la fila de un producto, entrás a su análisis puntual: **"Análisis de duplicados para el producto ID: X – Nombre: Y"**.
+Se abre con **Duplicados**. Muestra cada posible repetido con su **Similitud**: un porcentaje y cómo se calculó.
 
-Muestra una tabla con cada posible duplicado y su **Similitud**: un porcentaje y el detalle de cómo se calculó (ej. *"Fonéticamente iguales, trigramas similares (100%), palabras similares (95%), edición cercana (dist. 1)"*).
-
-El sistema explica textualmente qué va a pasar:
-
-> *"Con 'duplicados' nos referimos a productos que tienen nombres similares o idénticos al producto seleccionado. Si hace click en 'Unificar producto', los productos listados abajo se fusionarán con el producto principal (**se mantendrán las categorías, impresoras y puestos**)."*
-
-Es decir: el producto que abriste (el "principal") **es el que sobrevive**, con su configuración de categorías, impresoras y puestos. Los demás del listado desaparecen, fusionados en él.
+El producto que abriste **es el que sobrevive**, con sus categorías, impresoras y puestos. Este camino es más seguro: elegís uno por uno qué se junta y pide confirmación.
 
 ---
 
@@ -55,15 +47,23 @@ Es decir: el producto que abriste (el "principal") **es el que sobrevive**, con 
 
 ### Revisar y unificar un grupo completo
 
-1. Entrá a **Buscar Duplicados**.
-2. Revisá cada grupo y su "Razón de duplicación".
-3. Si son realmente el mismo producto, tocá **Unificar ahora** en ese grupo.
+1. Leé el nombre de **todos** los productos del grupo.
+2. Con **Ver**, revisá que sean lo mismo y cuál tiene la receta.
+3. Si son todos el mismo y querés que quede el primero, tocá **Unificar ahora**.
+
+✅ **Quedó bien si:** el grupo se reemplaza por «Se unificaron N productos en: …».
 
 ### Unificar contra un producto específico
 
-1. En la fila del producto que **querés que sobreviva**, tocá **Duplicados**.
-2. Revisá el % de similitud y la explicación de cada posible duplicado.
-3. Si corresponde, tocá **Unificar productos**. Ese producto pasa a ser el principal; los demás se fusionan en él.
+1. En la fila del producto que **querés que quede**, tocá **Duplicados**.
+2. Tocá **Unificar productos**.
+3. Tildá los que se van a juntar con él.
+4. Tocá **Unificar productos seleccionados** y confirmá.
+
+### Revisar después de unificar
+
+1. En [Menú](/user-guide/menu), buscá el producto. Si los dos estaban en el mismo menú, aparece dos veces: tocá el tacho del que tiene el precio equivocado.
+2. Revisá que tenga su [receta](/user-guide/recetas).
 
 ---
 
@@ -76,9 +76,9 @@ Es decir: el producto que abriste (el "principal") **es el que sobrevive**, con 
 
 ## ⚠️ Cuidado con esto
 
-> ⚠️ **Unificar es irreversible.** Los productos fusionados dejan de existir como entidades separadas. Antes de unificar, fijate cuál de los productos del grupo querés que sea el que sobrevive — sus categorías, impresoras y puestos son los que van a quedar.
+> ⚠️ **Elegí que quede el que tiene la receta.** La receta, el nombre y el código de barras de los otros no pasan al que queda. Sin receta, sus ventas dejan de descontar ingredientes.
 
-> ⚠️ **Un % de similitud alto no siempre significa que sea el mismo producto.** Nombres parecidos pueden corresponder a cosas distintas (por ejemplo, un producto de venta y un ingrediente que comparten una palabra). Revisá cada grupo antes de unificar, no lo hagas a ciegas.
+> ⚠️ **Un % de similitud alto no significa que sea el mismo producto.** Un plato y un ingrediente pueden compartir una palabra. Revisá cada grupo, no unifiques a ciegas.
 
 ---
 
@@ -86,15 +86,15 @@ Es decir: el producto que abriste (el "principal") **es el que sobrevive**, con 
 
 | Lo que ves | Por qué pasa | Cómo se arregla |
 |---|---|---|
-| El sistema agrupó dos productos que no son lo mismo. | La detección se basa en similitud de nombres, no en el uso real del producto. | No unifiques ese grupo. Si el nombre genera confusión, considerá renombrar uno de los dos. |
-| No aparece un duplicado que sé que existe. | La detección automática no encontró suficiente similitud entre los nombres. | Buscalo manualmente en el [Maestro de Productos](/user-guide/maestro-de-productos). |
+| El sistema agrupó dos productos que no son lo mismo. | Compara nombres y códigos, no el uso real. | No unifiques ese grupo. Si confunde, cambiale el nombre a uno. |
+| No aparece un duplicado que sé que existe. | Los nombres son muy distintos. | Emparejá el nombre en el [Maestro](/user-guide/maestro-de-productos) y tocá **Ejecutar nuevo análisis**. |
 
 ---
 
 ## ❓ Preguntas frecuentes
 
 **¿Qué pasa con las ventas históricas del producto que se fusiona?**
-El texto del sistema no lo detalla explícitamente; lo que sí confirma es que se conservan categorías, impresoras y puestos del producto principal. Ante la duda, revisá el histórico de ventas de ambos productos antes de unificar.
+Pasan al que queda. También pasan los precios de cada menú, el stock, las mercaderías, las opciones de variante y su uso como ingrediente en otras recetas.
 
 **¿Puedo deshacer una unificación?**
-No hay una acción de "deshacer" visible en la pantalla. Tratá la unificación como una decisión definitiva.
+No.

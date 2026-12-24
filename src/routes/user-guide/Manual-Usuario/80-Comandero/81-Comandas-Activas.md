@@ -1,65 +1,68 @@
 # Comandas Activas (KDS - Pantalla de Cocina)
 
-> **Ubicacion en el sistema:** Menu principal → **Comandero** → **General** → **Comandas Activas**  
-> **Usuarios habilitados:** Cocineros, Barmanes y Jefes de Cocina
+> **Ubicación en el sistema:** Menú principal → **Comandero** → **Comandas Activas**  
+> **Usuarios habilitados:** Cocineros, Mozos, Cajeros, Adicionistas y Encargados
 
 ---
 
-## Descripcion General
+## Descripción General
 
-La pantalla de Comandas Activas funciona como un sistema de visualizacion de cocina (KDS - Kitchen Display System). Su proposito principal es centralizar la recepcion y gestion de pedidos en una interfaz digital interactiva en tiempo real.
-
-Cada comanda enviada desde el salon se muestra como una tarjeta con el nombre del mozo, la mesa, la hora, el identificador del pedido, el detalle de los productos y sus respectivos estados. En la barra superior es posible filtrar por un sector especifico o visualizar **Todos los sectores**.
+Es la pantalla de la cocina: muestra los pedidos que hay que preparar, los más viejos primero. Se ven las comandas de las últimas 48 horas que todavía no se entregaron.
 
 ![Pantalla KDS de Comandas Activas](images/comandero/kds-pantalla-activas.png)
-_Pantalla KDS en tiempo real con tarjetas de pedidos y acciones de cambio de estado_
+_Tarjetas de pedidos con el estado de cada producto. Los textos de los botones pueden variar_
 
 ---
 
 ## Requisitos Previos
 
-- El puesto de comanda debe estar correctamente configurado y vinculado al sector de preparacion correspondiente (ver seccion **Puestos de Comanda**).
-- El dispositivo debe contar con conexion activa a la red local o a internet.
-- Los productos del menu deben tener asignado un sector de comanda (ver seccion **Sectores de Comanda**).
+- Tener el permiso **Comandas** (solapa **Ventas**) en [Permisos por Rol](/user-guide/permisos-por-rol).
+- Que los productos tengan un **puesto** asignado. Sin puesto no aparecen acá, aunque se impriman. Ver [Puestos de Comanda](/user-guide/puestos-de-comanda).
 
 ---
 
-## Guia de Uso
+## Guía de Uso
 
-### Recepcion de pedidos y visualizacion
+### Recepción de pedidos y visualización
 
-Al ingresar una comanda, esta aparece inmediatamente en la pantalla KDS. En el encabezado de cada tarjeta se puede observar:
-- **Mozo asignado** y **Mesa** (ej: "Mozo Omar", mesa "Jsjsj").
-- **Hora y N° de orden** (ej: `21:01 13/12 #7`).
-- **Estado actual** de la comanda (ej: *MARCHANDO*, *SALIENDO*).
+El pedido aparece solo cuando en el salón tocan **Comandar**. Cada tarjeta muestra la mesa, el mozo, la hora y los productos. El reloj avisa a los 10 minutos y marca demora a los 20.
+
+Si en la cocina hay varias pantallas, en cada una elegí tu puesto en **Todos los puestos**.
 
 ### Avance de estados de la comanda
 
-Cada tarjeta dispone de un boton inferior dinamico que permite avanzar la comanda al siguiente estado configurado en el flujo:
-- Por ejemplo, presionar **CAMBIAR A SALIENDO** o **CAMBIAR A LISTO** para avanzar el ciclo del pedido.
-- El color de la cabecera de la tarjeta refleja el estado actual del pedido.
+1. Tocá un producto para pasarlo al estado que sigue.
+2. Para avanzar todos juntos, tocá el botón de abajo, **Pasar a …**. Si elegiste un puesto, dice **Todo lo de … listo**.
 
-### Gestion de ítems individuales
+✅ **Quedó bien si:** al terminar el último producto, la comanda se entrega sola y sale de la pantalla.
 
-Los productos individuales dentro de la tarjeta muestran su propio estado (por ejemplo, etiqueta **LISTO**), permitiendo al personal de cocina marcar productos que ya estan listos antes de despachar la orden completa.
+### Gestión de ítems individuales
+
+Si te equivocaste, tocá **Deshacer** enseguida. Si ya no está, mantené apretado el producto y tocá **Volver al estado anterior**.
 
 ---
 
 ## Elementos de la Interfaz
 
-| Elemento | Descripcion |
+| Elemento | Descripción |
 |---|---|
-| **Selector de Sector** | Menu desplegable en la barra superior ("Todos los sectores", "cocina", etc.) para filtrar los pedidos segun la estacion. |
-| **Tarjeta de Comanda** | Contenedor principal con mozo, mesa, hora, numero de comanda y lista de productos solicitados. |
-| **Boton de Cambio de Estado** | Boton de accion rapida (ej: "CAMBIAR A SALIENDO", "CAMBIAR A LISTO") para avanzar la comanda en el flujo. |
-| **Indicador de Item** | Etiqueta de estado individual para cada plato o bebida dentro de la comanda. |
+| **Todos los sectores / Todos los puestos** | Filtran qué pedidos se ven en esta pantalla. **Ver todo** saca el filtro. |
+| **Tarjeta de Comanda** | Un pedido, con su mesa, mozo, hora y productos. |
+| **Pasar a …** | Avanza todos los productos de la tarjeta. |
+| **Deshacer** | Vuelve atrás lo último. Dura unos segundos. |
+| **Engranaje** | Sonido, pantalla completa, tema oscuro, tamaño y voz. |
+| **Entregar todo** | Está en el engranaje, en «Zona peligrosa». |
+
+⚠️ **Ojo:** **Entregar todo** saca de la pantalla todas las comandas pendientes del local, también las de los otros puestos. Para recuperarlas hay que ir una por una en [Comandas Terminadas](/user-guide/comandas-terminadas).
 
 ---
 
-## Resolucion de Problemas
+## Resolución de Problemas
 
-| Situacion | Solucion |
+| Situación | Solución |
 |---|---|
-| Se finalizo un pedido de manera accidental. | Acceder al modulo de **Comandas Terminadas** y utilizar la opcion **Reabrir Comanda** para devolver el pedido a la pantalla activa. |
-| No se reciben comandas en la pantalla. | Verificar la conexion del dispositivo a la red local o a internet. Si la conexion es estable, actualizar la pagina del navegador. |
-| Un producto aparece en el sector incorrecto. | Revisar la configuracion del producto en el catalogo y corregir el sector de preparacion asignado (ver seccion **Sectores de Comanda**). |
+| Se entregó una comanda por error. | Buscala en [Comandas Terminadas](/user-guide/comandas-terminadas) y tocá **Atrás**. |
+| No aparece un pedido. | Tocá **Ver todo**. Si sigue sin aparecer, fijate en el salón que lo hayan mandado con **Comandar** y no con **Guardar sin imprimir**. |
+| Nunca aparece un producto. | No tiene puesto. Asignáselo en el [Menú](/user-guide/menu). |
+| Un producto aparece en otra pantalla. | Tiene otro puesto. Cambiáselo en el [Menú](/user-guide/menu). |
+| Las comandas no salen solas al terminar. | Prendé **Entregar sola la comanda cuando todo está listo** en Configuración general, en Ventas y salón. |

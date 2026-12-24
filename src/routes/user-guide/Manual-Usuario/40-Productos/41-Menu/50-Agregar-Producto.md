@@ -1,7 +1,7 @@
 # Agregar Producto al Menú
 
 > **Dónde está:** Productos → **Menú** → botón **➕ Agregar Producto**
-> **Para qué sirve:** crea un producto de venta y lo publica en el menú activo.
+> **Para qué sirve:** crea un producto de venta, lo publica en el menú activo y define a dónde llega cuando lo piden.
 > **Quién lo usa:** encargados de carta, administradores.
 
 ---
@@ -10,15 +10,13 @@
 
 ## 🧭 Antes de entrar acá
 
-Este formulario es la vía principal para **crear un producto de venta**. Se completa en tres pasos, y el sistema los muestra numerados en pantalla.
-
-Conviene tener listo:
+Elegí primero el menú en el selector: el producto se agrega **solo a ese**. Conviene tener listo:
 
 | Lo que vas a necesitar | Dónde se configura |
 |---|---|
 | La **categoría** donde va a aparecer | [Categorías](/user-guide/categorias) |
 | Las **variantes**, si el producto las lleva | [Variantes](/user-guide/variantes-grupo-sabores) |
-| La **impresora** y el **puesto (KDS)** del producto | Configuración → Impresoras · Comandero → Puestos |
+| La **impresora** y el **puesto (KDS)** | [Impresoras](/user-guide/impresoras) · [Puestos de Comanda](/user-guide/puestos-de-comanda) |
 
 ---
 
@@ -26,17 +24,15 @@ Conviene tener listo:
 
 ![Paso 1: Información Básica](images/productos/41-menu-agregar-producto/01-paso1-informacion-basica.webp)
 
-> "Completá estos campos para poder agregar el producto al menú"
-
 | Campo | Qué es |
 |---|---|
-| **Nombre del Producto** ⃰ | Buscá un producto que ya exista en el maestro, o escribí un nombre nuevo para crearlo. |
-| **Categoría** ⃰ | Dónde aparecerá dentro del menú. |
+| **Nombre del Producto** ⃰ | Elegí uno de la lista, o escribí un nombre nuevo para crearlo. |
+| **Categoría** ⃰ | En qué grupo de la carta aparece. |
 | **Precio de Venta** ⃰ | Cuánto se le cobra al cliente. |
 | **Moneda** | Por defecto, Peso argentino. |
-| **Impuesto / IVA** | La alícuota impositiva del producto (0%, 2,5%, 5%, 10,5%, 21%, 27%). |
+| **Impuesto / IVA** | La alícuota del producto. Si está mal, no se va a poder facturar. |
 
-> 💡 **El campo Nombre del Producto busca y crea a la vez.** Si escribís el nombre de un producto que ya existe en el [Maestro de Productos](/user-guide/maestro-de-productos), lo seleccionás de la lista y usás ese. Si escribís un nombre que no existe, el sistema lo crea nuevo al guardar. No hace falta pasar primero por el Maestro.
+> 💡 Si el producto ya existe en el [Maestro](/user-guide/maestro-de-productos) (por ejemplo, una gaseosa que comprás), elegilo de la lista. Si escribís otro nombre, se crea uno nuevo y el stock queda separado.
 
 ---
 
@@ -44,9 +40,7 @@ Conviene tener listo:
 
 ![Paso 2: Variantes del producto](images/productos/41-menu-agregar-producto/02-paso2-variantes.webp)
 
-Las variantes son las opciones que el cliente puede elegir al pedir este producto: sabores, tamaños, agregados.
-
-Marcá las variantes que apliquen. Si te falta alguna, se crea desde [Variantes](/user-guide/variantes-grupo-sabores) y después volvés acá.
+Tildá las variantes que se eligen al pedirlo: sabores, tamaños, agregados. Este paso aparece solo si ya creaste alguna. Si te falta una, creala con **Administrar Variantes** y volvé.
 
 ---
 
@@ -54,20 +48,41 @@ Marcá las variantes que apliquen. Si te falta alguna, se crea desde [Variantes]
 
 ![Paso 3: Configuración Operativa](images/productos/41-menu-agregar-producto/03-paso3-configuracion-operativa.webp)
 
-Define por dónde se despacha el producto:
-
 | Campo | Qué es |
 |---|---|
-| **¿Dónde se imprime la comanda?** | La impresora del sector (Cocina, Barra, Parrilla…). |
+| **¿Dónde se imprime la comanda?** | La impresora del sector. Podés tildar más de una. |
 | **Puesto (KDS)** | La pantalla de cocina donde se muestra el pedido. |
+
+Cada campo aparece solo si ya cargaste impresoras o puestos.
+
+⚠️ **Ojo:** sin impresora no sale en papel, sin puesto no aparece en pantalla, y **al comandarlo el sistema no te avisa**.
+
+### Guardar
+
+Tocá **Guardar Producto**.
+
+✅ **Quedó bien si:** ves «Producto agregado correctamente» y en la tabla del menú la fila muestra categoría, impresora y puesto.
+
+### Probarlo antes de venderlo
+
+Abrí una mesa de prueba, agregá el producto y tocá **Comandar**. Tiene que salir el papel o aparecer en [Comandas Activas](/user-guide/comandas-activas). No uses **Guardar sin imprimir**: suma a la cuenta, pero no llega a la cocina.
 
 ---
 
 ## ⚙️ Opciones adicionales
 
-Al pie del formulario hay un bloque **Opcional** que se despliega tocándolo, con el **Orden** de aparición y el **Nombre en Ticket**.
+Al pie hay un bloque **Opcional** con el **Orden** en el ticket (menor número, primero) y el **Nombre en Ticket**.
 
-> Si en cambio entrás a este mismo formulario desde el botón **Editar** de un producto que ya está en el menú, aparece además un bloque **Avanzado** para modificar los datos de fondo del producto (nombre, código de barras, imagen, stock, descripción) sin salir de esta pantalla.
+> Con el botón **Editar** (✏️) de un producto que ya está en el menú aparece además **Avanzado**: nombre, código de barras, imagen, stock y descripción. ⚠️ **Ojo:** esos datos cambian **en todos los menús**.
+
+### Si algo no funciona
+
+| Lo que ves | Por qué pasa | Cómo se arregla |
+|---|---|---|
+| «El producto ya está en el menú». | Ya lo habías cargado. | Buscalo en la tabla y editalo. |
+| No aparece el campo de impresora o de puesto. | Todavía no hay ninguno cargado. | Crealo y volvé a editar el producto. |
+| No sale en papel. | No tiene impresora, o la PC que imprime está apagada. | Tildale la impresora y revisá [Impresoras](/user-guide/impresoras). |
+| Está en un menú y en otro no. | Cada menú se carga aparte. | Agregalo en el otro, con su precio, impresora y puesto. |
 
 ---
 

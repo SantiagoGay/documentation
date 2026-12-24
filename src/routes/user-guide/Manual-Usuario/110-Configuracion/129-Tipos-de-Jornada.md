@@ -1,21 +1,22 @@
 # Tipos de Jornada
 
-> **¿Dónde está en el sistema?:** Menú principal → **Configuración** → **Fichaje** → **Tipos de Jornada**  
+> **¿Dónde está en el sistema?:** Esta pantalla ya no está. Hoy se hace en Menú principal → **RRHH** → **Empleados** y **RRHH** → **Turnos y Horarios**  
 > **¿Quién lo usa?:** Recursos Humanos y Administradores  
 
 ---
 
 ## 🎯 ¿Qué es y para qué sirve esta pantalla?
 
-Permite definir las modalidades de jornada laboral contratadas para el personal (ejemplo: *Jornada Completa 8hs, Media Jornada 4hs, Jornada Reducida, Eventual*):
+**Tipos de Jornada** ya no existe como pantalla. La jornada de cada persona se carga en dos lugares:
 
-1. **Modalidad de contratación:** Base para el control de horas teóricas vs horas trabajadas.
+1. **Cuántas horas trabaja:** En su ficha de [Empleados](/user-guide/empleados), campo **Horas Semanales** (ejemplo: *48 jornada completa, 24 media jornada*).
+2. **Qué días y en qué horario:** En [Turnos y Horarios](/user-guide/turnos-y-horarios-fichaje).
 
 ---
 
 ## 🔑 Requisitos para empezar a usarlo
 
-- Tener el permiso de **Configuración de Tipos de Jornada Laboral** configurado en [Permisos por Rol](/user-guide/permisos-por-rol).
+- Tener los permisos **Recursos Humanos** y **Fichaje** (solapa **Personal**) en [Permisos por Rol](/user-guide/permisos-por-rol).
 
 ---
 
@@ -23,16 +24,20 @@ Permite definir las modalidades de jornada laboral contratadas para el personal 
 
 | Botón / Campo | ¿Dónde está? | ¿Qué hace al tocarlo? |
 |---|---|---|
-| ➕ **Nuevo Tipo de Jornada** | Esquina superior | Registra una nueva modalidad laboral. |
+| ⏱️ **Horas Semanales** | Ficha del empleado | Las horas que le tocan. Se comparan con las que ficha. |
+| 📅 **Turnos Asignados** | Ficha del empleado | Sus días y su horario. |
 
 ---
 
 ## 📑 Guía Paso a Paso: ¿Cómo se usa?
 
-### Paso 1: Crear una modalidad laboral
-1. Tocá **Nuevo Tipo de Jornada**.
-2. Escribí el nombre y fijá las horas teóricas diarias.
-3. Tocá **Guardar**.
+### Paso 1: Cargar la jornada de un empleado
+1. Entrá a **RRHH** → **Empleados** y tocá el lápiz de la persona.
+2. Completá **Horas Semanales**.
+3. Tildá su turno en **Turnos Asignados**.
+4. Tocá **Guardar Cambios**.
+
+✅ **Quedó bien si:** en el [Reporte Mensual](/user-guide/reporte-mensual-fichaje), la columna **Hs esperadas** muestra sus horas.
 
 ---
 
@@ -40,4 +45,4 @@ Permite definir las modalidades de jornada laboral contratadas para el personal 
 
 | ¿Qué te pasa? | ¿Por qué puede ser? | ¿Cómo se soluciona? |
 |---|---|---|
-| Muestra exceso de horas en todos los empleados. | La cantidad de horas teóricas de la jornada está fijada en 0. | Ajustá las horas base de la jornada. |
+| No calcula la diferencia de horas de un empleado. | No tiene **Horas Semanales** cargadas. | Completalas en su ficha. |

@@ -1,22 +1,20 @@
 # Órdenes de Compra (OC)
 
-> **¿Dónde está en el sistema?:** Menú principal → **Compras** → **Órdenes de Compra** → **Todas las OC**  
-> **¿Quién lo usa?:** Encargados de Compras y Administradores  
+> **¿Dónde está en el sistema?:** Menú principal → **Compras y pagos** → **Comprar** → **Órdenes de compra**  
+> **¿Quién lo usa?:** Encargados, Compradores y Dueños  
 
 ---
 
 ## 🎯 ¿Qué es y para qué sirve esta pantalla?
 
-Muestra el listado histórico y estado actual de todas las órdenes de compra emitidas a proveedores:
-
-1. **Gestión de pedidos a proveedores:** Histórico de solicitudes, montos pactados y fechas de entrega esperadas.
-2. **Estado de cumplimiento:** Identifica órdenes autorizadas, recibidas, canceladas o pendientes de aprobación.
+La lista de lo que le pediste a cada proveedor y en qué quedó. La orden te guía hasta que la mercadería llega y se paga.
 
 ---
 
 ## 🔑 Requisitos para empezar a usarlo
 
-- Poseer el permiso de **Consulta y Control de Órdenes de Compra** configurado en [Permisos por Rol](/user-guide/permisos-por-rol).
+- Tener el permiso **Compras** (solapa **Operaciones**) en [Permisos por Rol](/user-guide/permisos-por-rol).
+- Si la entrada no aparece, tu organización todavía no usó órdenes: mirá el paso 5 de [Flujo de Compras](/user-guide/flujo-de-compras).
 
 ---
 
@@ -24,16 +22,27 @@ Muestra el listado histórico y estado actual de todas las órdenes de compra em
 
 | Botón / Filtro | ¿Dónde está? | ¿Qué hace al tocarlo? |
 |---|---|---|
-| ➕ **Nueva OC** | Esquina superior | Abre el formulario para generar una nueva solicitud de compra. |
-| 🔍 **Filtro Proveedor** | Barra superior | Muestra las órdenes asociadas a un proveedor específico. |
+| ➕ **Nueva orden de compra** | Arriba | [Crea una orden](/user-guide/crear-orden-compra). |
+| 🔍 **Buscar** | Barra superior | Por proveedor, N° de orden o de comprobante. |
+| ➡️ **Qué sigue** | Columna de la lista | El botón del próximo paso de esa orden. |
+| ⋯ **Más** | Dentro de la orden | **Editar la orden**, **Pagar un anticipo**, **Cerrar orden** y **Eliminar la orden**. |
 
 ---
 
 ## 📑 Guía Paso a Paso: ¿Cómo se usa?
 
-### Paso 1: Consultar el estado de una Orden de Compra
-1. Escribí el nombre del proveedor o el número de OC en la casilla de búsqueda.
-2. Verificá el estado en la columna correspondiente (ejemplo: *Recibida Total*).
+### Paso 1: Ver qué le falta a una orden
+1. Buscá la orden.
+2. Tocá el botón de **Qué sigue**: autorizar, enviar, recibir, cargar el gasto o pagar.
+
+### Paso 2: Corregir una orden
+1. Abrila y tocá **Más** → **Editar la orden**.
+2. Corregí y tocá **Guardar cambios**.
+
+⚠️ **Ojo:** si ya la enviaste, el proveedor no se entera del cambio: avisale vos. Si ya la recibiste, no cambies **Estado OC**: volverla atrás descuenta el stock.
+
+### Paso 3: Cerrar o eliminar una orden
+En **Más**, **Cerrar orden** se puede deshacer; **Eliminar la orden** no. Si tiene un gasto cargado, elegís si se borra también o queda.
 
 ---
 
@@ -41,4 +50,7 @@ Muestra el listado histórico y estado actual de todas las órdenes de compra em
 
 | ¿Qué te pasa? | ¿Por qué puede ser? | ¿Cómo se soluciona? |
 |---|---|---|
-| No podés modificar una OC. | La orden ya fue recibida en depósito. | Para corregir cantidades recibidas, utilizá los ajustes de movimiento de stock. |
+| «Esperando que la autorice…». | Tu organización pide autorizar las compras. | La aprueba otra persona que tenga ese permiso. |
+| El proveedor no la recibió. | Está guardada, pero sin enviar. | Tocá **Enviar al proveedor**. |
+| No encontrás una orden. | Hay filtros puestos. | Sacalos y buscá por proveedor o número. |
+| Hay que corregir la cantidad recibida. | La recepción solo suma. | Si falta, volvé a **Recepción** y cargá el resto. Si sobra, [contá el producto](/user-guide/stock-mercaderias). |

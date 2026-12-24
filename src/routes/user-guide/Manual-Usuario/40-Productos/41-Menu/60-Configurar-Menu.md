@@ -1,14 +1,28 @@
 # Configurar Menú
 
-> **Dónde está:** Productos → **Menú** → botón **⚙️ Configurar**
-> **Para qué sirve:** define cómo se llama, se ve y se comporta el menú — incluido si es una carta pública online.
+> **Dónde está:** Productos → **Menú** → botón **⚙️ Configurar**. Para uno nuevo: selector de menú → **Nuevo Menú**
+> **Para qué sirve:** define cómo se llama el menú, quién lo ve y si se publica como carta online.
 > **Quién lo usa:** administradores.
 
 ---
 
 ## 🧭 Antes de entrar acá
 
-Esta pantalla edita el menú en sí, no un producto puntual. No hay requisitos previos: se puede configurar apenas se crea el menú.
+Esta pantalla edita el menú en sí, no sus productos.
+
+### Crear otro menú
+
+1. En el selector de menú, tocá **Nuevo Menú**.
+2. Escribí el **Alias del Menú** (una palabra corta) y el **Nombre del Menú**.
+3. Tocá **Guardar Cambios**.
+
+✅ **Quedó bien si:** aparece en el selector. Está vacío: falta cargarle productos.
+
+### Copiarle los productos de otro menú
+
+1. Elegí el menú nuevo en el selector y tocá **Importar**.
+2. Abrí la solapa **Duplicar menú** y elegí el **Menú origen**.
+3. Tocá **Duplicar menú**. Copia precio, categoría, puesto, variantes e impresoras.
 
 ---
 
@@ -18,30 +32,28 @@ Esta pantalla edita el menú en sí, no un producto puntual. No hay requisitos p
 
 | Campo | Qué es |
 |---|---|
-| **ID / Alias** | El identificador del menú. **No se puede modificar una vez creado.** |
-| **Nombre del Menú** | El nombre visible del menú. |
+| **ID / Alias** | El identificador, que es parte de la dirección web: `/menus/<alias>`. **No se puede cambiar después.** |
+| **Nombre del Menú** | El nombre visible. |
 | **Categoría Principal** | Desde qué categoría se muestran los productos. |
-
-> 💡 **Todo menú tiene una versión pública.** El sistema muestra: *"El menú público en Pedimelo.online será: /menus/&lt;alias&gt;"*. Por eso el alias no se puede cambiar después: es parte de la dirección web del menú.
 
 ---
 
 ## ⚡ Funcionalidades
 
-Tres casillas que habilitan el menú como carta online:
-
 | Opción | Qué hace |
 |---|---|
-| **Con Carrito de Compras** | Permite que el cliente arme un pedido antes de confirmarlo. |
-| **Login Obligatorio** | Requiere que el usuario inicie sesión para realizar pedidos. |
-| **Pago Online Habilitado** | Usa MercadoPago configurado para este comercio. |
-| **Publicar en Pedimelo.online** | Hace público el menú en la dirección `/menus/<alias>`. |
+| **Con Carrito de Compras** | El cliente puede armar y mandar un pedido. |
+| **Login Obligatorio** | Hay que iniciar sesión para pedir. |
+| **Pago Online Habilitado** | Cobra con el MercadoPago que tenga configurado la organización. |
+| **Publicar en Pedimelo.online** | Hace público el menú en `/menus/<alias>`. |
+
+✅ **Quedó publicado si:** en **⋯** aparecen **Ver menú público** y **Código QR del menú**. Los cambios tardan hasta 5 minutos en verse.
 
 ---
 
 ## 🛎️ Tipos de Servicio Disponibles
 
-Marcá cuáles aplican a este menú: **Delivery**, **Take Away**, **Salón**.
+**Delivery**, **Take Away** y **Salón**. Aparecen solo si tildaste **Con Carrito de Compras**, y hay que marcar al menos uno.
 
 ---
 
@@ -50,38 +62,42 @@ Marcá cuáles aplican a este menú: **Delivery**, **Take Away**, **Salón**.
 | Campo | Qué es |
 |---|---|
 | **Imagen del Menú** | JPG o PNG. Tamaño recomendado 1200×630px. |
-| **Color Principal** | Código hexadecimal o nombre en inglés del color principal del menú. |
+| **Color Principal** | Código hexadecimal o nombre en inglés. |
 
 ---
 
 ## 👥 Usuarios con Acceso al Menú
 
-> "Marca los usuarios que podrán ver y usar este menú en el módulo salón. Si un usuario NO está marcado, no tendrá acceso a este menú."
+Tildá quién ve este menú en el salón y tocá **Guardar Cambios**.
 
-Lista de **Usuarios de mi Comercio** y **Usuarios Genéricos**. Solo los marcados pueden operar este menú desde el salón.
+| Qué tildás | Quién lo ve |
+|---|---|
+| A nadie | Todos. |
+| A alguien | Los tildados **y también los que no tienen ningún menú asignado**. |
+
+Para que un mozo vea un solo menú, tildalo en ese **y** tildá a alguien en los demás: los que no tienen a nadie los ven todos.
 
 ---
 
 ## 🔗 Cómo se conecta con el resto
 
 - Vuelve a: [Menú](/user-guide/menu)
-- Si activás **Publicar en Pedimelo.online**, el menú queda expuesto públicamente con la [Categoría Principal](/user-guide/categorias) que elijas acá
-- Los **usuarios con acceso** deben existir antes en la gestión de usuarios del sistema
+- Los usuarios se crean antes en [Usuarios del Sistema](/user-guide/usuarios-del-sistema) o [Usuarios con PIN](/user-guide/usuarios-con-pin)
 
 ---
 
 ## ⚠️ Cuidado con esto
 
-> ⚠️ **El alias es definitivo.** Una vez creado el menú, no se puede cambiar el ID/Alias. Si publicaste el menú online, cambiar de idea implica crear un menú nuevo con otro alias.
+> ⚠️ **El alias es definitivo.** Para usar otro hay que crear un menú nuevo.
 
-> ⚠️ **Un usuario no marcado no ve el menú.** Si armaste un menú nuevo y un mozo dice que no lo encuentra, revisá primero la lista de **Usuarios con Acceso al Menú**.
+> ⚠️ **Al tildar a un mozo en un menú, deja de ver los otros que tengan usuarios elegidos.** Si usa dos, tildalo en los dos.
 
 ---
 
 ## ❓ Preguntas frecuentes
 
 **¿Necesito activar "Publicar en Pedimelo.online" para usar el menú en el salón?**
-No. Un menú interno (para mozos y caja) no necesita publicarse online. Esa opción es solo para exponerlo como carta pública.
+No. Esa opción es solo para mostrarlo en internet.
 
 **¿Qué pasa si no marco ningún tipo de servicio?**
-El menú sigue funcionando puertas adentro, pero conviene marcar al menos uno si vas a usarlo como carta pública, para que el cliente sepa bajo qué modalidad puede pedir.
+Con el carrito tildado, no te deja guardar. Sin carrito, no hace falta.

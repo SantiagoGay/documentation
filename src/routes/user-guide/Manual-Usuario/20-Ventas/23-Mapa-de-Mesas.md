@@ -1,63 +1,69 @@
 # Mapa de Mesas
 
-> **Ubicacion en el sistema:** Menu principal → **Ventas** → **Mapa de Mesas**  
-> **Usuarios habilitados:** Encargados de Salon, Anfitriones y Mozos
+> **Ubicación en el sistema:** Menú principal → **Ventas** → **Operación Diaria** → **Mapa de Mesas**  
+> **Usuarios habilitados:** Mozos, Cajeros, Adicionistas y Encargados
 
 ---
 
-## Descripcion General
+## Descripción General
 
-El Mapa de Mesas ofrece una representacion grafica y visual de la distribucion del salon en tiempo real. A diferencia del listado de tarjetas del Salon de Ventas, esta pantalla muestra la disposicion fisica aproximada de las mesas dentro de cada sector del local, lo que facilita la lectura del estado de ocupacion de forma intuitiva y espacial.
-
-Cada mesa se representa con un icono o figura en su posicion dentro del plano del sector, coloreada segun su estado actual de ocupacion. Esta vista es especialmente util para los anfitriones y encargados que necesitan asignar mesas a clientes que ingresan al local, ya que pueden identificar de un vistazo cuales estan disponibles, cuales estan siendo atendidas y cuales ya solicitaron la cuenta.
-
-El mapa se organiza en pestañas por sector, permitiendo cambiar rapidamente entre el Salon Principal, el Patio, la Barra, la Terraza u otros sectores que hayan sido configurados. Tambien muestra el tiempo de ocupacion de cada mesa activa, lo que permite al encargado detectar mesas con mucho tiempo de permanencia y coordinar el servicio en consecuencia.
+Ves el salón dibujado, con cada mesa en su lugar y su estado por color. Si usás **Salón (nuevo)**, esta opción no aparece en el menú: el plano está adentro de esa pantalla, en **Plano**.
 
 ---
 
 ## Requisitos Previos
 
-- Tener configurados los sectores y las mesas del local desde el modulo de Administracion de Mesas.
-- Contar con el permiso de Visualizacion de Mapa de Salon asignado al rol del usuario.
+- Tener el permiso **Mapa de Salón** (solapa **Ventas**) en [Permisos por Rol](/user-guide/permisos-por-rol).
+- Tener el plano armado. De fábrica, lo arman el encargado y el dueño.
 
 ---
 
-## Guia de Uso
+## Guía de Uso
 
-### Monitorear el estado del salon
+### Monitorear el estado del salón
 
-1. Ingresar al Mapa de Mesas desde el menu de Ventas.
-2. Seleccionar la pestaña del sector que se desea visualizar: Salon Principal, Patio, Barra, Terraza u otros.
-3. Observar los colores de las mesas para identificar su estado actual:
-   - Verde: mesa libre y disponible para ser asignada.
-   - Rojo: mesa ocupada con consumo activo en curso.
-   - Amarillo: mesa adicionada, el cliente ya solicito la cuenta y esta esperando el cobro.
-   - Azul: mesa con reserva asignada para un horario proximo.
-4. Cambiar entre pestañas de sectores segun sea necesario para tener una vision completa del local.
+Mirá el color de cada mesa:
+
+- Gris: libre.
+- Azul: abierta.
+- Naranja: ya le salió algún plato de la cocina.
+- Dorado: cerrada, falta cobrar.
+- Verde: cobrada, falta el **Checkout**.
+
+Si hay una reserva próxima, el lugar muestra la hora.
 
 ### Abrir una mesa desde el mapa
 
-1. Localizar en el plano del sector una mesa con color verde (libre).
-2. Tocar el icono de la mesa para iniciar su apertura.
-3. Seleccionar el mozo responsable e indicar la cantidad de comensales.
-4. Confirmar la apertura. La mesa cambia a color rojo indicando que esta ocupada y activa.
+1. Tocá un lugar libre.
+2. Si pregunta **¿Qué Mozo abre la Mesa?**, elegí el mozo.
+3. Si pide los cubiertos, poné cuántos son.
+
+✅ **Quedó bien si:** se abre la mesa con el nombre de ese lugar, lista para cargar el pedido.
+
+### Armar el plano
+
+1. Tocá el engranaje.
+2. Tocá **Desbloquear plano**.
+3. Agregá con **Nuevo Sector** o **Nueva Mesa**, o arrastrá las mesas que ya están.
+4. Tocá **Bloquear plano**.
 
 ---
 
 ## Acciones Disponibles
 
-| Accion | Descripcion |
+| Acción | Descripción |
 |---|---|
-| **Pestañas de Sector** | Cambia la vista entre los distintos sectores del local: Salon, Patio, Barra, Terraza u otros configurados. |
-| **Mesa Libre** | Al tocar una mesa verde, permite abrirla asignando mozo y cantidad de comensales. |
-| **Mesa Ocupada** | Al tocar una mesa roja o amarilla, muestra el detalle del consumo activo y da acceso a las acciones de adicion o cobro. |
+| **Engranaje** | Cambia de sector, busca una mesa por número o cliente, y desbloquea el plano. |
+| **Mesa Libre** | Al tocarla, se abre. |
+| **Mesa Ocupada** | Al tocarla, entrás a la misma pantalla que en el [Salón de Ventas](/user-guide/salon-de-ventas): comandás, cobrás y hacés el Checkout. |
+| **Nuevo Sector / Nueva Mesa** | Agregan al plano. Aparecen con el plano desbloqueado. |
 
 ---
 
-## Resolucion de Problemas
+## Resolución de Problemas
 
-| Situacion | Solucion |
+| Situación | Solución |
 |---|---|
-| No aparecen mesas en la pantalla del mapa. | Verificar que se haya seleccionado una pestaña de sector activa. Si ningun sector muestra mesas, confirmar que los sectores y mesas esten configurados correctamente en el modulo de Administracion. |
-| Una mesa aparece ocupada pero los clientes ya se retiraron del local. | El cobro de esa mesa no fue completado correctamente. Acceder a la mesa desde el Salon de Ventas o desde el propio mapa, revisar el consumo y proceder al cierre o anulacion correspondiente para liberar la mesa. |
-| El color de una mesa no refleja el estado real de ocupacion. | Recargar la pantalla del Mapa de Mesas. Si el problema persiste, verificar la conexion del dispositivo a la red local del sistema. |
+| No aparecen mesas en el plano. | Tocá el engranaje y elegí otro sector. Si están todos vacíos, falta armar el plano. |
+| Los clientes se fueron y la mesa sigue en verde. | Está cobrada, pero no se terminó. Entrá y tocá **Checkout**. No la anules: borrarías la venta y sus cobros. |
+| Dice **No hay Mozo activo para asignar a la Mesa**. | Revisá en [Mozos](/user-guide/mozos) que haya un mozo activo para tu usuario. |

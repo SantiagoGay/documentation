@@ -1,20 +1,19 @@
 # Notas de Comanda
 
-> **Dónde está:** Productos → **Notas de Comanda**
-> **Para qué sirve:** comentarios predefinidos que se agregan a **toda la comanda**, con un click.
+> **Dónde está:** Productos → Observaciones → **Notas de Comanda**
+> **Para qué sirve:** frases ya escritas que valen para **toda la comanda**. El mozo las suma con un toque, sin escribir.
 > **Quién lo usa:** mozos, cocina, administradores.
 
 ---
 
 ## 🧭 Antes de entrar acá
 
-Esta pantalla se confunde fácil con [Notas de Producto](/user-guide/notas-de-producto), porque son visualmente casi idénticas. La diferencia es el **alcance**:
+Se confunde fácil con [Notas de Producto](/user-guide/notas-de-producto). La diferencia es a qué se aplica:
 
 | | Notas de Comanda | Notas de Producto |
 |---|---|---|
-| Aplica a | **Toda la comanda / el pedido** | **Un solo producto** dentro del pedido |
-
-**Ejemplo real:** piden 2 jugos Baggio en la misma comanda → nota de comanda **"sabor: naranja"** (aplica al pedido completo). Pero un cliente pide que **uno** de esos 2 jugos sea con hielo → eso es una nota de producto **"con hielo"**, porque es puntual a un ítem, no a toda la comanda.
+| Aplica a | **Todo el pedido** | **Un solo producto** |
+| Ejemplo | «Marchar todo junto», «Para llevar» | «Sin sal», «Con hielo» |
 
 ---
 
@@ -22,14 +21,12 @@ Esta pantalla se confunde fácil con [Notas de Producto](/user-guide/notas-de-pr
 
 ![Listado de Notas de Comanda](images/productos/49-notas-comanda/01-listado.webp)
 
-*"Comentarios predefinidos para agregar a la comanda con un click"*
-
 | Columna | Qué es |
 |---|---|
 | **#** | El código de la observación. |
-| **Nombre** | El texto que se agrega con un click (ej. "Sin sal", "Con huevo frito"). |
+| **Nombre** | El texto que se agrega. |
 | **Creado** | Fecha de alta. |
-| **Acciones** | ✏️ Editar · 🗑️ Borrar. |
+| **Acciones** | ✏️ Editar · 🗑️ Borrar (pide confirmación). |
 
 ---
 
@@ -38,24 +35,26 @@ Esta pantalla se confunde fácil con [Notas de Producto](/user-guide/notas-de-pr
 ### Crear una nota de comanda
 
 1. Tocá **+ Crear Observación**.
-2. Escribí el texto (ej. "Para llevar", "Marchar en 10 minutos").
-3. Guardá.
+2. Escribí el **Nombre**: el texto tal cual lo va a leer la cocina.
+3. Tocá **Agregar**.
 
-Queda disponible para agregar con un click desde el salón, aplicada a la comanda completa.
+✅ **Quedó bien si:** aparece en el listado y el mozo la encuentra al cargar la comanda.
+
+Para corregirla, tocá el lápiz, cambiá el texto y tocá **Actualizar**.
 
 ---
 
 ## 🔗 Cómo se conecta con el resto
 
 **Alimenta a:**
-- Salón de Ventas / Comandero → aparece como opción de un click al tomar el pedido
+- [Salón de Ventas](/user-guide/salon-de-ventas) → aparece para elegir al cargar la comanda
 
 ---
 
 ## ❓ Preguntas frecuentes
 
 **¿Puedo usar el mismo texto en Notas de Comanda y en Notas de Producto?**
-Sí, no hay restricción. De hecho es común: "Sin cebolla" puede tener sentido tanto para todo un pedido como para un producto puntual, según el caso.
+Sí. "Sin cebolla" puede valer para todo el pedido o para un solo plato.
 
-**¿Cómo sé si debería crear una nota de comanda o una de producto?**
-Preguntate si el comentario aplica **a todo el pedido** (comanda) o **a un ítem específico** dentro de él (producto). Si dudás, mirá el ejemplo de los jugos Baggio más arriba.
+**¿Una nota puede cambiar el precio?**
+No. Si se cobra o la cocina prepara algo distinto, usá una [variante](/user-guide/variantes-grupo-sabores).

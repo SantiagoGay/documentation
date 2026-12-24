@@ -1,21 +1,23 @@
 # Empleados Trabajando
 
-> **¿Dónde está en el sistema?:** Menú principal → **RRHH** → **General** → **Empleados Trabajando**  
+> **¿Dónde está en el sistema?:** Menú principal → **RRHH** → **Empleados Trabajando**  
 > **¿Quién lo usa?:** Encargados de Salón, Jefes de Turno y RRHH  
 
 ---
 
 ## 🎯 ¿Qué es y para qué sirve esta pantalla?
 
-Muestra en tiempo real la lista del personal que ha registrado su ingreso (fichaje de entrada) y se encuentra actualmente presentes en el local:
+Muestra quiénes marcaron la entrada y todavía no la salida:
 
-1. **Monitoreo de asistencia en vivo:** Quiénes están trabajando en el turno activo, hora de ingreso y minutos acumulados de jornada.
+1. **Monitoreo de asistencia en vivo:** Quiénes están **Presentes** y a qué hora entraron.
+2. **Fichar por otro:** Marcás la entrada o la salida de alguien que se olvidó.
 
 ---
 
 ## 🔑 Requisitos para empezar a usarlo
 
-- Tener el permiso de **Monitoreo de Asistencia en Tiempo Real** configurado en [Permisos por Rol](/user-guide/permisos-por-rol).
+- Tener el permiso **Fichaje** (solapa **Personal**) en [Permisos por Rol](/user-guide/permisos-por-rol).
+- En esa misma función, `editar_fichada` deja cambiar la hora y `egresar_todos` habilita **Egresar todos**.
 
 ---
 
@@ -23,14 +25,31 @@ Muestra en tiempo real la lista del personal que ha registrado su ingreso (ficha
 
 | Botón / Columna | ¿Dónde está? | ¿Qué hace al tocarlo? |
 |---|---|---|
-| 🚪 **Fichar Salida** | Al lado del empleado | Registra manualmente el egreso si el empleado olvidó fichar al retirarse. |
+| 🟢 **Fichar Ingreso** | Arriba | Marca la entrada de un empleado. |
+| 🚪 **Egreso** | En la tarjeta del empleado | Marca la salida con la hora de ese momento. |
+| 🔴 **Egresar todos** | Arriba | Marca la salida de todos los que figuran presentes, con la hora actual. |
+| ➕ **Nuevo Registro** | Arriba | No ficha: abre la carga de un empleado nuevo. |
 
 ---
 
 ## 📑 Guía Paso a Paso: ¿Cómo se usa?
 
 ### Paso 1: Consultar el personal presente
-1. Revisá la lista para verificar que todo el personal del turno haya marcado el ingreso.
+1. Revisá que esté todo el turno. Podés filtrar por nombre o por departamento.
+
+### Paso 2: Marcar la entrada de alguien
+1. Tocá **Fichar Ingreso**.
+2. Elegí el empleado.
+3. Revisá la fecha y la hora. Cambialas si llegó antes.
+4. Tocá **Fichar**.
+
+✅ **Quedó bien si:** aparece su tarjeta y sube el número de **Presentes**.
+
+### Paso 3: Marcar la salida
+1. En la tarjeta del empleado, tocá **Egreso**.
+2. Si se fue más temprano, corregí la hora en [Registro Diario](/user-guide/registro-diario-fichaje).
+
+⚠️ **Ojo:** **Egresar todos** también cierra, con la hora de ahora, a los que quedaron abiertos de días anteriores. Les quedan horas de más y se corrigen uno por uno.
 
 ---
 
@@ -38,4 +57,5 @@ Muestra en tiempo real la lista del personal que ha registrado su ingreso (ficha
 
 | ¿Qué te pasa? | ¿Por qué puede ser? | ¿Cómo se soluciona? |
 |---|---|---|
-| Un empleado está trabajando pero no aparece en la lista. | Olvidó fichar al llegar. | Indicale que marque su entrada en la app de fichaje o cargala manualmente. |
+| Un empleado está trabajando pero no aparece en la lista. | Olvidó fichar al llegar. | Tocá **Fichar Ingreso** y poné la hora en que llegó. |
+| Aparece alguien que ya se fue. | No marcó la salida. | Tocá **Egreso** y después corregí la hora en **Registro Diario**. |

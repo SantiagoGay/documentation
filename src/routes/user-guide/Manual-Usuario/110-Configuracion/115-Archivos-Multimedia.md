@@ -1,21 +1,21 @@
 # Archivos Multimedia
 
 > **¿Dónde está en el sistema?:** Menú principal → **Configuración** → **Sistema** → **Archivos Multimedia**  
-> **¿Quién lo usa?:** Administradores y Diseñadores de Menú  
+> **¿Quién lo usa?:** Dueños y encargados  
 
 ---
 
 ## 🎯 ¿Qué es y para qué sirve esta pantalla?
 
-Es el repositorio central de imágenes, fotos de platos, banners y archivos multimedia utilizados en la carta digital:
+Es la lista de imágenes y archivos que se subieron al sistema.
 
-1. **Gestión de imágenes:** Subida y optimización de fotos de productos para el menú online.
+La foto de un producto no se carga acá: se carga en el producto, desde [Maestro de Productos](/user-guide/maestro-de-productos).
 
 ---
 
 ## 🔑 Requisitos para empezar a usarlo
 
-- Tener el permiso de **Gestión de Galería y Archivos Multimedia** configurado en [Permisos por Rol](/user-guide/permisos-por-rol).
+- Tener el permiso **Usuarios** (solapa **Sistema**) en [Permisos por Rol](/user-guide/permisos-por-rol). Para subir archivos hace falta también **Configuración General**, en la misma solapa.
 
 ---
 
@@ -23,16 +23,21 @@ Es el repositorio central de imágenes, fotos de platos, banners y archivos mult
 
 | Botón / Campo | ¿Dónde está? | ¿Qué hace al tocarlo? |
 |---|---|---|
-| ⬆️ **Subir Imagen** | Esquina superior | Carga una nueva foto a la biblioteca. |
+| ⬆️ **Agregar Media** | Esquina superior | Abre la pantalla para subir un archivo. |
+| 🔤 **Nombre** / **Fecha** | Títulos de la lista | Ordenan la lista. De entrada, el más nuevo está arriba. |
+| 👁️ **Ver** | En cada archivo | Lo abre. |
+| 🔄 **Regenerar Thumbnails PDFs** | Esquina superior | Crea las miniaturas que les falten a los PDF. |
 
 ---
 
 ## 📑 Guía Paso a Paso: ¿Cómo se usa?
 
-### Paso 1: Subir fotos de platos
-1. Tocá **Subir Imagen**.
-2. Seleccioná el archivo desde tu computadora o dispositivo.
-3. Tocá **Guardar**.
+### Paso 1: Subir una imagen
+1. Tocá **Agregar Media**.
+2. Elegí el archivo.
+3. Tocá **subir**.
+
+✅ **Quedó bien si:** se abre la imagen que subiste.
 
 ---
 
@@ -40,4 +45,5 @@ Es el repositorio central de imágenes, fotos de platos, banners y archivos mult
 
 | ¿Qué te pasa? | ¿Por qué puede ser? | ¿Cómo se soluciona? |
 |---|---|---|
-| El archivo supera el tamaño máximo. | La foto pesa más de 5MB. | Reducí el tamaño o resolución de la imagen antes de subirla. |
+| **Editar** o **Borrar** dan error. | Hoy esos botones no funcionan. | Subí la imagen nueva y usá esa. |
+| Un PDF no muestra la miniatura. | No se generó al subirlo. | Tocá **Regenerar Thumbnails PDFs**. |

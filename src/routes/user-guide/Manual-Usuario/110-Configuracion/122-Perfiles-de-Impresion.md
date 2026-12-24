@@ -7,15 +7,18 @@
 
 ## 🎯 ¿Qué es y para qué sirve esta pantalla?
 
-Permite agrupar impresoras por comportamiento (ejemplo: *Perfil Cocina -> Imprime comanda sin precios; Perfil Caja -> Imprime pré-ticket y factura con precios*):
+Decide en qué impresora sale la cuenta y la factura según quién cobra (ejemplo: *Caja Barra, Caja Salón*):
 
-1. **Agrupación de comportamiento de salida:** Define el estilo visual y copias para cada tipo de documento.
+1. **Una impresora por caja:** Sirve si tenés más de un puesto que cobra. Con uno solo alcanza el perfil *Default*.
+
+El perfil no decide dónde sale la comanda de cocina: eso se elige [en cada producto](/user-guide/agregar-producto).
 
 ---
 
 ## 🔑 Requisitos para empezar a usarlo
 
-- Tener el permiso de **Gestión de Perfiles de Impresión** configurado en [Permisos por Rol](/user-guide/permisos-por-rol).
+- Tener el permiso **Impresoras** (solapa **Sistema**) en [Permisos por Rol](/user-guide/permisos-por-rol).
+- Tener cargadas las [impresoras](/user-guide/impresoras).
 
 ---
 
@@ -23,16 +26,31 @@ Permite agrupar impresoras por comportamiento (ejemplo: *Perfil Cocina -> Imprim
 
 | Botón / Campo | ¿Dónde está? | ¿Qué hace al tocarlo? |
 |---|---|---|
-| ➕ **Nuevo Perfil** | Esquina superior | Crea un grupo de reglas de impresión. |
+| ➕ **Nuevo Perfil** | Encima de la lista | Crea un perfil. |
+| 🖨️ **Perfil activo en este terminal** | Arriba | Muestra el perfil que estás usando ahora. |
+| 👤 **Ícono de persona** | En la fila | Usa ese perfil siempre con tu usuario. |
+| 📱 **Ícono de teléfono** | En la fila | Lo usa solo en este equipo, hasta que cierres sesión. |
+| 🏠 **Poner default** | En la fila | Lo usan todos los que no eligieron otro. |
 
 ---
 
 ## 📑 Guía Paso a Paso: ¿Cómo se usa?
 
-### Paso 1: Crear perfil de comanda
+### Paso 1: Crear un perfil
 1. Tocá **Nuevo Perfil**.
-2. Escribí el nombre y desmarcá la opción "Mostrar precios".
-3. Tocá **Guardar**.
+2. Escribí el **Nombre del perfil** (ejemplo: *Caja Barra*).
+3. En **Servidor de Impresión**, elegí la PC que imprime.
+4. En **Remitos / Comandas**, elegí la impresora de la cuenta. Si tenés impresora fiscal o cajón, elegilos también.
+5. En **Al cerrar o facturar mesa**, elegí qué se imprime.
+6. Tocá **Guardar Perfil**.
+
+✅ **Quedó bien si:** ves «Perfil guardado correctamente.» y el perfil aparece en la lista.
+
+### Paso 2: Usarlo en esta caja
+1. Buscá el perfil en la lista.
+2. Tocá el ícono de persona (siempre) o el de teléfono (solo en este equipo).
+
+✅ **Quedó bien si:** **Perfil activo en este terminal** muestra el que elegiste.
 
 ---
 
@@ -40,4 +58,5 @@ Permite agrupar impresoras por comportamiento (ejemplo: *Perfil Cocina -> Imprim
 
 | ¿Qué te pasa? | ¿Por qué puede ser? | ¿Cómo se soluciona? |
 |---|---|---|
-| La comanda sale con los precios al cliente. | Se usó el perfil de caja en lugar del perfil de cocina. | Asigná el perfil de cocina al sector correspondiente. |
+| La cuenta sale en otra impresora. | El mozo o la caja tiene otro perfil. Si el mozo de la mesa tiene uno propio, gana ese. | Mirá **Perfil activo en este terminal** y el perfil en la ficha del [mozo](/user-guide/mozos). |
+| «No se puede eliminar el perfil por defecto…». | Es el que usan todos. | Tocá **Poner default** en otro y después borralo. |

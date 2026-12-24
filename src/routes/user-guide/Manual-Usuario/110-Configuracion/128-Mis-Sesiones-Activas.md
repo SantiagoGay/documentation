@@ -1,23 +1,22 @@
 # Mis Sesiones Activas
 
-> **¿Dónde está en el sistema?:** Menú principal → **Configuración** → **Acceso/Seguridad** → **Mis Sesiones Activas**  
+> **¿Dónde está en el sistema?:** Menú principal → **Configuración** → **Mis Sesiones Activas**  
 > **¿Quién lo usa?:** Todos los Usuarios del Sistema  
 
 ---
 
 ## 🎯 ¿Qué es y para qué sirve esta pantalla?
 
-Permite visualizar todas las sesiones abiertas con tu cuenta de usuario en diferentes navegadores, computadoras o dispositivos móviles:
+Muestra los lugares donde tu cuenta está abierta:
 
-1. **Seguridad de cuenta:** Muestra la dirección IP, navegador, dispositivo y última hora de actividad de cada sesión.
-2. **Cierre de sesión remoto:** Permite cerrar sesiones abiertas en otros dispositivos (ejemplo: *si olvidaste cerrar sesión en una computadora pública*).
+1. **Seguridad de cuenta:** Fecha, dirección IP y navegador de cada sesión. Cada uno ve solo las suyas.
+2. **Cierre de sesión remoto:** Sirve si perdiste el celular o te olvidaste la sesión abierta en otra computadora.
 
 ---
 
 ## 🔑 Requisitos para empezar a usarlo
 
-- Estar logueado en el sistema.
-- Tener el permiso de **Consulta y Cierre de Sesiones de Usuario** configurado en [Permisos por Rol](/user-guide/permisos-por-rol).
+- Estar logueado en el sistema. No pide ningún permiso.
 
 ---
 
@@ -25,16 +24,19 @@ Permite visualizar todas las sesiones abiertas con tu cuenta de usuario en difer
 
 | Botón / Campo | ¿Dónde está? | ¿Qué hace al tocarlo? |
 |---|---|---|
-| 🚪 **Cerrar Sesión** | Al lado de cada dispositivo | Desconecta la sesión remota en ese dispositivo. |
-| 🚫 **Cerrar Todas las Demás Sesiones** | Pie de pantalla | Cierra la sesión en todos los demás dispositivos conservando la actual. |
+| 🚫 **Revocar TODAS las sesiones** | Arriba de la lista | Cierra tu cuenta en todos los dispositivos, incluido el que estás usando. |
+| 📋 **Creado, Expira, IP y Navegador** | Columnas | Desde cuándo, hasta cuándo y desde dónde está abierta cada sesión. |
 
 ---
 
 ## 📑 Guía Paso a Paso: ¿Cómo se usa?
 
 ### Paso 1: Cerrar sesiones abiertas en otros equipos
-1. Revisá el listado de dispositivos activos.
-2. Tocá **Cerrar Todas las Demás Sesiones**.
+1. Revisá la lista de sesiones.
+2. Tocá **Revocar TODAS las sesiones** y confirmá. No se puede cerrar una sola.
+3. Volvé a entrar con tu contraseña.
+
+✅ **Quedó bien si:** al volver a entrar te pide la contraseña.
 
 ---
 
@@ -42,4 +44,5 @@ Permite visualizar todas las sesiones abiertas con tu cuenta de usuario en difer
 
 | ¿Qué te pasa? | ¿Por qué puede ser? | ¿Cómo se soluciona? |
 |---|---|---|
-| Reconocés una IP desconocida. | Posible acceso no autorizado o uso de datos móviles. | Cerrá la sesión sospechosa y cambiá tu contraseña inmediatamente. |
+| Reconocés una IP desconocida. | Alguien entró con tu cuenta, o usaste datos móviles. | Revocá todas las sesiones y [cambiá tu contraseña](/user-guide/recuperar-contrasena). |
+| Querés cerrar un equipo que entra con PIN. | Esas sesiones no aparecen acá. | Usá **Cerrar sesiones** en [Usuarios con PIN](/user-guide/usuarios-con-pin). |

@@ -1,23 +1,21 @@
 # Digitalizar Factura de Gasto
 
-> **¿Dónde está en el sistema?:** Menú principal → **Finanzas** → **Gastos y Pagos** → **Digitalizar Factura**  
-> **¿Quién lo usa?:** Encargados de Compras, Recepcionistas y Contadores  
+> **¿Dónde está en el sistema?:** Menú principal → **Compras y pagos** → **Gastos y pagos** → **Cargar gasto** → **Subir foto o PDF**  
+> **¿Quién lo usa?:** Encargados, Administración de compras y Dueños  
 
 ---
 
 ## 🎯 ¿Qué es y para qué sirve esta pantalla?
 
-Permite tomar una foto o subir una imagen de una factura o ticket de compra emitido por un proveedor:
-
-1. **Carga rápida por imagen:** Sube la foto del comprobante físico para que el sistema de IA/OCR extraiga automáticamente los datos.
-2. **Resguardo digital:** Conserva el archivo de la factura digitalizado en la nube.
+Cargás un gasto sacándole una foto a la factura. Si se lee el código QR fiscal, los datos se completan solos. Es la misma pantalla de [Gasto Manual](/user-guide/gasto-manual): cambia solo cómo empezás.
 
 ---
 
 ## 🔑 Requisitos para empezar a usarlo
 
-- Contar con una cámara integrada o archivo de imagen de la factura.
-- Tener el permiso de **Captura y Escaneo de Comprobantes de Gastos** configurado en [Permisos por Rol](/user-guide/permisos-por-rol).
+- Tener el permiso **Gastos** (solapa **Finanzas**) en [Permisos por Rol](/user-guide/permisos-por-rol).
+- Tener la factura en foto o PDF, de hasta 10 MB.
+- Si la pagaste en efectivo, tener [tu caja abierta](/user-guide/arqueos-de-caja).
 
 ---
 
@@ -25,17 +23,25 @@ Permite tomar una foto o subir una imagen de una factura o ticket de compra emit
 
 | Botón / Campo | ¿Dónde está? | ¿Qué hace al tocarlo? |
 |---|---|---|
-| 📷 **Capturar Foto / Subir Imagen** | Pantalla principal | Toma una captura o selecciona una foto guardada de la factura. |
-| ⚡ **Procesar** | Pie del panel | Envía la factura al escáner OCR automático. |
+| 📷 **Subir foto o PDF** | Al entrar a **Cargar gasto** | Abre las dos opciones de abajo. |
+| 📸 **Sacar foto** | Después de **Subir foto o PDF** | Abre la cámara del celular. |
+| 📎 **Subir archivo** | Después de **Subir foto o PDF** | Elige una foto o un PDF guardado. |
 
 ---
 
 ## 📑 Guía Paso a Paso: ¿Cómo se usa?
 
-### Paso 1: Subir una factura física
-1. Tocá el botón **Capturar Foto** o **Subir Imagen**.
-2. Asegurate de que los datos del ticket (CUIT, importe, fecha) se vean claros.
-3. Tocá **Procesar**. La factura pasará a la bandeja de pendientes de digitalización.
+### Paso 1: Subir la factura
+1. Tocá **Subir foto o PDF**.
+2. Tocá **Sacar foto** o **Subir archivo**. Que se vea entero el código QR.
+3. Esperá a que se completen los datos.
+
+### Paso 2: Revisar y guardar
+1. Compará **Proveedor**, **Fecha** y **Total** con el papel. Si el proveedor no existe, se crea solo.
+2. En **¿Ya lo pagaste?**, elegí **Sí, ya lo pagué** y con qué, o **No, queda a pagar**.
+3. Tocá **Guardar y registrar el pago** o **Guardar gasto**.
+
+✅ **Quedó bien si:** dice «Gasto guardado y pagado (Efectivo).» o «Gasto guardado. Quedó a pagar: vence el …».
 
 ---
 
@@ -43,4 +49,5 @@ Permite tomar una foto o subir una imagen de una factura o ticket de compra emit
 
 | ¿Qué te pasa? | ¿Por qué puede ser? | ¿Cómo se soluciona? |
 |---|---|---|
-| La imagen sale borrosa. | Mala iluminación o movimiento al tomar la foto. | Tomá una nueva foto enfocando bien el texto de la factura. |
+| Los datos no se completan solos. | La foto está borrosa, cortada, o la factura no tiene QR fiscal. | Sacá otra con buena luz, o escribilos a mano. |
+| «Este número de factura ya esta cargada…». | Alguien ya la cargó. | Buscala en [Historial de Gastos](/user-guide/historial-de-gastos). |

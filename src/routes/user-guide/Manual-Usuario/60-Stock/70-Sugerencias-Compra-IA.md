@@ -1,23 +1,21 @@
 # Sugerencias de Compra con IA
 
-> **¿Dónde está en el sistema?:** Menú principal → **Stock** → **Depósitos y Reportes** → **Sugerencias de Compra IA**  
-> **¿Quién lo usa?:** Encargados de Compras y Gerentes  
+> **¿Dónde está en el sistema?:** Menú principal → **Stock** → **Stock** → **Más** → **Qué comprar** (o **Depósitos y Reportes** → **Sugerencias de Compra IA**)  
+> **¿Quién lo usa?:** Encargados, Compradores y Dueños  
 
 ---
 
 ## 🎯 ¿Qué es y para qué sirve esta pantalla?
 
-Utiliza modelos predictivos e inteligencia artificial para calcular las cantidades óptimas de insumos que debe comprar el local:
-
-1. **Predicción de compras:** Analiza la velocidad de venta histórica, la estacionalidad del negocio y el stock actual para recomendar la reposición idónea.
-2. **Prevención de quiebres:** Evita quedarse sin stock en días de alta demanda.
+Una lista de lo que conviene pedir, según lo que se vendió, lo que hay y para cuántos días querés tener. En la pantalla nueva se llama **Qué comprar**.
 
 ---
 
 ## 🔑 Requisitos para empezar a usarlo
 
-- Tener activado el módulo de Inteligencia Artificial en la configuración del sistema.
-- Tener el permiso de **Consulta de Sugerencias de Compra con IA** configurado en [Permisos por Rol](/user-guide/permisos-por-rol).
+- Tener el permiso **Stock** (solapa **Operaciones**) en [Permisos por Rol](/user-guide/permisos-por-rol).
+- Tener las mercaderías [sumadas al stock](/user-guide/stock-mercaderias): las demás no se analizan.
+- No hace falta la inteligencia artificial: sin ella usa el cálculo tradicional.
 
 ---
 
@@ -25,17 +23,29 @@ Utiliza modelos predictivos e inteligencia artificial para calcular las cantidad
 
 | Botón / Campo | ¿Dónde está? | ¿Qué hace al tocarlo? |
 |---|---|---|
-| 🤖 **Calcular Sugerencia** | Esquina superior | Ejecuta el análisis predictivo para los próximos días. |
-| 🛍️ **Generar Orden de Compra** | Pie de tabla | Convierte la recomendación de la IA directamente en una Orden de Compra. |
+| 🔢 **A pedir** | Pantalla nueva, en cada fila | La cantidad sugerida. Se puede cambiar. |
+| 🛍️ **Pedir** | Pantalla nueva | Manda lo tildado a solicitudes de compra. En la anterior, **Crear Pedido Pendiente**. |
+| ⚙️ **Cambiar cómo se calcula** | Pantalla nueva | Para cuántos días pedir, cuántos días mirar y el margen de seguridad. |
+| 🤖 **Analizar Stock** | Pantalla anterior | Calcula las recomendaciones. |
 
 ---
 
 ## 📑 Guía Paso a Paso: ¿Cómo se usa?
 
-### Paso 1: Generar sugerencia de compra inteligente
-1. Seleccioná para cuántos días querés calcular la reposición (ejemplo: *7 Días*).
-2. Tocá **Calcular Sugerencia**.
-3. Verificá las cantidades sugeridas por la IA y presioná **Generar Orden de Compra**.
+### Paso 1: Pedir lo que falta
+1. Abrí **Qué comprar**. Las más urgentes ya vienen tildadas.
+2. Destildá lo que no quieras y tildá lo que falte. Para empezar de cero, tocá **Ninguna**.
+3. Revisá la cantidad en **A pedir**.
+4. Tocá **Pedir** y confirmá.
+
+En la pantalla anterior: elegí **Período de análisis** y **Días de stock objetivo**, tocá **Analizar Stock**, tildá lo que querés y tocá **Crear Pedido Pendiente**.
+
+✅ **Quedó bien si:** aparece el aviso de lo que pediste. Todavía no se le pidió nada al proveedor: queda en [Pendientes de Compra](/user-guide/pendientes-de-compra).
+
+### Paso 2: Cambiar para cuántos días pedir
+1. Tocá **Cambiar cómo se calcula**.
+2. En **Quiero tener stock para**, elegí los días. Viene en 30.
+3. Tocá **Aplicar**.
 
 ---
 
@@ -43,4 +53,7 @@ Utiliza modelos predictivos e inteligencia artificial para calcular las cantidad
 
 | ¿Qué te pasa? | ¿Por qué puede ser? | ¿Cómo se soluciona? |
 |---|---|---|
-| Las sugerencias son demasiado elevadas. | Pocos días de histórico de ventas cargados en el sistema. | Ajustá manualmente la cantidad deseada antes de emiti la OC. |
+| Sugiere demasiado, o muy poco. | Hay pocos días de ventas para calcular, o el stock no está al día. | Corregí **A pedir** a mano y [contá](/user-guide/stock-mercaderias). |
+| «El stock figura en negativo». | Se vendió más de lo que figuraba. | Tocá **Contar** antes de pedir. |
+| Falta una mercadería. | No está bajo control. | [Sumala al stock](/user-guide/stock-mercaderias). |
+| «Solo para consultar». | Falta el permiso para pedir, o el módulo de compras. | Pedíselo al dueño. |

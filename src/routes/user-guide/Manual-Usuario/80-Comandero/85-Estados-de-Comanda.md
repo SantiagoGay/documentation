@@ -1,63 +1,65 @@
 # Estados de Comanda
 
-> **Ubicacion en el sistema:** Menu principal → **Comandero** → **General** → **Estados de Comanda**  
-> **Usuarios habilitados:** Administradores del Sistema
+> **Ubicación en el sistema:** Menú principal → **Comandero** → **Flujo del comandero**  
+> **Usuarios habilitados:** Encargados y Dueño
 
 ---
 
-## Descripcion General
+## Descripción General
 
-Los Estados de Comanda definen las etapas por las que transita un pedido completo (el pedido de una mesa) dentro del flujo de trabajo del sistema de comandas. Cada estado representa una fase del proceso de preparacion y despacho, avanzando secuencialmente de izquierda a derecha.
+Hoy esto está en **Flujo del comandero**, en la parte **La comanda completa**. Son los pasos que recorre el pedido entero. Ya viene armado y sirve así: entrá solo si querés agregar o sacar un paso.
 
-El flujo tipico comprende estados como *Pendiente* (1 de 5), *Confirmada* (2 de 5), *Marchando* (3 de 5), *Saliendo* (4 de 5) y *Listo* (5 de 5). Esta configuracion permite definir el nombre, su posicion relativa en la secuencia y los colores representativos.
+- **Borrador:** todavía no llegó a la cocina.
+- **Confirmada:** entró al comandero.
+- **Lista:** se terminaron todos los productos. El salón le avisa al mozo.
+- **Entregada:** sale del comandero.
 
 ![Flujo de Estados de Comanda](images/comandero/estados-flujo.png)
-_Diagrama secuencial del ciclo de vida de una comanda en el sistema_
+_Pasos de la comanda, en una versión anterior de la pantalla_
 
 ---
 
 ## Requisitos Previos
 
-- El usuario debe contar con permisos de administracion del sistema.
-- Se recomienda definir previamente el flujo operativo deseado para la cocina antes de crear o modificar los estados.
+- Tener el permiso **Organizador** (solapa **Sistema**) en [Permisos por Rol](/user-guide/permisos-por-rol).
 
 ---
 
-## Guia de Uso
+## Guía de Uso
 
-### Visualizacion del flujo de estados
+### Visualización del flujo de estados
 
-Al ingresar a la seccion, el sistema presenta la representacion grafica del flujo con las tarjetas de cada estado ordenadas cronologicamente (1 de N, 2 de N, etc.) con sus respectivos colores identificatorios.
+Los estados se ven en orden, del primero al último. Los que tienen candado y dicen **Fijo** no se pueden cambiar, mover ni quitar.
 
 ### Agregar un nuevo estado al flujo
 
-1. Presionar el boton **+ Agregar Estado** ubicado en la esquina superior derecha.
-2. En el formulario modal:
-   - **Nombre:** Ingresar la denominacion del estado (por ejemplo: "En Preparacion", "Marchando").
-   - **Estado anterior:** Seleccionar que estado precede al nuevo estado dentro del flujo.
-   - **Estado posterior:** Seleccionar que estado le sigue en la transicion.
-   - **Colores:** Seleccionar o ingresar el color distintivo para identificar visualmente este estado en la pantalla KDS.
-3. Presionar **Guardar** para confirmar e incorporar el estado al flujo.
+1. En **La comanda completa**, tocá **Agregar estado**.
+2. Escribí el nombre.
+3. En **Lugar en el recorrido**, elegí después de cuál va.
+4. Tocá **Agregar estado**.
+
+✅ **Quedó bien si:** el estado nuevo se ve en el recorrido, en el lugar que elegiste.
 
 ![Formulario para agregar estado de comanda](images/comandero/estados-agregar.png)
-_Modal de configuracion de nuevo estado de comanda_
+_Alta de un estado, en una versión anterior de la pantalla_
 
 ---
 
 ## Acciones Disponibles
 
-| Accion | Descripcion |
+| Acción | Descripción |
 |---|---|
-| **+ Agregar Estado** | Abre el formulario para intercalar o anadir una nueva etapa al ciclo de vida de la comanda. |
-| **Definir Transiciones** | Permite enlazar el estado anterior y posterior para estructurar el orden del flujo. |
-| **Asignar Colores** | Configura el color visual de la tarjeta de estado para rapida identificacion en cocina. |
+| **Agregar estado** | Suma un paso entre Confirmada y Entregada. |
+| **Flechas** | Mueven el estado de lugar. |
+| **Editar** | Le cambia el nombre. |
+| **Quitar** | Lo saca del recorrido. |
 
 ---
 
-## Resolucion de Problemas
+## Resolución de Problemas
 
-| Situacion | Solucion |
+| Situación | Solución |
 |---|---|
-| No es posible eliminar un estado del sistema. | Los estados nativos del sistema no pueden ser eliminados, ya que forman parte del flujo operativo base. Sin embargo, es posible modificar su nombre y color, o desactivarlos si no se utilizan en la operatoria del establecimiento. |
-| Los colores de las tarjetas en la pantalla KDS no se actualizan. | Verificar que los cambios hayan sido guardados correctamente. Si el problema persiste, actualizar la pagina del navegador en el dispositivo KDS. |
-| El mozo no recibe notificaciones cuando un pedido esta listo. | Verificar que el estado correspondiente tenga activada la opcion de notificacion al mozo. Consultar ademas que el dispositivo del mozo tenga las notificaciones habilitadas. |
+| No podés quitar un estado. | Es fijo, o es **Lista**, que el sistema necesita. **Lista** se puede renombrar. |
+| Dice que el orden está desarmado. | Tocá **Reparar el orden**. |
+| El mozo no recibe el aviso de pedido listo. | El aviso sale cuando la comanda llega a **Lista**. Fijate que en la cocina estén marcando los productos en [Comandas Activas](/user-guide/comandas-activas). |

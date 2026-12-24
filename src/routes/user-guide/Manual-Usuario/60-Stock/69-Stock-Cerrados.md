@@ -1,21 +1,22 @@
 # Histórico de Inventarios Cerrados
 
 > **¿Dónde está en el sistema?:** Menú principal → **Stock** → **Depósitos y Reportes** → **Stock Cerrados**  
-> **¿Quién lo usa?:** Contadores y Auditores  
+> **¿Quién lo usa?:** Encargados, Dueños y Contadores  
 
 ---
 
 ## 🎯 ¿Qué es y para qué sirve esta pantalla?
 
-Muestra el histórico de las fotos de inventario tomadas en cierres mensuales o arqueos de stock pasados:
+El historial de conteos de la pantalla anterior: una fila por cada vez que se reinicializó o se cerró un producto. No hay un cierre mensual de stock.
 
-1. **Auditoría histórica:** Permite reconstruir cuánto stock existía en una fecha específica del pasado.
+Si en **Stock** ves una sola opción, los conteos están en [Movimientos](/user-guide/movimientos-de-stock), con el filtro **Conteos**.
 
 ---
 
 ## 🔑 Requisitos para empezar a usarlo
 
-- Tener el permiso de **Consulta de Auditoría de Cierres de Stock** configurado en [Permisos por Rol](/user-guide/permisos-por-rol).
+- Tener el permiso **Stock** (solapa **Operaciones**) en [Permisos por Rol](/user-guide/permisos-por-rol).
+- Haber [contado](/user-guide/stock-mercaderias) al menos una vez.
 
 ---
 
@@ -23,15 +24,21 @@ Muestra el histórico de las fotos de inventario tomadas en cierres mensuales o 
 
 | Botón / Filtro | ¿Dónde está? | ¿Qué hace al tocarlo? |
 |---|---|---|
-| 📅 **Filtro Fecha Cierre** | Encabezado | Muestra la foto de stock correspondiente a esa fecha. |
+| 🔢 **Inicial** y **Movimientos** | Columnas | Lo que tendría que haber. |
+| ✅ **Final** | Columna | Lo que se contó. |
+| ⚖️ **Diferencia** | Columna | Dice **Faltante**, **Sobrante** u **OK**. |
 
 ---
 
 ## 📑 Guía Paso a Paso: ¿Cómo se usa?
 
-### Paso 1: Consultar inventario pasado
-1. Seleccioná la fecha del cierre de mes en el filtro.
-2. Descargá o visualizá el saldo de stock guardado a esa fecha.
+### Paso 1: Ver cuánto faltó en un conteo
+1. Buscá el producto en la lista.
+2. Compará **Final** con **Inicial** más **Movimientos**.
+3. Mirá **Diferencia**.
+
+### Paso 2: Tener una foto de fin de mes
+Contá todo el último día del mes en [Stock de Mercaderías](/user-guide/stock-mercaderias).
 
 ---
 
@@ -39,4 +46,5 @@ Muestra el histórico de las fotos de inventario tomadas en cierres mensuales o 
 
 | ¿Qué te pasa? | ¿Por qué puede ser? | ¿Cómo se soluciona? |
 |---|---|---|
-| No hay cierres en la fecha elegida. | No se ejecutó el cierre de inventario ese mes. | Los cierres deben realizarse al finalizar cada período contable. |
+| No hay nada en la fecha que buscás. | Ese día nadie contó. | Contá siempre el último día del mes. |
+| La entrada no aparece en el menú. | Tenés la pantalla nueva. | Usá **Movimientos** con el filtro **Conteos**. |

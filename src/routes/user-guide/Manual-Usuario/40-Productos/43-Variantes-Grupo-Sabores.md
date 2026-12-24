@@ -1,14 +1,14 @@
 # Variantes
 
 > **Dónde está:** Productos → **Variantes**
-> **Para qué sirve:** define las opciones que el cliente elige al pedir un producto (sabores, tamaños, gustos, agregados).
+> **Para qué sirve:** define las opciones que se eligen al pedir un producto (sabores, tamaños, punto de la carne, agregados).
 > **Quién lo usa:** encargados de carta, administradores.
 
 ---
 
 ## 🧭 Antes de entrar acá
 
-Una variante se asigna a un producto **desde el Paso 2** de [Agregar Producto al Menú](/user-guide/agregar-producto). No hace falta crear el producto primero: podés crear la variante acá y después ir a asignarla, o crearla sobre la marcha desde el mismo formulario del producto.
+La variante se crea acá una sola vez y **después hay que ponérsela a cada producto**, en cada menú donde lo vendas. Crearla no alcanza.
 
 ---
 
@@ -16,22 +16,18 @@ Una variante se asigna a un producto **desde el Paso 2** de [Agregar Producto al
 
 ![Listado de variantes](images/productos/43-variantes/01-listado.webp)
 
-*"Grupos de opciones que el cliente elige al pedir (sabores, tamaños, gustos)"*
-
-**Acciones de cabecera:** **Listado de Opciones** (vista transversal, se explica más abajo) y **+ Crear Variante**.
+Arriba tenés un buscador, **Listado de Opciones** (se explica más abajo) y **+ Crear Variante**.
 
 Cada tarjeta muestra:
 
 | Elemento | Qué es |
 |---|---|
 | **Variante: &lt;nombre&gt;** | El nombre de la variante. |
-| **Min: X \| Max: Y** | Cuántas opciones puede/debe elegir el cliente. |
-| **Opciones** | Las opciones configuradas, o el aviso *"No hay opciones configuradas para esta variante"* si todavía no tiene ninguna. |
-| **Menús y productos que usan esta variante** | Trazabilidad: en qué productos está asignada. Si no está asignada a ninguno, dice *"Esta variante no está asignada a ningún producto"*. |
-| **Editar / Borrar** | Editar abre el formulario. Borrar elimina la variante. |
+| **Min: X \| Max: Y** | Cuántas opciones hay que elegir y cuántas se pueden. |
+| **Opciones** | Las opciones cargadas, o el aviso *"No hay opciones configuradas para esta variante"*. |
+| **Menús y productos que usan esta variante** | En qué productos está puesta. |
+| **Editar / Borrar** | Editar abre el formulario. Borrar la elimina, con confirmación. |
 | Fecha | Cuándo se creó. |
-
-> 💡 Antes de tocar **Borrar**, mirá el bloque de trazabilidad: te dice si esa variante está en uso.
 
 ---
 
@@ -43,30 +39,26 @@ Cada tarjeta muestra:
 
 | Campo | Qué es |
 |---|---|
-| **Nombre de la Variante** | El nombre del grupo de opciones. |
-| **Cantidad Mínima** | Mínimo de opciones que debe seleccionar el cliente. |
-| **Cantidad Máxima** | Máximo de opciones que puede seleccionar el cliente. |
-| **Variante Privada** | Si está marcada, no se muestra en pedimelo.online. |
-| **Mostrar cada opción como producto independiente en KDS** | Si está marcada, cada opción sale como un ítem individual en la pantalla de cocina, en vez de agruparse bajo el producto padre. |
+| **Nombre de la Variante** | El nombre del grupo: «Punto de la carne». |
+| **Cantidad Mínima** | **1** si es obligatorio elegir, **0** si no. |
+| **Cantidad Máxima** | Cuántas opciones se pueden elegir. |
+| **Variante Privada** | No se muestra en pedimelo.online. |
+| **Mostrar cada opción como producto independiente en KDS** | Cada opción sale como un ítem aparte en la pantalla de cocina. |
 
-> 💡 **Cómo leer Min/Max:** Min 0 / Max 1 = opcional, el cliente elige una o ninguna. Min 1 / Max 1 = obligatorio elegir exactamente una. Min 0 / Max 3 = hasta tres opciones, ninguna obligatoria.
+> 💡 **Cómo leer Min/Max:** 0 / 1 = opcional, una o ninguna. 1 / 1 = obligatorio elegir una. 0 / 3 = hasta tres, ninguna obligatoria.
 
 ### Opciones de la Variante
-
-*"Agrega las opciones disponibles para esta variante (ej: lechuga, tomate, zanahoria para 'Opciones de Ensalada')"*
 
 Por cada opción, con **+ Agregar Opción**:
 
 | Campo | Qué es |
 |---|---|
-| **Nombre de la Opción** | Ej: "Grande", "Con cebolla". |
-| **Precio** | Lo que suma esa opción al precio del producto. Puede ser 0. |
-| **Impresora** | Por dónde sale esa opción en la comanda. Independiente de la impresora del producto. |
-| **Puesto** | En qué KDS aparece esa opción. También independiente del producto. |
+| **Nombre de la Opción** | Ej: "Grande", "Con cebolla". Si es un nombre nuevo, se crea también como producto. |
+| **Precio** | **Se suma** al precio del producto. Vacío es sin cargo. |
+| **Impresora** | Viene en **La del producto**: sale junto con él. Cambiala solo si esa opción se prepara en otro sector. |
+| **Puesto** | En qué pantalla de cocina aparece. Viene en **Sin Puesto**. |
 
-> 🔑 **Cada opción tiene su propio precio, impresora y puesto.** No hereda los del producto al que está asignada — una opción puede sumar plata y salir por una impresora distinta a la del producto padre.
-
-Cada opción tiene su botón **Eliminar** individual. Al pie del formulario está **Borrar** (la variante completa) y **Volver al Listado**.
+Cada opción tiene su botón **Eliminar**. Al pie, **Volver al Listado** sale sin guardar.
 
 ---
 
@@ -74,11 +66,7 @@ Cada opción tiene su botón **Eliminar** individual. Al pie del formulario est�
 
 ![Listado de Opciones en Variantes](images/productos/43-variantes/03-listado-opciones.webp)
 
-Vista transversal de **todas las opciones de todas las variantes**, con filtros por variante, categoría, impresora y puesto.
-
-Columnas: **Nombre Producto · Nombre Opción · Grupo · Categoría · Precio · Printer · Puesto · Creado · Acciones**
-
-Sirve para auditar de una sola vez precios de agregados o detectar opciones sin impresora o puesto asignado, sin tener que abrir variante por variante.
+Todas las opciones de todas las variantes en una tabla, con filtros por nombre, variante, categoría, precio, impresora y puesto. Sirve para revisar precios de agregados sin abrir variante por variante.
 
 ---
 
@@ -88,30 +76,32 @@ Sirve para auditar de una sola vez precios de agregados o detectar opciones sin 
 
 1. Tocá **+ Crear Variante**.
 2. Completá **Nombre**, **Cantidad Mínima** y **Cantidad Máxima**.
-3. Agregá las opciones con **+ Agregar Opción**: nombre, precio, impresora y puesto de cada una.
-4. Guardá.
-5. Andá al producto (en [Menú](/user-guide/menu), editalo) y asignale la variante en el Paso 2.
+3. Tocá **+ Agregar Opción** y cargá cada una con su nombre. Si se cobra aparte, poné el **Precio**.
+4. Tocá **Agregar Variante** (al editar, **Actualizar Variante**).
 
-### Ofrecer un agregado con costo extra
+✅ **Quedó bien si:** ves «El Grupo de Sabor ha sido guardado» y las opciones aparecen en la tarjeta.
 
-1. En la variante correspondiente, agregá una opción con su **Precio**.
-2. Si ese agregado se prepara en un sector distinto, asignale su propia **Impresora**.
+### Ponérsela a un producto
+
+1. En [Menú](/user-guide/menu), tocá el lápiz del producto.
+2. En **Variantes del Producto**, tildá la variante.
+3. Tocá **Guardar Producto**. Repetilo en cada menú donde lo vendas.
+
+✅ **Quedó bien si:** al agregar ese producto en una mesa, aparecen las opciones.
 
 ---
 
 ## 🔗 Cómo se conecta con el resto
 
 **Alimenta a:**
-- [Menú](/user-guide/menu) → las variantes disponibles para asignar a un producto, en el Paso 2 de [Agregar Producto al Menú](/user-guide/agregar-producto)
-- El KDS y las impresoras, según cómo esté configurada cada opción
+- [Menú](/user-guide/menu) → el Paso 2 de [Agregar Producto al Menú](/user-guide/agregar-producto)
+- [Sub-Productos](/user-guide/subproductos-elaborados) → las opciones aparecen también ahí. Con una [receta](/user-guide/recetas), cada opción descuenta sus ingredientes
 
 ---
 
 ## ⚠️ Cuidado con esto
 
-> ⚠️ **Una variante sin opciones no hace nada.** Si la creás y no le agregás ninguna opción, el cliente no tiene nada para elegir. Revisá el aviso *"No hay opciones configuradas"* en el listado.
-
-> ⚠️ **Antes de borrar una variante, revisá dónde se usa.** El bloque de trazabilidad de cada tarjeta lista los productos que la tienen asignada.
+> ⚠️ **Antes de borrar una variante, mirá qué productos la usan.** Está en su tarjeta.
 
 ---
 
@@ -119,16 +109,16 @@ Sirve para auditar de una sola vez precios de agregados o detectar opciones sin 
 
 | Lo que ves | Por qué pasa | Cómo se arregla |
 |---|---|---|
-| El cliente no puede elegir nada al pedir el producto. | La variante no tiene opciones configuradas. | Editá la variante y agregá al menos una opción. |
-| Un agregado no sale en la comanda correcta. | La opción tiene su propia impresora, distinta a la del producto. | Revisá el campo Impresora de esa opción puntual, no la del producto. |
-| No encuentro la variante que necesito al armar un producto. | Todavía no fue creada. | Creala desde acá y volvé al formulario del producto. |
+| No aparecen opciones al pedir el producto. | La variante no está puesta en ese producto y ese menú, o no tiene opciones. | Tildala en el producto y revisá sus opciones. |
+| El mozo se olvida de preguntar. | La cantidad mínima es 0. | Editá la variante y poné 1. |
+| Un agregado no llega a la cocina. | Tiene otra impresora, o el producto no tiene ninguna. | Dejá **La del producto** y revisá la impresora del producto. |
 
 ---
 
 ## ❓ Preguntas frecuentes
 
 **¿Las opciones de una variante siempre suman precio?**
-No. El campo Precio puede quedar en 0 — sirve tanto para agregados que se cobran (ej. "Extra queso +$500") como para opciones sin costo (ej. "Sin cebolla").
+No. Dejá el **Precio** vacío para las que no se cobran, como "Sin cebolla".
 
 **¿Puedo usar la misma variante en varios productos?**
-Sí. Una variante no pertenece a un producto: se asigna a los que necesites. El bloque de trazabilidad muestra todos los productos que la usan.
+Sí, en todos los que necesites.

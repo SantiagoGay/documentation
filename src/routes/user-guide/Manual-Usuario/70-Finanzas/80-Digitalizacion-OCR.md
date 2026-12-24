@@ -1,22 +1,19 @@
 # Digitalización (OCR)
 
-> **¿Dónde está en el sistema?:** Menú principal → **Finanzas** → **Gastos y Pagos** → **Digitalización (OCR)**  
-> **¿Quién lo usa?:** Encargados de Cuentas y Contadores  
+> **¿Dónde está en el sistema?:** Menú principal → **Compras y pagos** → **Gastos y pagos** → **Gastos** → filtro **Por revisar**  
+> **¿Quién lo usa?:** Encargados, Administración y Dueños  
 
 ---
 
 ## 🎯 ¿Qué es y para qué sirve esta pantalla?
 
-Muestra las imágenes de facturas subidas previamente para ser revisadas y confirmadas antes de ingresar formalmente al libro de gastos:
-
-1. **Bandeja de revisión OCR:** Reconocimiento de texto inteligente que propone el proveedor, CUIT, fecha y montos extraídos de la foto.
-2. **Validación humana:** Permite al operador corregir cualquier valor antes de guardar el gasto final.
+Los gastos que se cargaron y todavía tienen datos por completar. Hoy no hay una pantalla de digitalización aparte: la foto se sube al [cargar el gasto](/user-guide/digitalizar-factura-gasto) y lo que falta revisar queda en este filtro.
 
 ---
 
 ## 🔑 Requisitos para empezar a usarlo
 
-- Tener el permiso de **Revisión y Confirmación de OCR de Facturas** configurado en [Permisos por Rol](/user-guide/permisos-por-rol).
+- Tener el permiso **Gastos** (solapa **Finanzas**) en [Permisos por Rol](/user-guide/permisos-por-rol).
 
 ---
 
@@ -24,17 +21,27 @@ Muestra las imágenes de facturas subidas previamente para ser revisadas y confi
 
 | Botón / Campo | ¿Dónde está? | ¿Qué hace al tocarlo? |
 |---|---|---|
-| ✅ **Confirmar y Cargar** | Al lado de cada factura | Confirma la lectura automática y guarda el gasto en el sistema. |
-| ✏️ **Editar Valores** | En la vista de la factura | Permite corregir el CUIT o importe si la IA leyó mal algún número. |
+| 🏷️ **Por revisar** | Filtros de **Gastos** | Muestra solo los gastos con datos sin completar. |
+| ✏️ **Revisar** | Al lado de cada gasto | Abre el gasto para completarlo. |
 
 ---
 
 ## 📑 Guía Paso a Paso: ¿Cómo se usa?
 
-### Paso 1: Validar un ticket escaneado
-1. Abrí la imagen pendiente en la lista.
-2. Comprobá que el **Monto Total** extraído coincida con el papel.
-3. Tocá **Confirmar y Cargar**.
+### Paso 1: Completar un gasto por revisar
+1. En **Gastos**, tocá el filtro **Por revisar**.
+2. Tocá **Revisar** en la fila.
+3. Compará proveedor, fecha y total con la factura, y completá lo que falta.
+4. Guardá.
+
+✅ **Quedó bien si:** el gasto sale de **Por revisar**.
+
+### Paso 2: Decir qué mercadería es cada renglón
+1. Entrá a **Compras y pagos** → **Catálogo de compras** → **Ítems por vincular**.
+2. Leé lo que **Decía la factura** y elegí la mercadería **de la lista**.
+3. Tocá **Vincular**. Si es un flete, un envase o un impuesto, tocá **No es mercadería**.
+
+Vincular corrige los costos, pero no suma stock.
 
 ---
 
@@ -42,4 +49,5 @@ Muestra las imágenes de facturas subidas previamente para ser revisadas y confi
 
 | ¿Qué te pasa? | ¿Por qué puede ser? | ¿Cómo se soluciona? |
 |---|---|---|
-| El OCR leyó un monto incorrecto. | Arruga o sombra sobre el papel al sacar la foto. | Editá manualmente la casilla del importe antes de confirmar. |
+| El importe quedó mal leído. | La foto salió con sombra o arrugada. | Corregilo en el gasto antes de guardar. |
+| El botón **Vincular** está apagado. | Escribiste el nombre sin elegirlo. | Tocalo en la lista que aparece. |

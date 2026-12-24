@@ -1,62 +1,78 @@
 # Descuentos
 
-> **Ubicacion en el sistema:** Menu principal → **Ventas** → **Descuentos**  
-> **Usuarios habilitados:** Encargados de Local y Administradores
+> **Ubicación en el sistema:** Menú principal → **Ventas** → **Clientes** → **Descuentos**  
+> **Usuarios habilitados:** Cajeros, Adicionistas y Encargados
 
 ---
 
-## Descripcion General
+## Descripción General
 
-El modulo de Descuentos permite configurar y administrar los porcentajes de bonificacion y promociones predefinidas que el sistema pone a disposicion del personal durante el proceso de cobro. En lugar de ingresar descuentos de forma manual en cada venta, los encargados y administradores configuran aqui los descuentos disponibles con su nombre y porcentaje, y el cajero los aplica desde la pantalla de cobro con un solo toque.
-
-Algunos ejemplos habituales son descuentos fijos por tipo de cliente (Empleados 10%, Jubilados 15%) o por medio de pago (Efectivo 5%). Centralizar esta configuracion garantiza que todos los descuentos aplicados sean consistentes y esten previamente autorizados por la administracion, evitando bonificaciones discrecionales no controladas.
-
-El modulo tambien permite establecer qué descuentos requieren autorizacion especial, como el ingreso de una clave de supervisor antes de ser aplicados. Esto agrega una capa de control sobre los descuentos de mayor impacto, asegurando que solo personal con autoridad suficiente pueda aplicarlos en caja.
+Creás los descuentos que después se eligen en la mesa o en un cliente, y los que se aplican solos por tipo de entrega.
 
 ![Listado de descuentos configurados con tabla de acciones](images/ventas/descuentos-listado.png)
-_Pantalla de Descuentos con listado de bonificaciones, porcentajes configurados y acciones de edicion_
+_Listado de descuentos con su porcentaje y acciones_
 
 ---
 
 ## Requisitos Previos
 
-- Contar con el permiso de Aplicacion y Configuracion de Descuentos asignado al rol del usuario.
-- Para crear o modificar descuentos es necesario tener un perfil de Encargado o Administrador.
+- Tener el permiso **CRM de clientes** (solapa **Crm**) en [Permisos por Rol](/user-guide/permisos-por-rol), con la acción de editar.
+- Para aplicarlos en una mesa, tener el permiso **Salón** (solapa **Ventas**) con la acción de agregar descuento. De fábrica, el mozo no la tiene.
 
 ---
 
-## Guia de Uso
+## Guía de Uso
 
 ### Crear un nuevo descuento
 
-1. Desde la pantalla de Descuentos, tocar el boton **Crear Descuento** ubicado en la parte superior de la pantalla.
-2. Ingresar el nombre identificador del descuento, por ejemplo: "10% Empleados" o "15% Efectivo".
-3. Ingresar el porcentaje de bonificacion que se aplicara sobre el total de la venta.
-4. Configurar si el descuento requiere autorizacion de encargado antes de poder ser aplicado en caja.
-5. Tocar **Guardar** para confirmar. El descuento quedara disponible de inmediato en la pantalla de cobro del Salon de Ventas y la Caja Rapida.
+1. Tocá **Crear Descuento**.
+2. Escribí el **Nombre**, por ejemplo «10% Empleados». Es lo que se lee al elegirlo.
+3. En **Porcentaje**, poné solo el número, sin el signo.
+4. Tocá **Agregar**. Lo demás es opcional.
+
+✅ **Quedó bien si:** aparece en la lista con su porcentaje.
+
+### Aplicarlo en una mesa
+
+1. En el [Salón de Ventas](/user-guide/salon-de-ventas), tocá la mesa. Tiene que estar abierta.
+2. Tocá **Opciones** → **Descuento** y elegilo.
+
+Para sacarlo, elegí **Remover Descuento**.
+
+⚠️ **Ojo:** poné primero el cliente y después el descuento. Si elegís el cliente al final, el descuento se borra o cambia por el del cliente.
+
+### Descuento automático por tipo de entrega
+
+1. En la misma pantalla, bajá hasta **Por tipo de entrega**.
+2. Elegí el descuento para cada tipo y tocá **Guardar**.
+
+### Cobrar un recargo
+
+Al crearlo, en **Tipo** elegí **Recargo**. Sirve para un tipo de entrega o un medio de pago. No se puede elegir en la mesa ni en un cliente.
 
 ### Buscar un descuento existente
 
-1. En el campo de busqueda de la pantalla, ingresar el nombre o parte del nombre del descuento que se desea localizar.
-2. Tocar **Buscar** para filtrar el listado y ver los resultados coincidentes.
-3. Desde el listado resultante es posible acceder a las acciones de Editar o Borrar el descuento seleccionado.
+1. Escribí el nombre, o una parte.
+2. Tocá **Buscar**.
 
 ---
 
 ## Acciones Disponibles
 
-| Accion | Descripcion |
+| Acción | Descripción |
 |---|---|
-| **Crear Descuento** | Abre el formulario para registrar una nueva bonificacion con nombre y porcentaje definidos. |
-| **Buscar** | Filtra el listado de descuentos por nombre para localizar rapidamente una bonificacion configurada. |
-| **Editar** | Permite modificar el nombre, el porcentaje o la configuracion de autorizacion de un descuento existente. |
-| **Borrar** | Elimina el descuento seleccionado del listado, dejandolo inaccesible desde la pantalla de cobro. |
+| **Crear Descuento** | Abre el formulario de alta. |
+| **Buscar** | Filtra la lista por nombre. |
+| **Editar** | Cambia el nombre, el porcentaje o el tipo. |
+| **Borrar** | Elimina el descuento. Pide confirmación. |
 
 ---
 
-## Resolucion de Problemas
+## Resolución de Problemas
 
-| Situacion | Solucion |
+| Situación | Solución |
 |---|---|
-| El cajero no puede aplicar un descuento durante el cobro y el boton aparece bloqueado. | El descuento esta configurado con requerimiento de autorizacion de supervisor. El encargado debe ingresar su clave para habilitar la aplicacion, o bien revisar la configuracion del descuento en este modulo para ajustar el nivel de autorizacion requerido. |
-| Un descuento creado no aparece disponible en la pantalla de cobro. | Verificar que el descuento fue guardado correctamente y que el porcentaje es mayor a cero. Tambien confirmar que el rol del cajero tiene permiso para ver y aplicar descuentos durante el cobro. |
+| **Descuento** está apagado en la mesa. | La mesa ya está cerrada. Tocá **Reabrir**, aplicalo y volvé a cerrar. |
+| El descuento que pusiste desapareció. | Se eligió el cliente después. Aplicalo de nuevo. |
+| No encontrás dónde aplicarlo al cobrar. | No está en la pantalla de cobro ni en la Caja Rápida. Se aplica en la mesa, antes de cerrarla. |
+| Un descuento no aparece en la mesa. | Está creado como **Recargo**. Editalo y cambiá el **Tipo**. |

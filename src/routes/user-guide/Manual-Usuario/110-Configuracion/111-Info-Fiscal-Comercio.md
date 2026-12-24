@@ -1,22 +1,24 @@
 # Información Fiscal del Comercio
 
-> **¿Dónde está en el sistema?:** Menú principal → **Configuración** → **Sistema** → **Info Fiscal Comercio**  
-> **¿Quién lo usa?:** Administradores del Comercio y Contadores  
+> **¿Dónde está en el sistema?:** Menú principal → **Configuración** → **Configuración general** → **Fiscal y ARCA**  
+> **¿Quién lo usa?:** Dueños, encargados y contadores  
 
 ---
 
 ## 🎯 ¿Qué es y para qué sirve esta pantalla?
 
-Es el asistente de configuración fiscal donde se registran los datos impositivos del comercio ante AFIP/ARCA:
+Hoy es la sección **Fiscal y ARCA** de la Configuración general. Acá cargás los datos con los que facturás ante ARCA (ex AFIP):
 
-1. **Datos de facturación:** CUIT del titular o sociedad, Razón Social, Condición de IVA (Inscripto, Monotributo), Ingresos Brutos (IIBB) y fecha de inicio de actividades.
-2. **Certificado Digital:** Carga de los certificados .crt y claves privadas .key para conectar con los servidores fiscales de AFIP/ARCA.
+1. **Datos fiscales:** razón social, CUIT, domicilio y condición frente al IVA.
+2. **Puntos de venta:** la lista de los que ya están en el sistema.
+
+No hay que subir ningún certificado: el permiso para facturar se da una sola vez en el sitio de ARCA, con los pasos de [ARCA y Facturación Electrónica](/user-guide/arca-y-facturacion).
 
 ---
 
 ## 🔑 Requisitos para empezar a usarlo
 
-- Poseer el permiso de **Configuración Fiscal y Certificados AFIP** configurado en [Permisos por Rol](/user-guide/permisos-por-rol).
+- Tener el permiso **Configuración General** (solapa **Sistema**) en [Permisos por Rol](/user-guide/permisos-por-rol).
 
 ---
 
@@ -24,19 +26,37 @@ Es el asistente de configuración fiscal donde se registran los datos impositivo
 
 | Campo / Botón | ¿Dónde está? | ¿Qué hace al completar / tocar? |
 |---|---|---|
-| 🏢 **CUIT** | Formulario fiscal | Número de identificación tributaria de 11 dígitos. |
-| 🔑 **Subir Certificado** | Formulario | Permite seleccionar el archivo de certificado de AFIP. |
-| 💾 **Guardar Configuración Fiscal** | Botón inferior | Sincroniza y valida la conexión con AFIP. |
+| 🏢 **Razón social** | Datos fiscales | El nombre con el que facturás. |
+| 🏢 **CUIT / CUIL** | Datos fiscales | 11 dígitos, con o sin guiones. |
+| 🏠 **Domicilio fiscal** | Datos fiscales | El que tenés registrado en ARCA. |
+| 📋 **Condición frente al IVA** | Datos fiscales | Define qué letra de factura emitís. |
+| 🔎 **Traer datos de ARCA al cargar clientes y proveedores** | Datos fiscales | Con la CUIT, completa sola la razón social y la condición de IVA de cada uno. |
+| 🖼️ **URL del logo de la factura** | Facturación | El logo que sale arriba de tus comprobantes. |
+| 💾 **Guardar los cambios** | Abajo | Guarda toda la sección. |
+
+Los **Ingresos brutos** y la **Fecha de inicio de actividades** se cargan en cada [Punto de Venta](/user-guide/puntos-de-venta-pdv).
 
 ---
 
 ## 📑 Guía Paso a Paso: ¿Cómo se usa?
 
 ### Paso 1: Configurar los datos fiscales
-1. Ingresá el **CUIT** sin guiones.
-2. Seleccioná la **Condición frente al IVA** (ejemplo: *Responsable Inscripto*).
-3. Subí el archivo del **Certificado Digital** y la **Clave Privada**.
-4. Tocá **Guardar Configuración Fiscal**.
+1. Entrá a **Configuración** → **Configuración general** → **Fiscal y ARCA**.
+2. Completá **Razón social**, **CUIT / CUIL** y **Domicilio fiscal**.
+3. Elegí tu **Condición frente al IVA**.
+4. Tocá **Guardar los cambios**.
+
+✅ **Quedó bien si:** la tarjeta **Fiscal y ARCA** ya no dice **Falta completar** por estos datos.
+
+### Paso 2: Saber qué factura sale
+
+| Tu condición | Cliente | Sale |
+|---|---|---|
+| Monotributista o Exento | Cualquiera | C |
+| Responsable Inscripto | Inscripto o Monotributista | A |
+| Responsable Inscripto | Consumidor final o sin cliente | B |
+
+Para una A, poné en la mesa un [cliente](/user-guide/clientes) con su CUIT y su condición de IVA **antes** de facturar.
 
 ---
 
@@ -44,4 +64,6 @@ Es el asistente de configuración fiscal donde se registran los datos impositivo
 
 | ¿Qué te pasa? | ¿Por qué puede ser? | ¿Cómo se soluciona? |
 |---|---|---|
-| Error "Certificado expirado o inválido". | El certificado de AFIP tiene fecha de vencimiento superada. | Generá un nuevo alias y certificado en la web de AFIP con clave fiscal. |
+| «Falta la CUIT de la organización.» | No están los datos fiscales. | Cargalos con el Paso 1. |
+| Salió una B y tenía que ser A. | El cliente no estaba en la mesa, o le faltaba el CUIT. | Hacé la nota de crédito en [Tickets Fiscales](/user-guide/tickets-fiscales), corregí el cliente y facturá de nuevo. |
+| La factura sale sin fecha de inicio de actividades. | Falta en el punto de venta. | Cargala en [Puntos de Venta](/user-guide/puntos-de-venta-pdv). |

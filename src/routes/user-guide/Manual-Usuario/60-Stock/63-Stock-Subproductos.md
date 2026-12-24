@@ -1,21 +1,22 @@
 # Stock de Subproductos
 
-> **¿Dónde está en el sistema?:** Menú principal → **Stock** → **Inventario** → **Stock Subproductos**  
-> **¿Quién lo usa?:** Chefs y Encargados de Producción  
+> **¿Dónde está en el sistema?:** Menú principal → **Stock** → **Stock** (o **Inventario** → **Stock Subproductos**)  
+> **¿Quién lo usa?:** Cocina, Encargados y Dueños  
 
 ---
 
 ## 🎯 ¿Qué es y para qué sirve esta pantalla?
 
-Muestra el stock de las preparaciones elaboradas previamente en la cocina o centro de producción (ejemplo: *Salsas listas, Masa para empanadas, Porciones de carne cortadas*):
+Lo que elaborás vos (masas, salsas, rellenos) y cuánto queda hecho de cada uno.
 
-1. **Control de producción propia:** Existencias de productos semi-elaborados disponibles para el servicio.
+**¿Conviene controlarlo?** Solo si vas a anotar cada tanda en [Producción de Subproductos](/user-guide/produccion-subproductos). Si no, dejalo afuera: al vender bajan directo los ingredientes de su receta.
 
 ---
 
 ## 🔑 Requisitos para empezar a usarlo
 
-- Tener el permiso de **Control de Stock de Subproductos** configurado en [Permisos por Rol](/user-guide/permisos-por-rol).
+- Tener el permiso **Stock** (solapa **Operaciones**) en [Permisos por Rol](/user-guide/permisos-por-rol).
+- Tener cargada la [receta](/user-guide/recetas) del subproducto.
 
 ---
 
@@ -23,15 +24,26 @@ Muestra el stock de las preparaciones elaboradas previamente en la cocina o cent
 
 | Botón / Campo | ¿Dónde está? | ¿Qué hace al tocarlo? |
 |---|---|---|
-| 👩‍🍳 **Registrar Producción** | Encabezado | Registra un nuevo lote elaborado produciendo descuento en materias primas. |
+| ➕ **Sumar al stock** | Pantalla nueva | Pone el subproducto bajo control. En la anterior, **Stockear Subproducto**. |
+| 👩‍🍳 **Hice…** | Pantalla nueva, al tocar el elaborado | [Anota una tanda](/user-guide/produccion-subproductos). |
+| 🔢 **Contar** | Pantalla nueva, al tocar el elaborado | Corrige cuánto queda. En la anterior, **reinicializar**. |
 
 ---
 
 ## 📑 Guía Paso a Paso: ¿Cómo se usa?
 
-### Paso 1: Verificar disponibilidad de producciones
-1. Buscá el preparado en la lista.
-2. Comprobá las porciones o litros listos en heladera/freezer.
+### Paso 1: Sumar un subproducto
+1. Tocá **Sumar al stock**, buscalo y tocalo.
+2. Elegí el depósito y poné cuánto hay hecho hoy.
+3. Tocá **Guardar conteo**.
+
+✅ **Quedó bien si:** aparece en la lista con esa cantidad.
+
+En la pantalla anterior: **Stockear Subproducto**, elegí cuál, poné la cantidad y **Guardar**.
+
+### Paso 2: Contar lo que queda
+1. Tocá el subproducto y después **Contar**.
+2. Poné lo que hay y tocá **Guardar conteo**.
 
 ---
 
@@ -39,4 +51,6 @@ Muestra el stock de las preparaciones elaboradas previamente en la cocina o cent
 
 | ¿Qué te pasa? | ¿Por qué puede ser? | ¿Cómo se soluciona? |
 |---|---|---|
-| No coincide la producción física con la registrada. | Se cocinó una tanda sin registrar la orden de producción. | Registrá la tanda desde **Producción de Subproductos**. |
+| Está siempre en negativo. | Se vende, pero nadie anota las tandas. | [Anotá cada tanda](/user-guide/produccion-subproductos), o dejá de controlarlo. |
+| Lo hecho no coincide con el sistema. | Se cocinó una tanda sin anotarla. | Anotala. Si ya no sabés cuál fue, contá lo que queda. |
+| No aparece para sumar. | Ya está bajo control, o tiene una mercadería de compra cargada. | Buscalo en la lista. Un elaborado no lleva mercadería de compra. |

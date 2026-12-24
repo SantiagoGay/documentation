@@ -1,27 +1,37 @@
 # Resumen General de Ventas
 
-> **Ubicación en el sistema:** Menú principal → **Reportes** → **Análisis Ventas** → **Resumen General**  
-> **Perfil de usuario:** Dueños de Local, Gerentes y Contadores  
+> **Ubicación en el sistema:** Menú principal → **Reportes** → **General** → **Tablero General**  
+> **Perfil de usuario:** Dueños, encargados y auditores  
 
 ---
 
 ## ¿Qué es y para qué sirve esta pantalla?
 
-El **Resumen General** constituye el panel de control ejecutivo principal del área comercial. Centraliza la facturación total y los indicadores clave de rendimiento (KPIs) del negocio en una vista consolidada:
+Hoy se llama **Tablero General**. Te dice si ganaste o perdiste en las fechas que elijas, cuánta plata entró y cuánta salió.
 
-1. **Indicadores clave de rendimiento (KPIs):**
-   - **Ventas Totales:** Facturación bruta y neta acumulada en el rango seleccionado.
-   - **Ticket Promedio:** Importe medio facturado por comprobante o mesa atendida.
-   - **Cantidad de Comensales:** Total de cubiertos o personas atendidas durante el período.
-   - **Cubierto Promedio:** Gasto promedio por cliente (Ventas Totales divididas por la cantidad de comensales).
-2. **Gráficos comparativos de evolución:** Permite contrastar el desempeño de ventas contra períodos de referencia equivalentes (día anterior, semana anterior o mismo período del año anterior), facilitando la detección inmediata de tendencias de crecimiento o caídas operativas.
+1. **Ganancia o pérdida:** ventas menos gastos. Una venta cuenta el día en que se abrió la mesa y un gasto, el día de su factura, estén pagados o no.
+2. **Movimiento de plata:** cobros menos pagos.
+
+### ¿Qué reporte miro para cada pregunta?
+
+| Quiero saber… | Entrá a Reportes → |
+|---|---|
+| Si gané o perdí en unas fechas | **Tablero General** |
+| El resultado de un mes, para el contador | **Entradas y Salidas** |
+| Cómo viene un mes contra otro | [Evolución Mensual](/user-guide/reporte-anual) |
+| Cómo cerró la semana, contra la anterior | **Informe Semanal** |
+| Cuánto me pagaron con cada medio | [Ventas x Tipos de Cobro](/user-guide/ventas-por-tipo-de-pago) |
+| Cuánto vendió cada mozo | [Ventas x Mozo](/user-guide/ventas-por-mozo) |
+| Qué producto se vende más | [Productos más vendidos](/user-guide/productos-mas-vendidos) |
+| Qué turno rinde más | [Ventas por Turnos](/user-guide/ventas-por-turnos) |
+| Cuánto me deja cada producto | [Rentabilidad de Productos](/user-guide/rentabilidad-subproductos) |
 
 ---
 
 ## Requisitos para empezar a usarlo
 
-- Contar con el permiso de **Acceso a Tablero de Control y KPIs de Ventas** configurado en [Permisos por Rol](/user-guide/permisos-por-rol).
-- Contar con transacciones comerciales registradas en el sistema dentro del período a consultar.
+- Tener el permiso **Reportes Básicos** (solapa **Reportes**) en [Permisos por Rol](/user-guide/permisos-por-rol).
+- Tener los gastos cargados: sin ellos, la ganancia es igual a las ventas.
 
 ---
 
@@ -29,36 +39,59 @@ El **Resumen General** constituye el panel de control ejecutivo principal del á
 
 | Elemento / Campo | Ubicación | Función |
 |---|---|---|
-| **Filtro Rango de Fechas** | Encabezado superior | Establece el período temporal de análisis (ejemplos: *Hoy*, *Ayer*, *Esta Semana*, *Este Mes*, *Mes Anterior* o un rango personalizado de fechas). |
-| **Tarjetas de Totales (KPIs)** | Panel superior | Muestra los valores consolidados de Ventas Totales, Ticket Promedio, Total de Mesas Ocupadas y Cubierto Promedio. |
-| **Gráfico de Facturación** | Centro de la pantalla | Representa la curva de ingresos a lo largo del tiempo dentro del período establecido. |
-| **Comparativa de Períodos** | Panel lateral / inferior | Permite activar y desactivar la superposición de datos respecto a semanas o años previos. |
-| **Exportar PDF / Excel** | Esquina superior derecha | Descarga el reporte consolidado en planilla de cálculo (.xlsx) o documento listo para imprimir (.pdf). |
+| **Desde** / **Hasta** | Rango de Fechas | Fechas a mirar. De entrada muestra los últimos 7 días. |
+| **Actualizar Datos** | Rango de Fechas | Aplica las fechas. |
+| **Saldo Operativo** | Tarjetas | Ventas menos gastos: tu ganancia. |
+| **Flujo de Caja** | Tarjetas | Cobros menos pagos: la plata que entró y salió. |
+| **Situación IVA** | Tarjetas | Si te queda IVA **A PAGAR** o **SALDO A FAVOR**. |
+| **Contribución Marginal** | Tarjetas | Lo que queda después de los costos variables. |
+| **Exportar** | Arriba | Baja una planilla CSV. Los importes con centavos pueden quedar partidos en dos columnas. |
 
 ---
 
 ## Guía Paso a Paso: ¿Cómo se usa?
 
 ### Paso 1: Seleccionar el período de consulta
-1. Dirigite al menú **Reportes** → **Análisis Ventas** → **Resumen General**.
-2. En la barra superior, abrí el selector de fechas y elegí el período que deseás analizar (por ejemplo, *Este Mes* o un rango de fechas específico).
-3. Hacé clic en **Aplicar** para actualizar la vista.
+1. Entrá a **Reportes** → **General** → **Tablero General**.
+2. Elegí las fechas en **Desde** y **Hasta**.
+3. Tocá **Actualizar Datos**.
 
-### Paso 2: Evaluar métricas y comparativas
-1. Revisá los bloques numéricos principales: confirmá el volumen de **Ventas Totales** y el comportamiento del **Ticket Promedio**.
-2. Analizá el gráfico de evolución para identificar picos de venta y días con menor rendimiento.
-3. Activá la comparativa con el período anterior para validar el crecimiento comercial.
+✅ **Quedó bien si:** la frase de arriba nombra la cantidad de días que elegiste.
 
-### Paso 3: Exportar el informe ejecutivo
-1. Tocá el botón **Exportar Excel** para descargar la tabla detallada de datos contables, o **Exportar PDF** para un formato de presentación gerencial.
-2. Guardá el archivo generado para auditoría interna o análisis contable.
+### Paso 2: Leer el resultado
+1. Leé la frase de arriba: dice cuánto ganó o perdió el negocio.
+2. Mirá **Saldo Operativo** para la ganancia y **Flujo de Caja** para la plata.
+
+### Paso 3: Pasarle el mes al contador
+1. Entrá a **Reportes** → **General** → **Entradas y Salidas**.
+2. Elegí el **Mes** y tocá **Ver**.
+3. Mirá **Neto devengado (Ventas − Gastos)** (la ganancia) y **Neto de caja (Cobros − Pagos)** (la plata).
+4. Tocá **Excel** para bajarlo.
+
+Las facturas y el Libro IVA se bajan desde [Tickets Fiscales](/user-guide/tickets-fiscales).
+
+### Paso 4: Revisar la semana que terminó
+1. Entrá a **Reportes** → **Planificación** → **Informe Semanal**: abre la semana anterior.
+2. Mirá el porcentaje de cada número: es la diferencia contra la semana previa.
+3. Revisá **Anuladas** y **Descuentos**. Si subieron, preguntá por qué.
 
 ---
 
 ## Consejos de Gestión y Buenas Prácticas
 
-- **Revisión diaria y semanal:** Se recomienda auditar el Ticket Promedio al cierre de cada turno para evaluar el impacto de promociones, cambios de carta o sugerencias de venta del personal.
-- **Análisis de cubiertos:** Comparar la cantidad de comensales versus la facturación total permite distinguir si un aumento en ventas se debe a mayor afluencia de público o a un incremento de precios.
+### Por qué dos reportes pueden no dar igual
+
+Miden cosas distintas, así que no siempre es un error:
+
+| Número | Qué suma | De qué día |
+|---|---|---|
+| **Ventas** | El total de las mesas, **estén cobradas o no** | Del día en que se **abrió** la mesa |
+| **Cobros** | La plata que entró, con todos los medios | Del momento del cobro |
+| **Caja** | Solo efectivo | Del turno: desde que se abre hasta que se cierra |
+
+- **Hora de corte:** el día no termina a las 00:00. En un restaurante, de fábrica, termina a las 6: una mesa abierta a la 1 cuenta para el día anterior. Se cambia en [Config Avanzada](/user-guide/config-avanzada).
+- **Medianoche:** [Ventas x Tipos de Cobro](/user-guide/ventas-por-tipo-de-pago) sí corta a las 00:00. Una mesa abierta a las 23:30 y cobrada a las 00:30 es venta de ayer y cobro de hoy.
+- **Mesas sin checkout:** la plata ya está en la caja, pero la mesa no suma en «Cobrado hoy» del inicio hasta tocar **Checkout**.
 
 ---
 
@@ -66,6 +99,8 @@ El **Resumen General** constituye el panel de control ejecutivo principal del á
 
 | Situación | Causa Posible | Solución |
 |---|---|---|
-| El reporte no incluye ventas del día activo. | La caja continúa abierta o se aplicó un filtro restrictivo de cajas cerradas. | Las transacciones se registran en tiempo real; verificá que el selector de estado incluya ventas en curso o no restrinja exclusivamente a arqueos ya cerrados. |
-| Los totales difieren respecto al reporte de caja física. | Existen cobros no asentados, propinas diferenciadas o devoluciones/anulaciones registradas en el período. | Contrastá los cobros con el módulo de [Arqueos de Caja](/user-guide/arqueos-de-caja) y el reporte de [Ventas por Tipo de Pago](/user-guide/ventas-por-tipo-de-pago). |
-| El gráfico no muestra datos en un rango amplio de fechas. | No se registraron operaciones o la fecha inicial es posterior a la final. | Verificá la coherencia del rango de fechas ingresado en el filtro superior. |
+| La ganancia es muy alta. | Faltan gastos o tienen otra fecha de factura. | Revisalos en [Historial de Gastos](/user-guide/historial-de-gastos). |
+| Ventas da más que Cobros. | Hay mesas abiertas o cerradas sin cobrar. | Cobralas o anulalas en el [Salón](/user-guide/salon-de-ventas). |
+| Los totales no coinciden con la caja. | La caja espera solo efectivo. | Compará como dice [Ventas por Tipo de Pago](/user-guide/ventas-por-tipo-de-pago) y mirá [Arqueos de Caja](/user-guide/arqueos-de-caja). |
+| No aparece la Contribución Marginal. | Los gastos no dicen si son fijos o variables. | Marcalo en [Clasificación de Gastos](/user-guide/clasificacion-de-gastos). |
+| Ves menos ventas de las que hay. | Tu usuario ve solo sus locales. | Pedí que te asignen los que faltan. |

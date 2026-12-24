@@ -1,21 +1,24 @@
 # Datos de Acceso App de Fichaje
 
-> **¿Dónde está en el sistema?:** Menú principal → **RRHH** → **General** → **Datos de Acceso App**  
+> **¿Dónde está en el sistema?:** Menú principal → **RRHH** → **Datos de Acceso a la App**  
 > **¿Quién lo usa?:** Administradores de RRHH  
 
 ---
 
 ## 🎯 ¿Qué es y para qué sirve esta pantalla?
 
-Muestra los códigos QR y credenciales de conexión para vincular tablets o teléfonos móviles con la aplicación móvil de fichaje por reconocimiento facial:
+Muestra el PIN para usar la app de fichaje, donde el personal marca la entrada y la salida:
 
-1. **Vincular dispositivos de fichaje:** Escaneo de código QR para autorizar a una tablet colocada en el ingreso al local.
+1. **Vincular dispositivos de fichaje:** Con ese PIN, la tablet del ingreso carga los empleados del local.
+
+El PIN es del local, no de cada persona: es el mismo para todos. Si tenés varias sucursales, cada una tiene el suyo.
 
 ---
 
 ## 🔑 Requisitos para empezar a usarlo
 
-- Tener el permiso de **Vincular Dispositivos de Fichaje Facial** configurado en [Permisos por Rol](/user-guide/permisos-por-rol).
+- Tener el permiso **Fichaje** (solapa **Personal**) en [Permisos por Rol](/user-guide/permisos-por-rol).
+- Tener cargados los [empleados](/user-guide/empleados).
 
 ---
 
@@ -23,16 +26,19 @@ Muestra los códigos QR y credenciales de conexión para vincular tablets o tel�
 
 | Botón / Campo | ¿Dónde está? | ¿Qué hace al tocarlo? |
 |---|---|---|
-| 📱 **Generar QR de Conexión** | Encabezado | Muestra el código QR para escanear con la cámara del dispositivo móvil. |
+| 🔢 **PIN de acceso para la app** | Centro de la pantalla | Es el código que se escribe en la tablet. No hay código QR. |
+| 🌐 **https://fichaje.paxapos.com** | Debajo del PIN | Abre la app de fichaje. |
 
 ---
 
 ## 📑 Guía Paso a Paso: ¿Cómo se usa?
 
 ### Paso 1: Configurar una tablet de fichaje
-1. Abrí la app móvil de fichaje en la tablet.
-2. Tocá **Generar QR de Conexión** en la pantalla del sistema.
-3. Escaneá el código QR con la tablet.
+1. Abrí esta pantalla y anotá el PIN.
+2. En la tablet, entrá a `fichaje.paxapos.com`.
+3. Escribí el PIN.
+
+✅ **Quedó bien si:** la app carga los empleados de tu local.
 
 ---
 
@@ -40,4 +46,6 @@ Muestra los códigos QR y credenciales de conexión para vincular tablets o tel�
 
 | ¿Qué te pasa? | ¿Por qué puede ser? | ¿Cómo se soluciona? |
 |---|---|---|
-| La tablet no lee el código QR. | Brillo de pantalla bajo o reflejo sobre el monitor. | Aumentá el brillo de la pantalla y volvé a enfocar la cámara. |
+| Faltan empleados o son de otro lado. | Usaste el PIN de otra sucursal. | Entrá a la sucursal correcta y copiá su PIN. |
+| Una persona no aparece en la app. | No está cargada o está dada de baja. | Revisala en [Empleados](/user-guide/empleados). |
+| Pusiste el PIN de un usuario y no entra. | Ese PIN es para entrar al sistema, no para fichar. | Usá el de esta pantalla. El otro se maneja en [Usuarios con PIN](/user-guide/usuarios-con-pin). |

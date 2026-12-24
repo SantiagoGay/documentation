@@ -8,7 +8,9 @@
 
 ## 🧭 Antes de entrar acá
 
-Las categorías se usan desde [Menú](/user-guide/menu), en la columna **Categoría** de cada producto. Podés crear categorías nuevas sobre la marcha, no hace falta tenerlas listas de antes.
+El mozo busca los productos por categoría. A cada producto se le asigna desde [Menú](/user-guide/menu), en la columna **Categoría**.
+
+Para crear o cambiar categorías hay que tener el permiso **Productos** (solapa **Operaciones**), acción `gestionar`, en [Permisos por Rol](/user-guide/permisos-por-rol).
 
 ---
 
@@ -16,29 +18,27 @@ Las categorías se usan desde [Menú](/user-guide/menu), en la columna **Categor
 
 ![Listado de categorías](images/productos/42-categorias/01-listado.webp)
 
-El título de la pantalla es **"Categorías del Menú"**, con la leyenda *"Arrastrá para reorganizar · Las subcategorías se muestran anidadas"*.
-
 ### Acciones de cabecera
 
 | Botón | Qué hace |
 |---|---|
-| **Ordenar A-Z** | Ordena alfabéticamente todas las categorías de una sola vez. |
-| **Reparar árbol** | Corrige la estructura si quedó inconsistente. Es una acción de mantenimiento, no de uso diario. |
-| **+ Nueva Categoría** | Abre el formulario para crear una categoría. |
+| **Ordenar A-Z** | Ordena todas alfabéticamente, **sin pedir confirmación**. Se pierde el orden que tenías. |
+| **Reparar árbol** | Corrige la estructura si quedó mal. No es de uso diario. |
+| **+ Nueva Categoría** | Abre el formulario para crear una. |
 
-Debajo hay un buscador (**Buscar categoría...**) con su botón **Buscar**.
+Debajo hay un buscador (**Buscar categoría...**).
 
 ### Cada fila de la lista
 
 | Elemento | Qué es |
 |---|---|
-| **☰** (manija) | Para arrastrar y reordenar la categoría. |
+| **☰** (manija) | Para arrastrar y reordenar. |
 | **Imagen** | La que se cargó en Apariencia Visual. |
-| **Nombre** | El nombre de la categoría. |
-| **"N productos"** | Cuántos productos tiene asignados. |
-| **"En menú online"** | Indica si es visible en la tienda pública. |
-| **Orden (`#-`)** | Solo informativo — se cambia arrastrando la fila, no se edita escribiendo. |
-| ✏️ / 🗑️ | Aparecen al pasar el mouse sobre la fila: **Editar** y **Eliminar**. |
+| **Nombre** | Las subcategorías aparecen corridas hacia la derecha, debajo de su categoría padre. |
+| **"N productos"** | Cuántos productos tiene. |
+| **"En menú online" / "Solo mozos"** | Si se ve en la tienda online o es privada. |
+| **Orden (`#`)** | La posición. |
+| ✏️ / 🗑️ | **Editar** y **Eliminar**. En la PC aparecen al pasar el mouse sobre la fila. |
 
 ---
 
@@ -46,24 +46,22 @@ Debajo hay un buscador (**Buscar categoría...**) con su botón **Buscar**.
 
 ![Formulario de categoría](images/productos/42-categorias/02-formulario-editar.webp)
 
-Es el mismo formulario para crear una categoría nueva y para editar una existente.
-
 ### Información Básica
 
 | Campo | Qué es |
 |---|---|
-| **Nombre de la Categoría** | El nombre del rubro. |
-| **Categoría Padre** | Dejalo vacío para una categoría de nivel superior, o elegí otra para convertirla en subcategoría. |
+| **Nombre de la Categoría** | Hasta 20 letras. Es lo único obligatorio. |
+| **Categoría Padre** | Vacío para una de nivel superior, o elegí otra para ponerla adentro: Cervezas dentro de Bebidas. |
 | **Descripción** (opcional) | Texto visible en la tienda online. |
-| **Orden de visualización** | Número. **Menor número aparece primero** (0 = primero). |
-| **Categoría privada** | No la muestra en la tienda online. Para rubros internos que no querés que vea el cliente. |
+| **Orden de visualización** | **Menor número aparece primero** (0 = primero). |
+| **Categoría privada** | No se muestra en la tienda online. En el salón se sigue vendiendo. |
 
 ### Apariencia Visual
 
 | Campo | Qué es |
 |---|---|
 | **Imagen de la Categoría** | JPG o PNG, 500×500px recomendado. |
-| **Color de Identificación** | Una paleta de colores predefinidos para identificar visualmente la categoría en la tienda. |
+| **Color de Identificación** | Para distinguirla en la tienda. |
 
 ---
 
@@ -72,20 +70,21 @@ Es el mismo formulario para crear una categoría nueva y para editar una existen
 ### Crear una categoría
 
 1. Tocá **+ Nueva Categoría**.
-2. Completá el **Nombre**.
-3. Si es una subcategoría, elegí su **Categoría Padre**.
-4. Opcional: descripción, orden, imagen y color.
-5. Guardá.
+2. Escribí el **Nombre de la Categoría**.
+3. Si va adentro de otra, elegí su **Categoría Padre**.
+4. Tocá **Crear Categoría**.
+
+✅ **Quedó bien si:** ves «La Categoria ha sido guardada.» y aparece en el listado.
 
 ### Convertir una categoría en subcategoría de otra
 
 1. Editá la categoría (✏️).
-2. En **Categoría Padre**, elegí la categoría que va a contenerla.
-3. Guardá.
+2. En **Categoría Padre**, elegí la que va a contenerla.
+3. Tocá **Guardar Cambios**.
 
 ### Reordenar categorías
 
-Arrastrá cada fila desde la manija **☰** hasta la posición que quieras. Si necesitás un orden alfabético rápido, usá **Ordenar A-Z** en vez de arrastrar una por una.
+Arrastrá la fila desde la manija **☰**. Arrastrar cambia el orden, no la mete adentro de otra.
 
 ---
 
@@ -99,9 +98,7 @@ Arrastrá cada fila desde la manija **☰** hasta la posición que quieras. Si n
 
 ## ⚠️ Cuidado con esto
 
-> ⚠️ **El orden del listado no se escribe, se arrastra.** El número `#-` de cada fila es solo informativo. Para cambiar el orden, arrastrá la fila desde la manija ☰.
-
-> ⚠️ **La leyenda dice que las subcategorías aparecen anidadas, pero al 20/08/2026 no se ve así en la práctica.** Verificamos con una categoría que sí tiene **Categoría Padre** asignada en el formulario, y en el listado apareció igual que las demás, sin sangría. Si armás una jerarquía y no la ves reflejada visualmente, no es necesariamente un error tuyo — puede ser un problema del sistema. La relación padre-hijo igual queda guardada (se puede confirmar volviendo a entrar al formulario de edición).
+> ⚠️ **La categoría no define la impresora.** Se elige en cada producto. Para cambiarla en todo un rubro, filtrá en [Menú](/user-guide/menu), tildá los productos y usá **Impresora**.
 
 ---
 
@@ -109,16 +106,16 @@ Arrastrá cada fila desde la manija **☰** hasta la posición que quieras. Si n
 
 | Lo que ves | Por qué pasa | Cómo se arregla |
 |---|---|---|
-| No podés eliminar una categoría. | Probablemente tiene productos asociados. | Reubicá esos productos en otra categoría antes de eliminarla. |
-| El árbol de categorías se ve raro o repetido. | La estructura quedó inconsistente. | Usá **Reparar árbol**. |
-| Cargué una Categoría Padre pero no veo la subcategoría anidada en el listado. | Comportamiento inconsistente detectado en el sistema (ver advertencia arriba). | La relación se guardó igual; confirmalo reabriendo el formulario de edición de la categoría. |
+| «No se puede borrar una categoria con productos». | Tiene productos, ella o una de sus subcategorías. | Pasalos a otra categoría desde [Menú](/user-guide/menu). |
+| La categoría no aparece en el salón. | Ningún producto de ese menú la usa. | Asignásela a un producto. |
+| El árbol de categorías se ve raro o repetido. | La estructura quedó mal. | Usá **Reparar árbol**. |
 
 ---
 
 ## ❓ Preguntas frecuentes
 
 **¿Puedo tener subcategorías dentro de subcategorías?**
-El campo Categoría Padre no limita la profundidad, pero para mantener la carta legible conviene no anidar más de un nivel.
+Sí, pero conviene no pasar de un nivel para que el mozo encuentre rápido.
 
 **¿Qué diferencia hay entre el Orden de una categoría y el Orden de un producto en el Menú?**
-Son cosas distintas. El Orden de la categoría define en qué posición aparece el rubro entero (Empanadas antes que Bebidas, por ejemplo). El Orden de cada producto, en el [Menú](/user-guide/menu), define la posición del producto dentro de su categoría.
+El de la categoría define en qué posición aparece el rubro entero. El de cada producto, en [Menú](/user-guide/menu), define su posición en el ticket.

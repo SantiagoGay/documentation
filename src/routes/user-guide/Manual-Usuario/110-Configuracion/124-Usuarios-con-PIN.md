@@ -1,21 +1,23 @@
 # Usuarios con PIN
 
-> **¿Dónde está en el sistema?:** Menú principal → **Configuración** → **Acceso/Seguridad** → **Usuarios con PIN**  
+> **¿Dónde está en el sistema?:** Menú principal → **Configuración** → **Acceso y Seguridad** → **Usuarios con PIN**  
 > **¿Quién lo usa?:** Encargados de Salón y Administradores  
 
 ---
 
 ## 🎯 ¿Qué es y para qué sirve esta pantalla?
 
-Permite administrar códigos PIN numéricos rápidos para que mozos y cajeros inicien sesión o autoricen operaciones en pantallas táctiles sin ingresar contraseña completa:
+Son accesos de 4 números para equipos que comparten varios (ejemplo: *la pantalla de la cocina, la barra, la tablet del salón*):
 
-1. **Acceso rápido por pantalla táctil:** Marcación de PIN de 4 dígitos para agilizar la atención en el salón de ventas.
+1. **Acceso rápido por pantalla táctil:** Se entra marcando el PIN, sin mail ni contraseña.
+
+Es un usuario aparte, con su propio rol. A quien cobra todos los días conviene darle un [usuario con mail](/user-guide/usuarios-del-sistema).
 
 ---
 
 ## 🔑 Requisitos para empezar a usarlo
 
-- Tener el permiso de **Asignación de PINs de Acceso Rápido** configurado en [Permisos por Rol](/user-guide/permisos-por-rol).
+- Tener el permiso **Usuarios** (solapa **Sistema**) en [Permisos por Rol](/user-guide/permisos-por-rol).
 
 ---
 
@@ -23,16 +25,33 @@ Permite administrar códigos PIN numéricos rápidos para que mozos y cajeros in
 
 | Botón / Campo | ¿Dónde está? | ¿Qué hace al tocarlo? |
 |---|---|---|
-| 🔢 **Asignar PIN** | Al lado del usuario | Establece la clave numérica de acceso rápido. |
+| ➕ **Crear Usuario** | Esquina superior | Crea un acceso con PIN. |
+| 🔢 **PIN de Acceso** | Formulario | Los 4 números con los que entra. |
+| 🚪 **Cerrar sesiones** | Al final, cuando editás | Saca a ese usuario de todos los equipos donde está abierto. |
 
 ---
 
 ## 📑 Guía Paso a Paso: ¿Cómo se usa?
 
-### Paso 1: Asignar o cambiar PIN
-1. Buscá al operador en la lista.
-2. Ingresá el nuevo **PIN de 4 dígitos**.
-3. Tocá **Guardar**.
+### Paso 1: Crear un usuario con PIN
+1. Tocá **Crear Usuario**.
+2. En **Nombre de usuario**, poné el puesto (ejemplo: *Cocina*).
+3. Elegí el **Rol**.
+4. En **PIN de Acceso**, escribí 4 números que no use nadie más.
+5. Tocá **Guardar**.
+
+✅ **Quedó bien si:** en la pantalla de ingreso de tu local aparece la solapa **PIN rápido** y ese PIN entra.
+
+### Paso 2: Darle mozos y caja
+Esta ficha no los pide. Se tildan del otro lado:
+1. **Mozos:** en [Mozos](/user-guide/mozos), tocá el lápiz y tildalo en **Visibilidad por Usuarios**.
+2. **Caja:** en [Listado de Cajas](/user-guide/listado-de-cajas), tocá el lápiz y tildalo en **Usuarios habilitados para usar esta caja**. Ese lápiz lo ve solo el dueño.
+
+### Paso 3: Cambiar el PIN o cerrar un equipo perdido
+1. Tocá **Editar** en el usuario, escribí el PIN nuevo y tocá **Guardar**.
+2. Volvé a entrar en **Editar** y tocá **Cerrar sesiones**. Cambiar el PIN no las cierra.
+
+⚠️ **Ojo:** al editar, el sistema no avisa si el PIN ya lo usa otro. Revisalo vos, o las ventas quedan a nombre equivocado.
 
 ---
 
@@ -40,4 +59,6 @@ Permite administrar códigos PIN numéricos rápidos para que mozos y cajeros in
 
 | ¿Qué te pasa? | ¿Por qué puede ser? | ¿Cómo se soluciona? |
 |---|---|---|
-| Indica PIN duplicado. | El código numérico ya lo utiliza otro compañero. | Asigná una combinación de 4 dígitos diferente. |
+| «Este PIN ya está siendo utilizado por otro usuario». | Está repetido. | Asigná una combinación de 4 dígitos diferente. |
+| No aparece **PIN rápido** al ingresar. | Entraste por la dirección general del sistema. | Usá la dirección de ingreso de tu local. Mirá [Iniciar sesión](/user-guide/iniciar-sesion). |
+| Entra pero no ve mozos. | No tiene ninguno tildado. | Hacé el paso 2. |

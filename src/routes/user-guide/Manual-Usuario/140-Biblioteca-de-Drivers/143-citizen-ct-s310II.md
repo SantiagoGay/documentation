@@ -1,6 +1,8 @@
 # Citizen CT-S310II
 
-En el [siguiente enlace](https://www.citizen-systems.com/es/support/drivers-and-tools) podrás descargar el driver (controlador) de la impresora de comandas marca Citizen modelo CT-S310II.
+Si está conectada por cable de red o wifi, no instales nada: cargala por su IP en [Impresoras](/user-guide/impresoras).
+
+Si está por USB, en el [siguiente enlace](https://www.citizen-systems.com/es/support/drivers-and-tools) podés descargar el driver (controlador) de la impresora de comandas marca Citizen modelo CT-S310II.
 
 ✅ Paso 1: Buscar el driver
 Una vez allí, en el buscador seleccionar:
@@ -32,18 +34,20 @@ Hacer clic en 'Next'.
 ✅ Paso 4: Instalar el driver
 Hacer clic en 'Install'.
 
-Seleccionar el puerto y la descripción por defecto.
+Dejar marcado el puerto que viene por defecto ('USB:').
 
 Hacer clic en 'OK'.
 
-![Imagen: Sección Downloads](images/hasar/instalador.webp)
+![Imagen: Elegir el puerto](images/hasar/instalador.webp)
 
 Si la seguridad de Windows consulta, permitir instalar este archivo haciendo clic en 'Instalar'.
 
 ✅ Paso 5: Finalizar instalación
 Hacer clic en 'Finish'.
 
-![Imagen: Sección Downloads](images/hasar/finish.webp)
+![Imagen: Fin de la instalación](images/hasar/finish.webp)
 
 ✅ ¡Listo!
-Tu impresora Citizen CT-S310II ya está instalada correctamente en tu computadora.
+Tu impresora Citizen CT-S310II ya está instalada en tu computadora.
+
+✅ **Quedó bien si:** la CT-S310II aparece en las impresoras de Windows. Ahora cargala en [Impresoras](/user-guide/impresoras) con ese mismo nombre.

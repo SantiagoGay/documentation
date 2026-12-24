@@ -1,55 +1,61 @@
 # Reembolsos Payway
 
-> **Ubicacion en el sistema:** Menu principal → **Medios de Pago** → **Reembolsos Payway**  
-> **Usuarios habilitados:** Encargados de Local y Contadores
+> **Ubicación en el sistema:** Menú principal → **Cobros electrónicos** → **Reembolsos Payway**  
+> **Usuarios habilitados:** Encargados y Dueño
 
 ---
 
-## Descripcion General
+## Descripción General
 
-Este modulo permite procesar devoluciones parciales o totales de cobros efectuados mediante tarjetas procesadas por Prisma Payway, en los casos en que el lote de operaciones del dia ya fue cerrado. A traves de este modulo, el sistema envia la solicitud de reembolso directamente a la procesadora, que acredita el importe correspondiente en la tarjeta del cliente en los plazos establecidos por la entidad financiera.
-
-El reembolso es el mecanismo de devolucion correcto cuando el cobro fue realizado en un dia anterior al dia actual. Esta distincion es importante: si el cobro fue realizado el mismo dia y el lote aun no fue cerrado, la operacion correcta es una anulacion y no un reembolso. Utilizar el canal equivocado puede generar inconsistencias en la conciliacion del lote.
-
-El modulo mantiene un historial detallado de todos los reembolsos procesados, con informacion del cupon original, el monto devuelto, la fecha de solicitud y el estado de la devolucion, facilitando el seguimiento de cada caso tanto para el area de atencion al cliente como para el equipo contable.
+Consultás los reembolsos pedidos a Payway y en qué estado están. Desde acá no se crean: para devolverle la plata a un cliente, anulá el cobro desde la mesa.
 
 ---
 
 ## Requisitos Previos
 
-- Contar con el permiso de Procesamiento de Reembolsos y Devoluciones asignado al usuario.
-- El lote del dia en que se realizo el cobro original debe encontrarse cerrado. Si el cobro fue realizado en el dia actual y el lote aun esta abierto, utilizar el modulo de Anulaciones Payway.
+- Que **Terminal SmartPOS** use Payway en [Configuración › Cobros](/user-guide/configuracion-procesadores). Si no, esta opción no aparece en el menú.
+- Tener los permisos **Configuración de Cobros** (solapa **Sistema**) y **Gastos** (solapa **Finanzas**) en [Permisos por Rol](/user-guide/permisos-por-rol).
 
 ---
 
-## Guia de Uso
+## Guía de Uso
 
-### Procesar una devolucion parcial o total
+### Buscar un reembolso
 
-1. Ingresar al modulo desde Menu principal → **Medios de Pago** → **Reembolsos Payway**.
-2. Localizar la operacion original utilizando el buscador. Se puede buscar por numero de cupon, fecha del cobro o monto de la transaccion.
-3. Seleccionar la transaccion encontrada en el listado de resultados.
-4. Tocar el boton **Solicitar Reembolso**.
-5. Ingresar el monto a devolver en el campo habilitado. Puede ser el total de la transaccion o un importe parcial segun corresponda.
-6. Revisar los datos del reembolso y tocar **Confirmar Reembolso** para ejecutar la operacion de forma definitiva.
-7. Verificar que el sistema muestre la confirmacion del reembolso procesado y registrar el numero de operacion para seguimiento.
+1. Elegí **Fecha Desde** y **Fecha Hasta**.
+2. Tocá **Buscar Reembolsos**.
+3. Mirá el **Monto** y el **Estado**. Salen en inglés:
+   - Verde (APPROVED, CONFIRMED): confirmado.
+   - Amarillo (PENDING, REFUND_REQUEST): pendiente.
+   - Rojo (REJECTED, CANCELLED): rechazado o cancelado.
+4. Tocá **Ver** para el detalle.
+
+### Devolverle un cobro al cliente
+
+1. Entrá a la mesa. Si ya la cerraste, buscala en [Cobros](/user-guide/transacciones-de-cobro) y tocá su número.
+2. En la lista de cobros, tocá **Corregir**.
+3. Escribí el **Motivo (obligatorio)** y tocá el botón rojo **Anular** con el monto.
+
+✅ **Quedó bien si:** la devolución aparece en [Anulaciones Payway](/user-guide/anulaciones-payway). No se ve en esta pantalla.
+
+⚠️ **Ojo:** anular el cobro no anula la factura. Para eso, hacé la nota de crédito en [Tickets Fiscales](/user-guide/tickets-fiscales).
 
 ---
 
 ## Acciones Disponibles
 
-| Accion | Descripcion |
+| Acción | Descripción |
 |---|---|
-| **Solicitar Reembolso** | Inicia el proceso de devolucion electronica, abriendo el formulario donde se especifica el monto a reintegrar al cliente. |
-| **Confirmar Reembolso** | Ejecuta la operacion de devolucion de manera definitiva, enviando la solicitud a la procesadora Payway para su acreditacion en la tarjeta del cliente. |
-| **Ver Historial** | Muestra el listado de todos los reembolsos procesados anteriormente, con fecha, monto, cupon de origen y estado de cada devolucion. |
+| **Buscar Reembolsos** | Trae los reembolsos entre las fechas elegidas. |
+| **Ver** | Muestra el detalle del reembolso. |
+| **Cancelar** | Cancela un reembolso que todavía está pendiente. |
 
 ---
 
-## Resolucion de Problemas
+## Resolución de Problemas
 
-| Situacion | Solucion |
+| Situación | Solución |
 |---|---|
-| El sistema devuelve un error al intentar procesar el reembolso. | La causa mas frecuente es que la tarjeta del cliente haya expirado o sido dada de baja desde la fecha del cobro original. En ese caso, el reembolso electronico no puede ejecutarse y es necesario contactar al soporte de Payway para gestionar la devolucion por un canal alternativo. |
-| El boton de Solicitar Reembolso no esta disponible para una transaccion. | Verificar que el lote correspondiente al dia del cobro este cerrado. Si el cobro fue realizado el mismo dia y el lote aun esta abierto, la operacion correcta es una anulacion. Ir al modulo de Anulaciones Payway en su lugar. |
-| El reembolso fue confirmado pero el cliente no recibio el credito en su tarjeta. | Los plazos de acreditacion dependen de la entidad financiera del cliente y pueden demorar entre 48 horas y varios dias habiles. Proporcionar al cliente el numero de operacion del reembolso para que pueda realizar el seguimiento con su banco. |
+| Devolviste un cobro y no aparece acá. | Se hizo como anulación. Buscalo en [Anulaciones Payway](/user-guide/anulaciones-payway). |
+| No encontrás cómo crear un reembolso. | Desde acá no se puede. Anulá el cobro desde la mesa. |
+| No aparece ningún reembolso. | Ampliá las fechas y volvé a buscar. |

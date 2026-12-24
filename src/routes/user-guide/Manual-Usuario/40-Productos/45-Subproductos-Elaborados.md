@@ -1,14 +1,14 @@
 # Sub-Productos (Elaborados)
 
-> **Dónde está:** Productos → **Sub-Productos (Elaborados)**
-> **Para qué sirve:** listado de los productos que elaborás internamente — con stock y costo propio — en vez de comprarlos hechos.
+> **Dónde está:** Productos → Gestión Avanzada → **Sub-Productos (Elaborados)**
+> **Para qué sirve:** ver lo que hacés vos y no vendés suelto (masas, salsas, rellenos). También aparecen acá las opciones de las variantes.
 > **Quién lo usa:** encargados de cocina, administradores.
 
 ---
 
 ## 🧭 Antes de entrar acá
 
-Esta pantalla es una **vista filtrada del [Maestro de Productos](/user-guide/maestro-de-productos)**: muestra solo los que son de tipo SUBPRODUCTO. Para crear uno nuevo, andá al Maestro y usá **Crear Nuevo Producto** — acá no hay alta propia.
+Es una **vista filtrada del [Maestro de Productos](/user-guide/maestro-de-productos)**: muestra lo que no está en ningún menú ni tiene mercadería de compra. Acá no se crean: el alta se hace en el Maestro.
 
 ---
 
@@ -23,28 +23,45 @@ Esta pantalla es una **vista filtrada del [Maestro de Productos](/user-guide/mae
 | Columna | Qué es |
 |---|---|
 | **Nombre Interno** | El nombre del subproducto. |
-| **En Variantes** ① | El nombre de la [variante](/user-guide/variantes-grupo-sabores) donde este subproducto se usa como opción. `—` si no se usa en ninguna. |
-| **Como Variante** ② | Un número asociado a las variantes. Su comportamiento exacto todavía no está confirmado — no lo documentamos en detalle hasta verificarlo con más casos. |
-| **Ingredientes** | Cuántos ingredientes tiene cargados en su [receta](/user-guide/recetas). `—` si no tiene receta cargada. |
-| **Acciones** | Ver producto · Editar · Crear Receta · Borrar. |
-
-> 💡 **Un subproducto puede ser, a la vez, la opción de una variante.** Por ejemplo, un sabor de helado elaborado internamente puede aparecer acá como subproducto y, al mismo tiempo, ser una de las opciones que el cliente elige en la variante "Sabor".
+| **En Variantes** ① | Las [variantes](/user-guide/variantes-grupo-sabores) donde es una opción. `—` si no está en ninguna. |
+| **Como Variante** ② | En cuántas opciones de variantes está. |
+| **Ingredientes** | **En cuántas recetas se usa.** No es la cantidad de ingredientes que lleva. |
+| **Acciones** | Ver · Editar · Crear o Editar Receta · Borrar (pide confirmación). |
 
 ---
 
 ## ▶️ Cómo se usa
 
+### Crear un subproducto
+
+1. Entrá al [Maestro de Productos](/user-guide/maestro-de-productos) y tocá **Crear Nuevo Producto**.
+2. Escribí el **Nombre**.
+3. En **Contás el stock por**, elegí la unidad. Para una masa, **Kilo**.
+4. Tocá **Agregar**.
+
+✅ **Quedó bien si:** aparece en esta lista.
+
 ### Cargarle la receta a un subproducto
 
-1. En la fila del subproducto, tocá **Crear Receta** (ícono de hoja).
-2. Te lleva al formulario de recetas, en el módulo Stock: cargá el rendimiento del lote y los ingredientes.
-3. Los ingredientes pueden ser mercaderías **o otros subproductos** — las recetas se pueden anidar en varios niveles.
+1. En la fila, tocá **Crear Receta** (ícono de lista).
+2. Poné cuánto sale de una tanda, en la unidad del subproducto. Si salen 10 kilos, poné 10.
+3. Cargá los ingredientes: mercaderías u otros subproductos.
+4. Tocá **Guardar**.
 
-Ver el detalle completo en [Recetas](/user-guide/recetas).
+Qué unidad va con cuál está en [Recetas](/user-guide/recetas).
+
+### Decidir si le llevás stock
+
+| Qué hacés | Qué pasa al vender |
+|---|---|
+| Anotás cada tanda en [Producción](/user-guide/produccion-subproductos) | Sumalo al stock: la tanda baja los ingredientes y la venta baja el elaborado. |
+| No anotás las tandas | No lo sumes: cada venta baja directo los ingredientes de su receta. |
+
+⚠️ **Ojo:** si lo sumás al stock y nadie anota las tandas, queda en negativo y los ingredientes no bajan.
 
 ### Revisar de qué está hecho o dónde se usa un subproducto
 
-Tocá **Ver producto** (ícono de ojo) para ver su ficha completa: cómo se compra, stock actual y, si tiene receta, sus ingredientes.
+Tocá **Ver** (ícono de ojo): en la ficha están su receta y las recetas donde es ingrediente.
 
 ---
 
@@ -55,14 +72,14 @@ Tocá **Ver producto** (ícono de ojo) para ver su ficha completa: cómo se comp
 
 **Se conecta con:**
 - [Recetas](/user-guide/recetas) → dónde se cargan sus ingredientes
-- [Variantes](/user-guide/variantes-grupo-sabores) → si el subproducto es, además, una opción de variante
-- Stock → producción por lote y stock del elaborado
+- [Variantes](/user-guide/variantes-grupo-sabores) → si es, además, una opción de variante
+- [Stock de Subproductos](/user-guide/stock-subproductos) → cuánto tenés hecho
 
 ---
 
 ## ⚠️ Cuidado con esto
 
-> ⚠️ **Un subproducto puede publicarse en un menú como si fuera un producto de venta.** No es exclusivo de acá, pero conviene tenerlo presente: por ejemplo, podés vender el mismo relleno por kilo además de usarlo dentro de otras recetas. Esa acción se hace desde el [Maestro de Productos](/user-guide/maestro-de-productos), no desde esta pantalla.
+> ⚠️ **Si lo publicás en un menú o le cargás una mercadería, sale de esta lista.** No se borró: buscalo en el [Maestro de Productos](/user-guide/maestro-de-productos).
 
 ---
 
@@ -70,15 +87,16 @@ Tocá **Ver producto** (ícono de ojo) para ver su ficha completa: cómo se comp
 
 | Lo que ves | Por qué pasa | Cómo se arregla |
 |---|---|---|
-| No encuentro un subproducto que acabo de crear. | Se crea desde el Maestro, no desde acá. | Confirmá que lo diste de alta con **Crear Nuevo Producto** en el [Maestro de Productos](/user-guide/maestro-de-productos). |
-| Un subproducto no descuenta stock al venderse. | Probablemente no tiene receta cargada, o no está vinculado como ingrediente de lo que se vendió. | Revisá la columna Ingredientes: si dice `—`, todavía no tiene receta. |
+| No encuentro un subproducto que acabo de crear. | Está en un menú o tiene mercadería, y entonces ya no es subproducto. | Buscalo en el [Maestro de Productos](/user-guide/maestro-de-productos). |
+| Su stock no baja al vender. | No está sumado al stock, o no es ingrediente de lo que vendiste. | Sumalo al stock y revisá la [receta](/user-guide/recetas) del plato. |
+| Está siempre en negativo. | Se vende, pero nadie anota las tandas. | Anotá cada tanda en [Producción](/user-guide/produccion-subproductos). |
 
 ---
 
 ## ❓ Preguntas frecuentes
 
 **¿Para qué sirve un subproducto si al final lo puedo vender igual que un producto normal?**
-La diferencia es que el subproducto **lleva stock y costo propios**, elaborados por lote (por ejemplo, 20 kg de relleno de una sola vez). Eso permite reutilizarlo en varias recetas sin repetir los ingredientes crudos en cada una, y controlar cuánto tenés disponible.
+Para cargar una sola vez una preparación que va en varios platos. Si cambia la receta de la masa, cambia en todas las pizzas.
 
 **¿Todos los subproductos tienen que tener receta?**
-No es obligatorio, pero sin receta no hay forma de que el sistema descuente sus ingredientes al producirlo, ni de calcular su costo automáticamente.
+No. Pero sin receta el sistema no descuenta sus ingredientes ni calcula su costo.

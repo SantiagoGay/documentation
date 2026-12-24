@@ -1,64 +1,72 @@
 # Puestos de Comanda
 
-> **Ubicacion en el sistema:** Menu principal → **Comandero** → **General** → **Puestos de Comanda**  
-> **Usuarios habilitados:** Administradores del Sistema
+> **Ubicación en el sistema:** Menú principal → **Comandero** → **Puestos**  
+> **Usuarios habilitados:** Encargados y Dueño
 
 ---
 
-## Descripcion General
+## Descripción General
 
-La seccion de Puestos de Comanda permite registrar y administrar las estaciones de trabajo y puestos de preparacion del local (como "vegetales", "parrilla", "horno", etc.). Cada puesto se vincula a un sector de produccion y define su capacidad operativa y sus estados de flujo de trabajo.
+Un puesto es donde se prepara el producto: parrilla, horno, barra. Es lo que hace que un pedido aparezca en la pantalla de la cocina: un producto sin puesto no se ve ahí.
 
 ![Listado de Puestos](images/comandero/puestos-listado.png)
-_Tabla de puestos registrados con su capacidad, unidad de medida, sector y estados asociados_
+_Listado de puestos con su sector y sus estados_
 
 ---
 
 ## Requisitos Previos
 
-- El usuario debe contar con permisos de administracion del sistema.
-- Los sectores de comanda deben estar previamente creados (ver seccion **Sectores de Comanda**).
+- Tener el permiso **Organizador** (solapa **Sistema**) en [Permisos por Rol](/user-guide/permisos-por-rol).
+- Tener al menos un sector creado en [Sectores de Comanda](/user-guide/sectores-de-comanda).
 
 ---
 
-## Guia de Uso
+## Guía de Uso
 
 ### Registro de un nuevo puesto
 
-1. Presionar el boton **Crear Puesto** ubicado en la esquina superior derecha.
-2. En el modal emergente completar los campos requeridos:
-   - **Nombre:** Denominacion del puesto (por ejemplo: "vegetales", "Platos Calientes", "Barra").
-   - **Capacidad:** Cantidad maxima de produccion simultanea estimada (por ejemplo: `1`).
-   - **Unidad de Medida:** Unidad utilizada para medir la carga de trabajo (por ejemplo: "Atado", "Unidad", "Porcion").
-   - **Sector:** Seleccionar el sector al que pertenece el puesto (por ejemplo: radio `cocina`).
-3. Presionar **Guardar** para confirmar el registro.
+1. Tocá **Crear Puesto**.
+2. Escribí el **Nombre**.
+3. Elegí el **Sector**. Es uno solo.
+4. Tocá **Guardar**. La **Capacidad** y la **Unidad de Medida** son opcionales.
 
-![Modal de creacion de Puesto](images/comandero/puestos-crear.png)
-_Formulario para dar de alta un nuevo puesto de comanda_
+✅ **Quedó bien si:** el puesto aparece en la lista con sus estados: Pendiente, Elaborando y Listo.
+
+![Modal de creación de Puesto](images/comandero/puestos-crear.png)
+_Alta de un puesto_
+
+### Asignar productos al puesto
+
+1. Entrá al [Menú](/user-guide/menu) y tildá los productos.
+2. En la barra de abajo, tocá **Puesto** y elegilo.
+3. Tocá **Confirmar**.
+
+✅ **Quedó bien si:** el próximo pedido con ese producto aparece en [Comandas Activas](/user-guide/comandas-activas).
 
 ### Acciones sobre puestos existentes
 
-- **Editar:** Permite actualizar el nombre, capacidad o unidad de medida del puesto.
-- **Borrar:** Elimina el puesto si no tiene dependencias activas.
-- **Agregar Estado:** Permite anadir un nuevo estado directamente al flujo de este puesto de trabajo.
+- **Editar:** cambia el nombre, la capacidad o el sector.
+- **Borrar:** elimina el puesto, después de confirmar.
+- **Flujo de estados:** lleva a los pasos que recorre un producto en ese puesto. Ver [Estados de Ítems](/user-guide/estados-de-items).
 
 ---
 
 ## Acciones Disponibles
 
-| Accion | Descripcion |
+| Acción | Descripción |
 |---|---|
-| **Crear Puesto** | Abre el formulario para dar de alta una nueva estacion de preparacion. |
-| **Editar** | Modifica los datos del puesto (nombre, capacidad, unidad). |
-| **Borrar** | Elimina el puesto del sistema. |
-| **Agregar Estado** | Crea e incorpora un nuevo estado al flujo especifico del puesto. |
+| **Crear Puesto** | Abre el formulario de alta. |
+| **Editar** | Cambia los datos del puesto. |
+| **Borrar** | Elimina el puesto. |
+| **Flujo de estados** | Abre los estados de ese puesto. |
 
 ---
 
-## Resolucion de Problemas
+## Resolución de Problemas
 
-| Situacion | Solucion |
+| Situación | Solución |
 |---|---|
-| La pantalla del puesto muestra comandas de sectores que no corresponden. | Acceder a la configuracion del puesto y verificar que unicamente esten seleccionados los sectores deseados. Deseleccionar los sectores incorrectos y guardar los cambios. |
-| El dispositivo no muestra ninguna comanda. | Verificar que el puesto tenga al menos un sector asignado y que existan productos vinculados a ese sector. Comprobar ademas que la sesion del dispositivo este conectada al puesto correcto. |
-| Se necesita que un mismo sector se vea en mas de un dispositivo. | Crear un puesto de comanda para cada dispositivo y asignar el mismo sector a todos los puestos que deban visualizarlo. |
+| Dice **No hay sectores cargados**. | Creá primero un sector en [Sectores de Comanda](/user-guide/sectores-de-comanda). |
+| La pantalla muestra pedidos de otro puesto. | En esa pantalla, elegí tu puesto en **Todos los puestos**. |
+| El puesto no recibe pedidos. | Ningún producto lo tiene asignado. Hacelo desde el [Menú](/user-guide/menu). |
+| Querés ver lo mismo en dos pantallas. | No hace falta otro puesto: abrí [Comandas Activas](/user-guide/comandas-activas) en las dos y elegí el mismo. |

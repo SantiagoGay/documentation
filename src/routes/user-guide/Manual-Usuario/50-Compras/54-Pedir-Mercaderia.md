@@ -1,21 +1,19 @@
 # Pedir Mercadería
 
-> **¿Dónde está en el sistema?:** Menú principal → **Compras** → **Órdenes de Compra** → **Pedir Mercadería**  
-> **¿Quién lo usa?:** Jefes de Cocina, Mozos y Personal de Depósito  
+> **¿Dónde está en el sistema?:** Menú principal → **Compras y pagos** → **Comprar** → **Solicitar una compra**  
+> **¿Quién lo usa?:** Cocina, Barra, Salón y cualquiera que necesite algo  
 
 ---
 
 ## 🎯 ¿Qué es y para qué sirve esta pantalla?
 
-Permite a los sectores internos (ejemplo: *Cocina, Barra, Salón*) realizar notas de pedido de insumos al depósito central del local:
-
-1. **Requerimiento interno de insumos:** Solicitud rápida de reposición de mercaderías para la jornada de trabajo.
+Anotás lo que hace falta y le llega a quien compra. En el menú se llama **Solicitar una compra**. Todavía no le pide nada al proveedor.
 
 ---
 
 ## 🔑 Requisitos para empezar a usarlo
 
-- Tener el permiso de **Solicitud Interna de Mercadería** configurado en [Permisos por Rol](/user-guide/permisos-por-rol).
+- Tener el permiso **Compras** (solapa **Operaciones**) en [Permisos por Rol](/user-guide/permisos-por-rol).
 
 ---
 
@@ -23,17 +21,32 @@ Permite a los sectores internos (ejemplo: *Cocina, Barra, Salón*) realizar nota
 
 | Botón / Campo | ¿Dónde está? | ¿Qué hace al tocarlo? |
 |---|---|---|
-| ➕ **Agregar al Pedido** | Lista de insumos | Incluye el artículo en la nota de pedido interna. |
-| 📤 **Enviar Pedido** | Pie de pantalla | Envía la nota al responsable de compras o depósito. |
+| 📝 **Qué** | Formulario | Lo que necesitás. Elegilo de la lista. |
+| 🔢 **Cuánto** y **U.M.** | Formulario | Cantidad y unidad. |
+| ➕ **Agregar otro…** | Debajo | Suma otro producto al pedido. |
+| 📤 **Solicitar** | Al final | Manda el pedido a quien compra. |
+| 📋 **Mis solicitudes** | Arriba | Muestra en qué quedó cada cosa que pediste. |
 
 ---
 
 ## 📑 Guía Paso a Paso: ¿Cómo se usa?
 
-### Paso 1: Enviar una solicitud de reposición
-1. Seleccioná tu **Sector** origen (ejemplo: *Barra*).
-2. Elegí los insumos necesarios y la cantidad requerida.
-3. Tocá **Enviar Pedido**.
+### Paso 1: Pedir lo que falta
+1. En **Qué**, escribí lo que necesitás y elegilo de la lista.
+2. Completá **Cuánto** y revisá la unidad.
+3. Tocá **Solicitar**. La nota y la fecha son opcionales.
+
+✅ **Quedó bien si:** aparece en **Mis solicitudes**.
+
+### Paso 2: Pedir algo que no está en la lista
+1. Escribí el nombre completo y tocá **Solicitar**.
+2. Si dice «Vas a crear productos nuevos», fijate que no exista con otro nombre.
+3. Si es nuevo, tocá **Sí, crear y guardar**. Si ya existe, **Volver a revisar**.
+
+⚠️ **Ojo:** un producto repetido parte en dos el stock y los costos.
+
+### Paso 3: Ver en qué quedó tu pedido
+Tocá **Mis solicitudes** y mirá **En qué quedó**: anotado, en una orden, llegó o no se va a comprar.
 
 ---
 
@@ -41,4 +54,5 @@ Permite a los sectores internos (ejemplo: *Cocina, Barra, Salón*) realizar nota
 
 | ¿Qué te pasa? | ¿Por qué puede ser? | ¿Cómo se soluciona? |
 |---|---|---|
-| El depósito rechaza la solicitud. | Insumo agotado en depósito central. | Verificá el stock general en el módulo de Stock. |
+| «Falta decir cuánto…». | Quedó un renglón sin cantidad. | Completá **Cuánto**. |
+| Pediste algo y no se compró. | Quien compra lo descartó. | Leé el motivo en **Mis solicitudes**. |

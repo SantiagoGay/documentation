@@ -1,60 +1,69 @@
 # Transacciones Payway
 
-> **Ubicacion en el sistema:** Menu principal → **Medios de Pago** → **Transacciones Payway**  
-> **Usuarios habilitados:** Cajeros, Encargados de Local y Contadores
+> **Ubicación en el sistema:** Menú principal → **Cobros electrónicos** → **Transacciones Payway**  
+> **Usuarios habilitados:** Encargados y Dueño
 
 ---
 
-## Descripcion General
+## Descripción General
 
-Este modulo muestra el historial completo y el estado en tiempo real de todos los cobros procesados mediante las terminales POS Smart de Prisma Payway. Permite consultar transacciones aprobadas, rechazadas o pendientes, brindando al personal de caja y al area contable una vision detallada de la actividad de cobro con tarjetas.
-
-Cada registro incluye informacion critica de la operacion: numero de cupon, numero de lote, tipo y ultimos digitos de la tarjeta utilizada, monto procesado, fecha y hora de la transaccion, y el estado final devuelto por la procesadora. Esta informacion es fundamental para resolver disputas con clientes, auditar cobros y realizar conciliaciones con los resumenes de tarjeta.
-
-El modulo funciona como registro de auditoria permanente, permitiendo rastrear cualquier cobro realizado por las posnets vinculadas al comercio sin importar que caja lo proceso o que cajero estaba operando en ese momento.
+Consultás en Payway lo que pasó por tus terminales, un día por vez. Para buscar en varios días, por mesa o por monto, usá [Cobros](/user-guide/transacciones-de-cobro).
 
 ---
 
 ## Requisitos Previos
 
-- Contar con el permiso de Auditoria de Transacciones Payway asignado al usuario.
-- Las terminales Payway deben estar vinculadas y operativas para que sus transacciones sean reportadas en este modulo.
+- Que **Terminal SmartPOS** use Payway en [Configuración › Cobros](/user-guide/configuracion-procesadores). Si no, esta opción no aparece en el menú.
+- Tener los permisos **Configuración de Cobros** (solapa **Sistema**) y **Gastos** (solapa **Finanzas**) en [Permisos por Rol](/user-guide/permisos-por-rol).
 
 ---
 
-## Guia de Uso
+## Guía de Uso
 
-### Consultar un cobro especifico con tarjeta
+### Consultar un cobro específico con tarjeta
 
-1. Ingresar al modulo desde Menu principal → **Medios de Pago** → **Transacciones Payway**.
-2. Ingresar la fecha del cobro en el filtro de **Fecha** o definir un rango en el selector de **Rango de Fechas**.
-3. Escribir el numero de cupon, numero de ticket o monto en la casilla de busqueda para localizar la transaccion.
-4. Tocar **Buscar** para aplicar los filtros ingresados.
-5. Verificar que la columna **Estado** de la transaccion encontrada indique Aprobada.
-6. Tocar **Ver Detalle** para acceder a la informacion completa de la operacion.
+1. En **Fecha a Buscar**, elegí el día.
+2. Si querés, elegí el **Estado del Pago** o escribí el **ID Terminal (opcional)**.
+3. Tocá **Buscar Pagos**.
+4. Tocá el ojo (**Ver detalles**).
 
-### Filtrar transacciones por rango de fechas
+### Revisar un cobro que quedó dudoso
 
-1. En el encabezado del modulo, seleccionar la fecha inicial en el primer campo del selector de **Rango de Fechas**.
-2. Seleccionar la fecha final en el segundo campo del selector.
-3. Tocar **Buscar** o el boton de aplicar filtro para que el listado muestre unicamente las transacciones del periodo indicado.
+1. Buscá el cobro.
+2. Tocá la lupa (**Verificar estado actual**).
+
+✅ **Quedó bien si:** ves el estado que tiene Payway en ese momento.
+
+### Devolverle la plata al cliente
+
+1. Entrá a la mesa. Si ya la cerraste, buscala en [Cobros](/user-guide/transacciones-de-cobro) y tocá su número.
+2. En la lista de cobros, tocá **Corregir**.
+3. Escribí el **Motivo (obligatorio)** y tocá el botón rojo **Anular** con el monto.
+
+Así se devuelve en Payway y también queda anulado en el sistema.
+
+⚠️ **Ojo:** el botón **Anular pago (Reversal)** de esta pantalla también devuelve la plata, y no se puede deshacer. No lo uses para probar.
 
 ---
 
 ## Acciones Disponibles
 
-| Accion | Descripcion |
+| Acción | Descripción |
 |---|---|
-| **Buscar** | Filtra las transacciones registradas por numero de ticket, numero de cupon, monto u otros criterios disponibles en el encabezado del listado. |
-| **Rango de Fechas** | Permite definir un periodo especifico para visualizar unicamente los cobros realizados entre la fecha inicial y la fecha final seleccionadas. |
-| **Ver Detalle** | Despliega la informacion completa de la transaccion seleccionada, incluyendo numero de lote, cupon, tarjeta utilizada, monto y estado devuelto por la procesadora. |
+| **Buscar Pagos** | Trae los pagos del día elegido. |
+| **Limpiar** | Borra los filtros. |
+| **Verificar estado actual** (lupa) | Le pregunta a Payway cómo está ese pago ahora. |
+| **Ver detalles** (ojo) | Muestra los datos del pago. |
+| **Cancelar pago** | Cancela uno que todavía está pendiente. |
+| **Anular pago (Reversal)** | Devuelve un pago aprobado. |
 
 ---
 
-## Resolucion de Problemas
+## Resolución de Problemas
 
-| Situacion | Solucion |
+| Situación | Solución |
 |---|---|
-| Una transaccion figura con estado Rechazada. | La causa mas frecuente es fondos insuficientes en la cuenta del cliente, limite de tarjeta superado o tarjeta bloqueada. Solicitar al cliente que utilice otro medio de pago o se comunique con su banco. |
-| Una transaccion no aparece en el listado despues de un cobro realizado. | Verificar que el filtro de fechas cubra el dia en que se realizo el cobro. Si la fecha es correcta, confirmar con el cajero el numero de caja o terminal utilizada y verificar que ese dispositivo este vinculado al sistema. |
-| Una transaccion figura como Pendiente durante mucho tiempo. | Puede indicar una interrupcion en la comunicacion entre la posnet y la procesadora al momento del cobro. Contactar al soporte de Payway con el numero de cupon para verificar el estado real de la operacion en la plataforma de Prisma. |
+| No aparece el cobro. | Fue otro día o en otra terminal. Cambiá la fecha y borrá el **ID Terminal**. |
+| Figura rechazado. | No se cobró. Pedile al cliente otro medio de pago. |
+| Dice que está pendiente de confirmación. | Confirmalo en la terminal y volvé a buscar. |
+| Dice **No se pudo confirmar la operación**. | No lo intentes de nuevo todavía: primero tocá la lupa y mirá si ya se hizo. |

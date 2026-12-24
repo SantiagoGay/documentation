@@ -1,25 +1,23 @@
 # Menú
 
-> **Dónde está:** Productos → **Menú**
-> **Para qué sirve:** es tu carta de venta. Define qué productos se pueden vender, a qué precio y por dónde sale la comanda.
+> **Dónde está:** Productos → **Menú** (según el rubro se llama **Catálogo**, **Tarifario** o **Conceptos**)
+> **Para qué sirve:** es tu carta de venta. Define qué productos se venden, a qué precio y por dónde sale la comanda.
 > **Quién lo usa:** encargados de carta, administradores.
 
 ---
 
 ## 🧭 Antes de entrar acá
 
-El Menú es la pantalla donde **se crean los productos de venta**. No hace falta darlos de alta en ningún otro lado antes.
-
-Sí conviene tener preparado:
+Los productos de venta **se crean acá**, no hace falta darlos de alta antes en otro lado. Conviene tener listo:
 
 | Lo que vas a necesitar | Dónde se configura |
 |---|---|
 | Las **categorías** para agrupar los productos | [Categorías](/user-guide/categorias) |
-| Las **variantes** (sabores, tamaños, agregados) si el producto las lleva | [Variantes](/user-guide/variantes-grupo-sabores) |
-| Las **impresoras** de cada sector | Configuración → Impresoras |
-| Los **puestos (KDS)**, si usás pantallas en cocina | Comandero → Puestos |
+| Las **variantes** (sabores, tamaños, agregados), si las llevan | [Variantes](/user-guide/variantes-grupo-sabores) |
+| Las **impresoras** de cada sector | [Impresoras](/user-guide/impresoras) |
+| Los **puestos (KDS)**, si usás pantallas en cocina | [Puestos de Comanda](/user-guide/puestos-de-comanda) |
 
-Si no tenés nada de esto todavía, igual podés cargar productos y completarlo después.
+Para ver la sección Productos hace falta el permiso **Organizador** (solapa **Sistema**). Para hacer cambios, el permiso **Productos** (solapa **Operaciones**), acción `gestionar`. Los dos se dan en [Permisos por Rol](/user-guide/permisos-por-rol).
 
 ---
 
@@ -27,16 +25,9 @@ Si no tenés nada de esto todavía, igual podés cargar productos y completarlo 
 
 ![Selector de menú y barra de herramientas](images/productos/41-menu/01-barra-menus.webp)
 
-Arriba a la izquierda de la barra de herramientas está **Menú: Default ▾**. Es un desplegable con **todos los menús disponibles**.
+Arriba a la izquierda, **Menú: Default ▾** muestra en qué menú estás. Tocalo para cambiar a otro o para crear uno con **Nuevo Menú**.
 
-| Elemento | Qué hace |
-|---|---|
-| **Menú activo** (ej. *Default*) | Muestra los productos y precios de ese menú. Elegí otro de la lista para cambiar. |
-| **+ Nuevo Menú** | Al final del desplegable. Crea un menú nuevo, vacío. |
-
-**Cada menú tiene sus propios productos y sus propios precios.** Un mismo producto puede estar en varios menús con precio distinto en cada uno.
-
-Podés crear **tantos menús como necesites**. Los motivos los define cada comercio: una carta para el salón y otra para delivery, una de mediodía y otra de noche, cartas por temporada, o una carta restringida a determinados usuarios.
+**Cada menú tiene sus propios productos, precios, impresoras y puestos.** Sirve para tener, por ejemplo, una carta para el salón y otra para delivery.
 
 ---
 
@@ -44,32 +35,27 @@ Podés crear **tantos menús como necesites**. Los motivos los define cada comer
 
 ![Barra de herramientas del menú](images/productos/41-menu/02-acciones-menu.webp)
 
-Al lado del selector de menú tenés estos botones:
-
 | Botón | Qué hace |
 |---|---|
-| ➕ **Agregar Producto** | Añade un producto nuevo a este menú. Es la vía principal para crear productos de venta. → guía completa: [Agregar Producto al Menú](/user-guide/agregar-producto) |
-| ⬆️ **Importar** | Carga productos desde CSV, Excel u otro PaxaPos. |
-| ⬇️ **Exportar** | Descarga la lista de productos en formato CSV/Excel. |
-| ⚙️ **Configurar** | Edita los parámetros del menú: nombre, alias público, carrito, pago online, tipos de servicio, imagen y usuarios con acceso. → guía completa: [Configurar Menú](/user-guide/configurar-menu) |
-| **?** | Ayuda contextual de la pantalla. |
-| **⋯** | Abre dos acciones más: **Aplicar precios futuros** y **Eliminar Menú**. |
+| ➕ **Agregar Producto** | Suma un producto a este menú. → [Agregar Producto al Menú](/user-guide/agregar-producto) |
+| ⬆️ **Importar** | Carga productos desde un archivo CSV, Excel o JSON, o copia los de otro menú. |
+| ⬇️ **Exportar** | Descarga la lista de productos. |
+| ⚙️ **Configurar** | Nombre, publicación online, tipos de servicio y usuarios con acceso. → [Configurar Menú](/user-guide/configurar-menu) |
+| **Aplicar N precios futuros** | Botón amarillo. Aparece solo si hay precios futuros cargados. |
+| **?** | Ayuda sobre los precios. |
+| **⋯** | **Subida masiva de precios**, **Aplicar precios futuros** y **Eliminar Menú**. Si el menú está publicado, también **Ver menú público** y los códigos QR. |
 
 ---
 
 ## 💰 Los dos precios
 
-Tu carta tiene **dos columnas de precios** que se comportan distinto: **Precio** y **Precio Futuro**.
-
 | | ⚡ **Precio** | 📅 **Precio Futuro** |
 |---|---|---|
-| Cuándo se aplica | **Al instante** | Cuando vos lo decidís |
-| Para qué sirve | corregir un precio puntual | preparar un cambio de precios sin tocar la carta |
-| Cómo se activa | se guarda y ya está | desde **⋯ → Aplicar precios futuros** |
+| Cuándo se aplica | **Al instante** | Cuando vos lo aplicás |
+| Para qué sirve | corregir un precio | preparar un cambio sin tocar la carta |
+| Cómo se activa | se guarda y ya está | con **Aplicar N precios futuros** |
 
-El **Precio Futuro** te deja cargar tranquilo los precios nuevos de todos los productos que quieras. Mientras tanto la carta sigue vendiendo con los precios viejos. Cuando aplicás los precios futuros, se cambian de una sola vez **todos los productos que tengan un precio futuro configurado**.
-
-Sirve tanto para **aumentar como para disminuir** los precios de varios productos a la vez.
+⚠️ **Ojo:** los precios futuros **no se aplican solos**, no tienen fecha. Hasta que toques el botón, se sigue cobrando el precio viejo.
 
 ---
 
@@ -77,53 +63,49 @@ Sirve tanto para **aumentar como para disminuir** los precios de varios producto
 
 ![Tabla de productos del menú](images/productos/41-menu/03-tabla-productos.webp)
 
-Cada fila es un producto publicado en este menú. Varias columnas se **editan directamente en la tabla**: hacés clic sobre el campo, lo modificás, y confirmás con **✓** o descartás con **✗**.
+Las celdas editables se cambian ahí mismo: hacés clic, modificás y confirmás con **✓** o descartás con **✗**. Arriba tenés un **buscador** y el botón **Filtros**.
 
 ### Las columnas
 
-En orden de izquierda a derecha:
-
 | Columna | Qué es | Editable |
 |---|---|---|
-| **Seleccionar** | Casilla para marcar el producto y aplicarle acciones en conjunto. | — |
-| **Producto** | La foto y el **nombre interno**: cómo figura dentro del sistema PaxaPos, el que ven los mozos al buscarlo. | ✅ (el nombre) |
-| **Stock** | Marca si el producto está disponible. Al hacer clic se elige entre **Con Stock** y **Sin Stock**. | ✅ |
-| **Ticket** | El nombre **en el ticket que recibe el cliente**. Puede ser más largo y descriptivo que el interno. | ✅ |
-| **Puesto** | En qué **KDS** (pantalla de cocina) aparece el pedido. | — |
-| **Categoría** | Agrupa el producto dentro de la carta. Se elige entre las categorías ya configuradas en [Categorías](/user-guide/categorias). | ✅ |
-| **Impresoras** | Dónde se **imprime la comanda** de este producto (Cocina, Barra, Parrilla…). | — |
-| **Precio** | El precio **por unidad** que se le cobra al cliente y que aparece en el ticket. | ✅ |
-| **Precio Futuro** | El precio que se aplicará desde **⋯ → Aplicar precios futuros**. | ✅ |
-| **Variantes** | Cuántas variantes tiene asignadas el producto. Se configuran en [Variantes](/user-guide/variantes-grupo-sabores). | — |
-| **Orden** | Orden de aparición en el ticket. **Menor número = aparece primero.** | ✅ |
-| **Impuesto** | La alícuota de IVA configurada para el producto. | — |
-| **Acciones** | Ver, editar o eliminar el producto. Se explican más abajo. | — |
+| **Seleccionar** | Casilla para cambiar varios productos juntos. | — |
+| **Producto** | La foto y el **nombre interno**, el que busca el mozo. | ✅ (el nombre) |
+| **Stock** | **Con Stock** o **Sin Stock**. | ✅ |
+| **Ticket** | El nombre que lee el cliente en el ticket. | ✅ |
+| **Puesto** | En qué pantalla de cocina (KDS) aparece. | ✅ |
+| **Categoría** | En qué grupo de la carta está. | ✅ |
+| **Impresoras** | Dónde se **imprime la comanda**. | Con el lápiz o tildando |
+| **Precio** | Lo que se le cobra al cliente. | ✅ |
+| **Precio Futuro** | El que se va a aplicar después. | ✅ |
+| **Variantes** | Hoy muestra siempre `—`, aunque tenga. Miralas con el lápiz. | — |
+| **Orden** | Posición en el ticket. **Menor número = aparece primero.** | ✅ |
+| **Impuesto** | La alícuota de IVA. | Con el lápiz o tildando |
+| **Acciones** | Ver, editar o quitar. | — |
 
-> 💡 **Impresora y Puesto no son lo mismo.** La **impresora** saca la comanda en papel; el **puesto** la muestra en una pantalla KDS en cocina. Un producto puede usar uno, el otro, o los dos.
+> 💡 **Impresora y Puesto no son lo mismo.** La **impresora** saca la comanda en papel; el **puesto** la muestra en una pantalla. Un producto puede usar uno, el otro o los dos.
 
 ### Así se ve cada campo al editarlo
 
-**Stock** — se elige entre dos opciones:
+**Stock:**
 
 ![Editar el stock](images/productos/41-menu/04-columna-stock.webp)
 
-**Producto** (nombre interno) y **Ticket** — se escriben libremente:
+**Producto** (nombre interno) y **Ticket:**
 
 ![Editar el nombre interno](images/productos/41-menu/05-nombre-interno.webp)
 
 ![Editar el nombre en ticket](images/productos/41-menu/06-nombre-ticket.webp)
 
-**Categoría** — se elige entre las ya configuradas:
+**Categoría:**
 
 ![Editar la categoría](images/productos/41-menu/07-categoria.webp)
 
-**Precio** y **Precio Futuro** — se cargan como importe:
+**Precio** y **Precio Futuro:**
 
 ![Editar el precio de venta](images/productos/41-menu/08-precio-venta.webp)
 
 ![Editar el precio futuro](images/productos/41-menu/09-precio-futuro.webp)
-
-Arriba de la tabla tenés además un **buscador de productos** y el botón **Filtros**.
 
 ---
 
@@ -133,11 +115,9 @@ Arriba de la tabla tenés además un **buscador de productos** y el botón **Fil
 
 | Botón | Qué hace |
 |---|---|
-| 👁️ **Ver producto** | Abre la vista detallada del producto. Se explica en el apartado siguiente. |
-| ✏️ **Editar producto** | Edita los parámetros con los que se cargó el producto, **y también el producto maestro**. Usa el mismo formulario que **Agregar Producto**. |
-| 🗑️ **Quitar del Menú** | Desvincula el producto **de este menú puntual**. No lo borra del sistema: sigue existiendo en el [Maestro de Productos](/user-guide/maestro-de-productos) y en cualquier otro menú donde esté publicado. |
-
-> 💡 **Esto no es lo mismo que borrar el producto.** Para eliminarlo definitivamente del sistema hay que entrar a su ficha (👁️ **Ver producto**) y usar el botón **Borrar** que está ahí — esa sí es una acción permanente.
+| 👁️ **Ver producto** | Abre la ficha del producto. |
+| ✏️ **Editar producto** | Abre el mismo formulario que **Agregar Producto**. |
+| 🗑️ **Quitar del Menú** | Lo saca **solo de este menú**. Sigue en el [Maestro de Productos](/user-guide/maestro-de-productos) y en los otros menús. |
 
 ---
 
@@ -145,21 +125,11 @@ Arriba de la tabla tenés además un **buscador de productos** y el botón **Fil
 
 ![Cómo se vende este producto](images/productos/41-menu/12-ver-producto.webp)
 
-Al tocar el **ojo 👁️** entrás a la ficha del producto: es la vista del [Maestro de Productos](/user-guide/maestro-de-productos), no del menú. Ahí arriba tenés **Tipo de Producto** y las acciones **Editar**, **Agregar Costo (P. Unitario)**, **Agregar Receta** y **Borrar** (esta última sí es el borrado permanente). Lo principal que vas a encontrar más abajo:
+Con el **ojo 👁️** ves la ficha, que vale para todos los menús. Arriba están **Editar**, **Agregar Costo (P. Unitario)**, **Agregar Receta** (si no se compra hecho) y **Borrar**.
 
-**🛒 Cómo se vende este producto**
-Un bloque por **cada menú** donde el producto está publicado, con su precio de venta, categoría, nombre abreviado e impuesto. Desde acá podés:
-- **Ver en Menú** — te lleva al menú correspondiente.
-- **➕ Agregar a otro menú** — publica el mismo producto en otro menú, sin volver a crearlo.
+**🛒 Cómo se vende este producto**: un bloque por cada menú donde está, con **Ver en Menú** y **➕ Agregar a otro menú**.
 
-**📊 Información Detallada y Estadísticas**
-Tres solapas:
-
-| Solapa | Qué muestra |
-|---|---|
-| **Detalle de Ventas** | Cada venta del producto: mesa, menú, cantidad, precio y fecha. |
-| **Detalle x Menú** | Cómo se vende el producto en cada menú donde está publicado. |
-| **Stock** | Las unidades disponibles. |
+**📊 Información Detallada y Estadísticas**: solapas con ventas, costos, stock, receta y compras. Aparecen solo las que tienen datos.
 
 ---
 
@@ -167,62 +137,70 @@ Tres solapas:
 
 ### Cambiar el precio de un producto ahora
 
-1. Buscá el producto en la tabla.
-2. Hacé clic sobre el importe de la columna **Precio**.
-3. Escribí el precio nuevo.
-4. Confirmá con **✓**.
+1. Hacé clic en el importe de la columna **Precio**.
+2. Escribí el precio nuevo y confirmá con **✓**.
 
-El cambio es inmediato: la próxima venta ya sale con el precio nuevo.
+✅ **Quedó bien si:** la celda muestra el precio nuevo. Vale para lo que se comande desde ahora.
+
+### Subir muchos precios juntos
+
+1. Tocá **⋯ → Subida masiva de precios**.
+2. En **¿A qué productos?**, elegí todo el menú o algunas categorías.
+3. En **¿Cuánto?**, elegí **Subir** o **Bajar** y el porcentaje. Después, el **Redondeo**.
+4. En **¿Cuándo?**, elegí **Ahora** o **Como precio futuro**.
+5. Revisá la **Vista previa**, tocá **Aplicar** y **Confirmar**.
 
 ### Preparar un cambio de precios para después
 
-1. Hacé clic en la columna **Precio Futuro** de cada producto que quieras modificar.
-2. Cargá el precio nuevo y confirmá con **✓**. La carta **sigue vendiendo al precio viejo**.
-3. Repetí con todos los productos que necesites.
-4. Cuando llegue el momento, abrí **⋯ → Aplicar precios futuros**.
+1. Cargá el precio nuevo en la columna **Precio Futuro** de cada producto, o usá la subida masiva.
+2. El día del cambio, tocá **Aplicar N precios futuros** y confirmá.
 
-Todos los productos con precio futuro cargado pasan a su precio nuevo al mismo tiempo.
+### Cambiar impresora, puesto o categoría de varios productos
+
+1. Tildá los productos.
+2. En la barra que aparece, elegí **Categoría**, **Puesto**, **Impuesto**, **Impresora** o **Stock**, y el valor nuevo.
+3. Tocá **Confirmar**.
+
+✅ **Quedó bien si:** ves «Cambios aplicados a N producto(s).».
+
+⚠️ **Ojo:** **Impresora** reemplaza todas las que tenía cada producto por la que elijas.
 
 ### Marcar un producto como agotado
 
-1. Hacé clic en la columna **Stock** del producto.
-2. Elegí **Sin Stock**.
-3. Confirmá con **✓**.
+En la columna **Stock**, elegí **Sin Stock** y confirmá con **✓**. Vale para todos los menús: en el menú online deja de verse; en el salón muestra un aviso, pero **igual se puede vender**.
 
 ### Publicar un producto en otro menú
 
-1. Tocá el **ojo 👁️** del producto.
-2. En el bloque **Cómo se vende este producto**, tocá **➕ Agregar a otro menú**.
-3. Elegí el menú y completá el precio y la categoría para esa carta.
+1. Tocá el **ojo 👁️** y después **➕ Agregar a otro menú**.
+2. Elegí el menú y completá precio, categoría, impresora y puesto.
 
-No hace falta crear el producto de nuevo: es el mismo producto con otro precio.
+### Cargar muchos productos desde una planilla
+
+1. Tocá **Importar** y elegí el archivo. Necesita una columna `nombre`; también toma `precio` y `categoria`.
+2. Tocá **Importar Productos**.
+3. Tildalos y asignales impresora y puesto: la planilla no los trae.
 
 ---
 
 ## 🔗 Cómo se conecta con el resto
 
 **Recibe de:**
-- [Categorías](/user-guide/categorias) → las opciones de la columna Categoría
-- [Variantes](/user-guide/variantes-grupo-sabores) → las variantes que se le pueden asignar
-- Configuración → Impresoras · Comandero → Puestos → las opciones de despacho
+- [Categorías](/user-guide/categorias), [Variantes](/user-guide/variantes-grupo-sabores), [Impresoras](/user-guide/impresoras) y [Puestos](/user-guide/puestos-de-comanda) → lo que podés elegir en cada producto
 
 **Alimenta a:**
-- **Salón de Ventas** → los productos que el mozo ve al adicionar
-- **Comandero / KDS** → según la impresora y el puesto de cada producto
-- **Reportes** → las ventas de cada producto
+- [Salón de Ventas](/user-guide/salon-de-ventas) → los productos que ve el mozo
+- [Comandas Activas](/user-guide/comandas-activas) → según el puesto de cada producto
+- [Productos Más Vendidos](/user-guide/productos-mas-vendidos) → las ventas de cada uno
 
 ---
 
 ## ⚠️ Cuidado con esto
 
-> ⚠️ **La edición en la tabla no pide confirmación extra.**
-> Apenas tocás **✓**, el cambio queda guardado y se aplica a las próximas ventas. No hay un botón "Guardar" general ni un aviso previo.
+> ⚠️ **Aplicar precios futuros cambia todos los de este menú a la vez.** Antes, revisá la columna **Precio Futuro** completa.
 
-> ⚠️ **Aplicar precios futuros afecta a todos los productos a la vez.**
-> Esa acción aplica **todos** los precios futuros cargados, no solo el que estás mirando. Antes de tocarla, revisá la columna **Precio Futuro** completa.
+> ⚠️ **Eliminar Menú no se deshace.** Se pierden los precios, impresoras y puestos de esa carta.
 
-> ⚠️ **"Quitar del Menú" saca al producto solo de esta carta.**
-> Si lo que querés es que deje de venderse un tiempo sin sacarlo del menú, usá **Sin Stock** en vez de quitarlo. Y si lo que buscás es borrarlo del sistema por completo, esa acción está en la ficha del producto (👁️ Ver producto → **Borrar**), no en esta tabla.
+> ⚠️ **Borrar, en la ficha, saca el producto de todos los menús.** Si solo querés dejar de venderlo en esta carta, usá **Quitar del Menú**.
 
 ---
 
@@ -230,24 +208,22 @@ No hace falta crear el producto de nuevo: es el mismo producto con otro precio.
 
 | Lo que ves | Por qué pasa | Cómo se arregla |
 |---|---|---|
-| El mozo no encuentra un producto. | No está publicado en el menú que ese usuario tiene asignado, o está **Sin Stock**. | Verificá la columna Stock y que el producto esté en el menú correcto. |
-| La comanda no sale en cocina. | El producto tiene la impresora **Sin asignar**. | Editá el producto y asigná la impresora del sector que corresponda. |
-| Cambié un precio y sigue cobrando el anterior. | Cargaste el importe en **Precio Futuro** en lugar de en **Precio**. | Movelo a la columna Precio, o abrí **⋯ → Aplicar precios futuros**. |
-| Los productos aparecen desordenados en el ticket. | La columna **Orden** está vacía o repetida. | Asigná números distintos: menor número aparece primero. |
-| Un producto no se agrupa con los demás. | No tiene categoría asignada (aparece como `/`). | Asignale una categoría desde la tabla. |
+| El mozo no encuentra un producto. | No está en el menú que usa. | Elegí ese menú en el selector y agregalo. |
+| La comanda no sale en cocina. | En **Impresoras** dice **Sin asignar**. | Tocá el lápiz y tildá la impresora. |
+| Cambié un precio y sigue cobrando el anterior. | Lo cargaste en **Precio Futuro**. | Cargalo en **Precio**, o aplicá los precios futuros. |
+| Dice «Productos con IVA mal configurado». | Esos productos no se van a poder facturar. | Editalos y elegí otro **Impuesto / IVA**. |
+| Los productos aparecen desordenados en el ticket. | La columna **Orden** está vacía o repetida. | Poné números distintos: el menor aparece primero. |
+| Un producto no se agrupa con los demás. | Dice **Sin categoría**. | Asignale una desde la tabla. |
 
 ---
 
 ## ❓ Preguntas frecuentes
 
 **¿Puedo tener el mismo producto a distinto precio en dos menús?**
-Sí. Es justamente para eso que sirven los menús múltiples. Usá **Agregar a otro menú** desde la ficha del producto y poné el precio que corresponda a esa carta.
+Sí. Usá **Agregar a otro menú** desde la ficha y poné el precio de esa carta.
 
 **¿Cuál es la diferencia entre el nombre del Producto y el de Ticket?**
-El de la columna **Producto** es el que ves vos y el personal dentro del sistema, suele ser corto para encontrarlo rápido. El de **Ticket** es el que lee el cliente y puede ser más largo y descriptivo. Por ejemplo, `Empanada Carne Cuchillo` en el sistema y `Empanada de Carne Cortada a Cuchillo` en el ticket.
-
-**¿Qué diferencia hay entre Impresora y Puesto?**
-La impresora saca la **comanda en papel** en un sector. El puesto la muestra en una **pantalla KDS** en cocina. Son dos canales distintos y podés usar los dos a la vez.
+El de **Producto** lo ve el personal: conviene corto. El de **Ticket** lo lee el cliente. Por ejemplo, `Empanada Carne Cuchillo` y `Empanada de Carne Cortada a Cuchillo`.
 
 **¿Si marco un producto Sin Stock se borra?**
-No. Solo deja de estar disponible para la venta. Podés volver a marcarlo **Con Stock** cuando quieras.
+No. Podés volver a marcarlo **Con Stock** cuando quieras.

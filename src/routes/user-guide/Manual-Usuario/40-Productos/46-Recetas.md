@@ -1,14 +1,16 @@
 # Recetas
 
-> **Dónde está:** Productos → **Recetas**
-> **Para qué sirve:** índice de lectura de las recetas cargadas — "Manual de Cocina" imprimible.
+> **Dónde está:** Productos → Gestión Avanzada → **Recetas**
+> **Para qué sirve:** cargar qué lleva cada producto, para que el sistema descuente los ingredientes del stock al comandar y calcule el costo.
 > **Quién lo usa:** cocina, administradores.
 
 ---
 
 ## 🧭 Antes de entrar acá
 
-⚠️ **Esta pantalla no es donde se cargan las recetas.** Es solo un **índice de lectura**. Para cargar o editar ingredientes de una receta, andá al producto (desde el [Maestro](/user-guide/maestro-de-productos) o [Sub-Productos](/user-guide/subproductos-elaborados)) y usá su acción **Crear Receta** — eso te lleva al formulario real, que vive en el módulo **Stock**.
+- **Cada ingrediente tiene que ser un producto con su unidad cargada** en **Contás el stock por** ([Maestro](/user-guide/maestro-de-productos)). De ella depende qué unidades podés usar en la receta.
+- **Lo que se compra hecho no lleva receta.** Una gaseosa con mercadería no aparece para elegir.
+- Para crear o cambiar recetas: tener el permiso **Stock** (solapa **Operaciones**), acción `editar_receta`, en [Permisos por Rol](/user-guide/permisos-por-rol).
 
 ---
 
@@ -16,53 +18,84 @@
 
 ![Manual de Cocina](images/productos/46-recetas/01-indice.webp)
 
-Se titula **"Manual de Cocina"**, con un botón **Imprimir Manual** para sacarlo en papel para la cocina.
+La pantalla se llama **Manual de cocina** y muestra una tarjeta por receta, con ingredientes y costo. Arriba tenés **Crear receta**, **Imprimir manual** (todas, para la cocina), **Buscar receta** y el **Índice A–Z**. Las pestañas separan:
 
-Tiene un buscador (**Buscar receta...**) y un **Índice de Recetas** dividido en dos secciones:
-
-- 🍴 **Productos en Venta**
-- 🧪 **Subproductos**
-
-Confirma algo importante: **tanto los productos de venta como los subproductos pueden tener receta.** No es exclusivo de uno u otro tipo.
+- 🍴 **En venta**: lo que está en un menú.
+- 🧪 **Subproductos**: lo que elaborás para usar en otras recetas.
 
 ---
 
 ## 📝 Cómo se carga una receta (en Stock)
 
-El formulario real de carga, al que se llega con **Crear Receta** desde el Maestro o desde Sub-Productos, tiene estos campos:
+También se entra con la acción **Crear Receta** del [Maestro](/user-guide/maestro-de-productos) o de [Sub-Productos](/user-guide/subproductos-elaborados). Es el mismo formulario.
 
-| Campo | Qué es |
+### Paso 1: Cargar la receta
+
+1. Tocá **Crear receta**.
+2. En **¿Para qué producto es la receta?**, elegí el producto.
+3. Poné cuánto sale con esa receta, en la unidad que te pide. Para un plato, 1. Para una masa que rinde 10 kilos, 10.
+4. Tocá **+ Agregar Ingrediente** y elegí el producto, la cantidad y la unidad. Puede ser una mercadería u otro subproducto.
+5. Repetí con cada ingrediente. La **Observación** y el **Detalle de elaboración** son opcionales.
+6. Tocá **Guardar**.
+
+✅ **Quedó bien si:** aparece «Se guardo la receta».
+
+⚠️ **Ojo:** si la masa rinde 10 kilos y dejás 1, cada venta descuenta diez veces de más.
+
+### Paso 2: Elegir la unidad de cada ingrediente
+
+Podés usar una unidad distinta a la del stock **solo si las dos están en la misma fila**. El sistema hace la cuenta y te la muestra abajo: *250 Gramo = 0,25 Kilo de stock*.
+
+| Tipo | Se convierten entre sí |
 |---|---|
-| **Generar receta con IA** | Botón que analiza el producto y sugiere ingredientes con proporciones estimadas. |
-| **Rendimiento** | Cuánto sale de la receta, en la **unidad de medida de stock** del producto (ej. "Ingresar cantidad de Kilos que salen con esta receta"). El texto se adapta a la unidad configurada en el producto. |
-| **Detalle de elaboración** | Editor de texto libre para el procedimiento. |
-| **Ingredientes** | Uno por fila: **Producto** (mostrado como `[UM] Nombre`), **Cantidad**, **Observación** (opcional). Se agregan con **+ Agregar Ingrediente**. |
+| **Peso** | Gramo, Kilo, Tonelada |
+| **Volumen** | Mililitro, Litro |
+| **Longitud** | Centímetro, Metro |
+| **Unidad** | Unidad, Media Docena, Docena, Ciento, Millar |
+| **Envase** (Botella, Caja, Lata, Pack, Bolsa, Porción…) | Ninguna: cada envase va solo consigo mismo |
 
-> 🔑 **Los ingredientes pueden ser mercaderías o subproductos.** El rótulo del campo dice "mercadería utilizada por este producto", pero en la práctica también podés elegir **otro subproducto** como ingrediente — lo que permite anidar recetas en varios niveles: por ejemplo, un relleno que a su vez tiene otro elaborado como ingrediente.
+Si contás el vino por **Botella**, no podés poner mililitros en la receta. Para usarlo por medida, en su [mercadería](/user-guide/mercaderias) poné **Contás por** Litro y en **Equivalencia** los litros que trae: una caja de 6 botellas de 0,75 trae 4,5.
+
+### Paso 3: Hacer que descuente stock
+
+Sumá al [stock](/user-guide/stock-mercaderias) **los ingredientes, no el plato**. Si el plato está sumado, al vender baja solo el plato.
+
+### Corregir o eliminar una receta
+
+En su tarjeta, tocá **Editar**, hacé el cambio y tocá **Guardar**. Vale para lo que se comande desde ahora. Si la eliminás, las próximas ventas dejan de descontar esos ingredientes.
 
 ---
 
 ## 🔗 Cómo se conecta con el resto
 
 **Recibe de:**
-- [Maestro de Productos](/user-guide/maestro-de-productos) y [Sub-Productos](/user-guide/subproductos-elaborados) → el botón **Crear Receta** de cada fila
+- [Maestro de Productos](/user-guide/maestro-de-productos) y [Sub-Productos](/user-guide/subproductos-elaborados) → los productos y su unidad
 
 **Alimenta a:**
-- Stock → producción por lote y descuento de ingredientes
-- El costo del producto
+- [Producción de Subproductos](/user-guide/produccion-subproductos) → los ingredientes que baja cada tanda
+- El stock de los ingredientes y el costo del producto
 
 ---
 
 ## ⚠️ Cuidado con esto
 
-> ⚠️ **No confundas este índice con el formulario de carga.** Acá solo se lee y se imprime. Si buscás cargar ingredientes, la acción está en el Maestro o en Sub-Productos, no en esta pantalla.
+> ⚠️ **Si cambiás la unidad de stock de un ingrediente, revisá sus recetas.** Lo ya cargado no se convierte. Al editar vas a ver «La UM de stock de este producto cambió: revisá la cantidad.».
+
+### Si algo no funciona
+
+| Lo que ves | Por qué pasa | Cómo se arregla |
+|---|---|---|
+| No encuentro el producto para crearle la receta. | Ya tiene receta, o se compra. | Si ya tiene, buscala y tocá **Editar**. |
+| No aparece la unidad que quiero. | El ingrediente se cuenta por envase o en otro tipo de unidad. | Usá una de la misma fila, o cambiá cómo lo contás (Paso 2). |
+| Dice «Sin UM de stock». | El ingrediente no tiene unidad. | En el Maestro, editalo y completá **Contás el stock por**. |
+| Vendí y no bajaron los ingredientes. | No están en el stock, o está sumado el plato. | Dejá en el stock los ingredientes, no el plato. |
 
 ---
 
 ## ❓ Preguntas frecuentes
 
 **¿Un producto de venta puede tener receta directamente, sin pasar por un subproducto?**
-Sí. El índice separa "Productos en Venta" de "Subproductos" justamente porque ambos pueden tener su propia receta.
+Sí. El subproducto conviene cuando la misma preparación va en varios platos.
 
 **¿Para qué sirve "Generar receta con IA"?**
-Sugiere ingredientes y proporciones estimadas automáticamente, como punto de partida. Conviene revisarlos antes de guardar, no tomarlos como definitivos.
+Con **Crear con IA**, el sistema propone ingredientes y cantidades. Aparece solo si la organización tiene IA. Revisá todo antes de guardar: si ya había ingredientes, los reemplaza.

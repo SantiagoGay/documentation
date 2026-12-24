@@ -1,21 +1,19 @@
 # Mercaderías sin Rubro
 
-> **¿Dónde está en el sistema?:** Menú principal → **Compras** → **Catálogo** → **Mercaderías sin Rubro**  
-> **¿Quién lo usa?:** Encargados de Compras y Contadores  
+> **¿Dónde está en el sistema?:** Menú principal → **Compras y pagos** → **Catálogo de compras** → **Mercaderías sin rubro**  
+> **¿Quién lo usa?:** Encargados y Dueños  
 
 ---
 
 ## 🎯 ¿Qué es y para qué sirve esta pantalla?
 
-Permite listar e identificar rápidamente aquellas mercaderías o insumos creados que no fueron clasificados dentro de un rubro de compra:
-
-1. **Ordenamiento de inventario:** Herramienta de auditoría para evitar insumos huérfanos o sin categoría asignada.
+Muestra, de a una, las mercaderías que todavía no tienen rubro, para que le pongas el que va. Sirve para que los reportes de compras salgan ordenados.
 
 ---
 
 ## 🔑 Requisitos para empezar a usarlo
 
-- Tener el permiso de **Asignación de Rubros a Mercaderías** configurado en [Permisos por Rol](/user-guide/permisos-por-rol).
+- Tener el permiso **Compras** (solapa **Operaciones**) en [Permisos por Rol](/user-guide/permisos-por-rol).
 
 ---
 
@@ -23,16 +21,20 @@ Permite listar e identificar rápidamente aquellas mercaderías o insumos creado
 
 | Botón / Campo | ¿Dónde está? | ¿Qué hace al tocarlo? |
 |---|---|---|
-| 📁 **Asignar Rubro** | Al lado de cada insumo | Abre el selector desplegable para asignar la categoría correspondiente. |
+| 📝 **Editando a** | Arriba | Dice qué mercadería estás clasificando. |
+| 📁 **Rubro** | Formulario | El rubro que le corresponde. |
+| 🔢 **Quedan** | En la pantalla | Cuántas faltan. |
 
 ---
 
 ## 📑 Guía Paso a Paso: ¿Cómo se usa?
 
 ### Paso 1: Clasificar mercaderías sin rubro
-1. Revisá el listado de insumos sin clasificar.
-2. Seleccioná el **Rubro** en el desplegable (ejemplo: *Verdulería*).
-3. Tocá **Guardar Cambios**.
+1. Mirá qué mercadería es, en **Editando a**.
+2. Elegí el **Rubro** (ejemplo: *Verdulería*).
+3. Tocá **Guardar**. La próxima aparece sola.
+
+✅ **Quedó bien si:** baja el número de **Quedan**.
 
 ---
 
@@ -40,4 +42,4 @@ Permite listar e identificar rápidamente aquellas mercaderías o insumos creado
 
 | ¿Qué te pasa? | ¿Por qué puede ser? | ¿Cómo se soluciona? |
 |---|---|---|
-| El rubro deseado no aparece en la lista. | El rubro no fue dado de alta en la configuración. | Registrá el rubro en **Rubros de Compras** en la sección de Configuración. |
+| El rubro que buscás no aparece. | No está creado. | Crealo en [Rubros de Compras](/user-guide/rubros-de-compras). |

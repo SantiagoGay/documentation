@@ -1,23 +1,20 @@
 # Crear Orden de Compra
 
-> **¿Dónde está en el sistema?:** Menú principal → **Compras** → **Órdenes de Compra** → **Crear OC**  
-> **¿Quién lo usa?:** Compradores y Encargados de Stock  
+> **¿Dónde está en el sistema?:** Menú principal → **Compras y pagos** → **Comprar** → **Órdenes de compra** → **Nueva orden de compra**  
+> **¿Quién lo usa?:** Encargados, Compradores y Dueños  
 
 ---
 
-## 🎯 ¿Qué es y para me sirve esta pantalla?
+## 🎯 ¿Qué es y para qué sirve esta pantalla?
 
-Permite confeccionar una nueva solicitud de pedido formal para enviar a un proveedor determinado:
-
-1. **Selección de insumos y cantidades:** Carga de los productos necesarios con los costos unitarios acordados.
-2. **Asignación de depósito de destino:** Define a qué almacén o depósito del local ingresará la mercadería.
+Armás el pedido para un proveedor. Todavía no suma stock ni mueve plata: eso pasa al [recibirla y pagarla](/user-guide/flujo-de-compras).
 
 ---
 
 ## 🔑 Requisitos para empezar a usarlo
 
-- Tener registrados los proveedores y las mercaderías en el sistema.
-- Tener el permiso de **Emisión de Órdenes de Compra** configurado en [Permisos por Rol](/user-guide/permisos-por-rol).
+- Tener el permiso **Compras** (solapa **Operaciones**) en [Permisos por Rol](/user-guide/permisos-por-rol).
+- Conviene tener cargadas las [mercaderías](/user-guide/mercaderias), con su equivalencia.
 
 ---
 
@@ -25,19 +22,27 @@ Permite confeccionar una nueva solicitud de pedido formal para enviar a un prove
 
 | Campo / Botón | ¿Dónde está? | ¿Qué hace al completar / tocar? |
 |---|---|---|
-| 🏢 **Proveedor** | Formulario superior | Selecciona el proveedor al cual se emitirá el pedido. |
-| ➕ **Agregar Mercadería** | En la grilla del formulario | Agrega un insumo al pedido especificando la cantidad. |
-| 💾 **Guardar y Emitir** | Pie del formulario | Genera la Orden de Compra oficial. |
+| 🏢 **Proveedor** | Arriba del formulario | A quién le comprás. |
+| 📦 **Cantidad** y **U.M.** | En cada renglón | Cuánto pedís y en qué unidad (ejemplo: *2 Cajas*). |
+| 💵 **Precio Total** | En cada renglón | Lo que cuesta **todo el renglón**. Al lado dice si va con IVA. |
+| ➕ **Agregar otro…** | Debajo de los renglones | Suma un producto. |
+| 💾 **Guardar orden** | Al final | Según tu configuración, puede decir **Guardar y pedir autorización** o **Guardar y enviar al proveedor**. |
 
 ---
 
 ## 📑 Guía Paso a Paso: ¿Cómo se usa?
 
-### Paso 1: Generar una Orden de Compra
-1. Seleccioná el **Proveedor** de la lista desplegable.
-2. Elegí el **Depósito** receptor.
-3. En la lista de mercaderías, agregá los ítems a pedir con su **Cantidad** y **Precio Unitario**.
-4. Tocá **Guardar y Emitir**.
+### Paso 1: Generar una orden de compra
+1. Tocá **Nueva orden de compra** y elegí el proveedor.
+2. Elegí cada producto **de la lista** que aparece al escribir.
+3. Poné **Cantidad** y revisá la **U.M.**
+4. En **Precio Total**, poné lo que cuesta todo el renglón.
+5. Para sumar productos, tocá **Agregar otro…**
+6. Guardá con el botón del final.
+
+✅ **Quedó bien si:** la orden está en la lista y **Qué sigue** muestra el próximo paso.
+
+⚠️ **Ojo:** no pongas el precio por unidad. Por 10 kilos a $ 1.000 el kilo, va $ 10.000. Si no, los costos quedan mal.
 
 ---
 
@@ -45,4 +50,5 @@ Permite confeccionar una nueva solicitud de pedido formal para enviar a un prove
 
 | ¿Qué te pasa? | ¿Por qué puede ser? | ¿Cómo se soluciona? |
 |---|---|---|
-| El insumo no figura en el desplegable. | La mercadería no fue dada de alta en el catálogo de Compras. | Registrá la mercadería en el módulo de **Mercaderías** antes de hacer la OC. |
+| El producto no figura en la lista. | No está cargado como mercadería. | Crealo en [Mercaderías](/user-guide/mercaderias) antes de hacer la orden. |
+| Al recibir dice «…no tiene una mercadería vinculada». | Se escribió el nombre sin elegirlo de la lista. | Tocá **Vincular mercadería en la OC**. |

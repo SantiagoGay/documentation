@@ -1,14 +1,14 @@
 # Tags
 
-> **Dónde está:** Productos → **Tags**
-> **Para qué sirve:** etiquetas para agrupar y filtrar productos con fines estadísticos.
+> **Dónde está:** Productos → Gestión Avanzada → **Tags**
+> **Para qué sirve:** etiquetas internas para agrupar productos con tu propio criterio, por ejemplo «Sin TACC».
 > **Quién lo usa:** administradores.
 
 ---
 
 ## 🧭 Antes de entrar acá
 
-Los tags no afectan la carta, el precio, la comanda ni el stock. **Sirven únicamente para fines estadísticos** — para poder agrupar y medir productos después en la sección Reportes. Es un módulo chico y opcional.
+Son opcionales: no cambian la carta, el precio, la comanda ni el stock. Para agrupar productos en la carta no uses tags, usá [Categorías](/user-guide/categorias).
 
 ---
 
@@ -16,14 +16,12 @@ Los tags no afectan la carta, el precio, la comanda ni el stock. **Sirven única
 
 ![Listado de Tags](images/productos/47-tags/01-listado.webp)
 
-*"Etiquetas para agrupar y filtrar productos"*
-
 | Columna | Qué es |
 |---|---|
 | **#** | El ID del tag. |
 | **Nombre** | El nombre de la etiqueta. |
 | **Creado** | Fecha de alta. |
-| **Acciones** | ✏️ Editar · 🗑️ Borrar. |
+| **Acciones** | ✏️ Editar · 🗑️ Borrar (pide confirmación). |
 
 ---
 
@@ -31,28 +29,30 @@ Los tags no afectan la carta, el precio, la comanda ni el stock. **Sirven única
 
 ![Formulario Crear Tag](images/productos/47-tags/02-crear-tag.webp)
 
-| Campo | Qué es |
-|---|---|
-| **Nombre** | El nombre del tag. |
-| **Seleccionar los productos que usan este Tag** | Lista con checkbox de **todos** los productos del [Maestro](/user-guide/maestro-de-productos), de cualquier tipo. |
+1. Tocá **Crear Tag**.
+2. Escribí el **Nombre**.
+3. En **Seleccionar los productos que usan este Tag**, tildá los productos. Aparecen todos los del [Maestro](/user-guide/maestro-de-productos).
+4. Tocá **Agregar**.
 
-Se guarda con **Agregar**.
+✅ **Quedó bien si:** el tag aparece en el listado.
 
-> 💡 Un tag también se puede asignar **desde el propio alta del producto**, en el campo Tag del formulario del [Maestro de Productos](/user-guide/maestro-de-productos).
+Para sumar o sacar productos, tocá el lápiz, cambiá los tildes y tocá **Actualizar**.
+
+> 💡 También se asigna desde la ficha de cada producto, en el campo **Tag** del [Maestro de Productos](/user-guide/maestro-de-productos).
 
 ---
 
 ## 🔗 Cómo se conecta con el resto
 
-**Alimenta a:**
-- La sección **Reportes** → agrupación y estadísticas por tag
+**Se asigna y se ve en:**
+- [Maestro de Productos](/user-guide/maestro-de-productos) → el campo **Tag** y la ficha de cada producto
 
 ---
 
 ## ❓ Preguntas frecuentes
 
 **¿Un tag cambia el precio o la visibilidad de un producto?**
-No. Es puramente estadístico, no toca ninguna otra parte del sistema.
+No, no toca ninguna otra parte del sistema.
 
 **¿Un producto puede tener más de un tag?**
-Sí, no hay límite: podés marcarlo en tantos tags como necesites para tus reportes.
+Sí, todos los que necesites.

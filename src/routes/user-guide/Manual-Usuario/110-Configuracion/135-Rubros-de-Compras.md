@@ -1,21 +1,22 @@
 # Rubros de Compras
 
-> **¿Dónde está en el sistema?:** Menú principal → **Configuración** → **Tablas Sistema** → **Rubros de Compras**  
+> **¿Dónde está en el sistema?:** Menú principal → **Configuración** → **Tablas del Sistema** → **Rubros de Compras**  
 > **¿Quién lo usa?:** Compradores y Administradores  
 
 ---
 
 ## 🎯 ¿Qué es y para qué sirve esta pantalla?
 
-Permite administrar las familias de materias primas e insumos comprados a proveedores (ejemplo: *Carnicería, Verdulería, Fiambrería, Lácteos, Bebidas, Desechables*):
+Agrupan lo que comprás y a quién se lo comprás (ejemplo: *Carnicería, Verdulería, Bebidas, Limpieza, Servicios*):
 
-1. **Clasificación de insumos:** Estructura de materias primas para órdenes de compra y control de stock.
+1. **Clasificación de insumos:** Ordenan las mercaderías y los proveedores.
+2. **Carga de facturas:** La **Naturaleza** del rubro le dice al sistema qué proponer al cargar una factura.
 
 ---
 
 ## 🔑 Requisitos para empezar a usarlo
 
-- Tener el permiso de **Configuración de Rubros de Compras** configurado en [Permisos por Rol](/user-guide/permisos-por-rol).
+- Tener el permiso **Compras** (solapa **Operaciones**) con `gestionar_rubros` tildado, en [Permisos por Rol](/user-guide/permisos-por-rol).
 
 ---
 
@@ -23,7 +24,10 @@ Permite administrar las familias de materias primas e insumos comprados a provee
 
 | Botón / Campo | ¿Dónde está? | ¿Qué hace al tocarlo? |
 |---|---|---|
-| ➕ **Nuevo Rubro** | Esquina superior | Registra un nuevo grupo de materias primas. |
+| ➕ **Nuevo Rubro** | Esquina superior | Crea un grupo de compras. |
+| 🏷️ **Naturaleza** | Formulario | **Materia prima**: va al stock y a las recetas. **Insumo operativo**: limpieza, descartables. **Servicio**: luz, gas, abonos. |
+| ✏️ **Edit** | En la fila | Cambia el rubro. |
+| 🗑️ **Delete** | En la fila | Borra el rubro. |
 
 ---
 
@@ -31,8 +35,12 @@ Permite administrar las familias de materias primas e insumos comprados a provee
 
 ### Paso 1: Crear un rubro de compra
 1. Tocá **Nuevo Rubro**.
-2. Escribí el nombre (ejemplo: *Panadería y Pastelería*).
-3. Tocá **Guardar**.
+2. Escribí el **Nombre** (ejemplo: *Panadería y Pastelería*).
+3. Elegí la **Naturaleza**.
+4. Elegí los proveedores que venden eso.
+5. Tocá **Guardar**.
+
+✅ **Quedó bien si:** ves «El rubro se guardó correctamente.»
 
 ---
 
@@ -40,4 +48,5 @@ Permite administrar las familias de materias primas e insumos comprados a provee
 
 | ¿Qué te pasa? | ¿Por qué puede ser? | ¿Cómo se soluciona? |
 |---|---|---|
-| No podés borrar un rubro. | Hay mercaderías asociadas a este rubro. | Reubica las mercaderías en otro rubro antes de borrarlo. |
+| Querés borrar un rubro que se usa. | El sistema no te avisa si tiene mercaderías. | Pasá antes esas mercaderías a otro rubro. |
+| Compraste algo y no tiene rubro. | No se le asignó al cargarlo. | Ponéselo en [Mercaderías sin Rubro](/user-guide/mercaderias-sin-rubro). |
