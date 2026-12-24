@@ -1,38 +1,66 @@
-# Iniciar sesión
+# Cómo Iniciar Sesión
 
-Entrás con tu mail y contraseña, o con un PIN de 4 números en los equipos que comparte el local.
+<div id="iniciar-sesion"></div>
 
-> [!DONDE] En el navegador, `{{SYSTEM_URL}}/login`
+> 🎯 **¿Para qué sirve esto?**  
+> Este es tu primer paso. Necesitás ingresar al sistema para poder usar todas las funciones de PaxaPOS.
 
-## Entrar con mail y contraseña
+## 📍 **Paso 1: Ingresá a la página web**
 
-1. Escribí tu **Email**.
-2. Escribí tu **Contraseña**.
-3. Tocá **Ingresar**.
-4. Si trabajás en más de una organización, tocá la que quieras abrir.
+1. Abrí tu navegador favorito (Chrome, Firefox, Safari, Edge)
+2. En la barra de direcciones, escribí: [**Restodigital.com.ar**](https://restodigital.com.ar)
+3. Presioná **Enter**
 
-> [!LISTO] ves el menú a la izquierda y el nombre de tu local.
+> 💡 **TIP IMPORTANTE:** Agregá esta página a favoritos para acceder más rápido la próxima vez
 
-## Entrar con PIN
+## 📝 **Método 1: Ingresá con tu correo y contraseña**
 
-1. Abrí la dirección propia de tu local: `{{SYSTEM_URL}}/tu-local/login`. Es la misma que ves arriba en el navegador cuando estás adentro.
-2. Tocá **PIN rápido**.
-3. Tocá los 4 números. Entra solo, sin botón.
+Vas a ver una pantalla de ingreso como esta:
 
-Los PIN se crean en [Usuarios con PIN](/user-guide/usuarios-con-pin).
+```
+┌─────────────────────────────┐
+│                             │
+│  Usuario: [____________]    │
+│                             │
+│  Contraseña: [_________]    │
+│                             │
+│  [ Iniciar sesión ]         │
+│                             │
+│  ¿Olvidaste tu contraseña?  │
+└─────────────────────────────┘
+```
 
-## Pasar a otra organización o salir
+1. **En "Usuario":** Escribí el correo electrónico que te dieron
+2. **En "Contraseña":** Escribí tu contraseña (no se ve por seguridad)
+3. Hacé clic en el botón **"Iniciar sesión"**
 
-1. Tocá tu usuario, arriba a la derecha.
-2. Elegí **Cambiar organización** o **Cerrar sesión**.
+## 📱 **Método 2: Ingresá con PIN (Para mozos)**
 
-En un equipo compartido, cerrá siempre la sesión: lo que haga otra persona queda a tu nombre.
+<div id="Usuario-pin"></div>
 
-## Si no podés entrar
+> 💡 **¿Sabías que hay otra forma de ingresar?**  
+> Si tu administrador configuró un **usuario con PIN**, los mozos pueden ingresar de forma más rápida sin recordar usuario y contraseña.
 
-| Qué ves | Por qué pasa | Qué hacer |
-|---|---|---|
-| «Combinación de e-mail / contraseña inválida» | Hay un error de tipeo, o no es esa contraseña | Probá de nuevo o [recuperá la contraseña](/user-guide/recuperar-contrasena) |
-| «Demasiados intentos fallidos» | Hubo 5 errores seguidos. Se frena todo el local, no solo vos | Esperá los minutos que dice. Si seguís probando, la espera sube |
-| No aparece **PIN rápido** | Entraste por la dirección general, o nadie tiene PIN | Usá la dirección de tu local |
-| «La IP no corresponde a la habilitada…» | El PIN está limitado a la conexión del local | Conectate a la red del local |
+### **¿Cómo funciona?**
+
+1. En la pantalla de login, visualiza la opción **"Ingresar con PIN"**
+2. Escribí el **PIN** que te dió tu administrador (ejemplo: 1111)
+3. ¡Listo! Ya estás dentro de PaxaPOS
+
+### **¿Para quién está pensado esto?**
+
+- ✅ **Mozos** que cambian de turno frecuentemente
+- ✅ **Personal temporal** que necesita acceso rápido
+- ✅ **Equipos grandes** donde es difícil recordar credenciales
+
+> 🔗 **¿Querés saber cómo configurar esto?**  
+> Revisá la sección **"Método alternativo - Usuario con PIN"** en [📋 Crear Usuarios](/user-guide?module=21-Crear-Usuarios)
+
+## ✅ **¡Perfecto!**
+
+Si los datos son correctos, vas a ingresar al **panel principal** donde podés empezar a trabajar.
+
+> 🔗 **¿Olvidaste tu contraseña?**  
+> Revisá la guía [🔒 Cómo Recuperar la Contraseña](/user-guide?module=13-Recuperar-contraseña)
+
+---

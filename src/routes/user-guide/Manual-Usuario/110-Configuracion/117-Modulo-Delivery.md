@@ -1,52 +1,45 @@
-# Delivery y pedidos online
+# Módulo Delivery (Pedidos Online)
 
-Tu carta online: el link para tus clientes, cuándo recibís pedidos y cuánto cobrás el envío.
+> **¿Dónde está en el sistema?:** Menú principal → **Configuración** → **Sistema** → **Módulo Delivery**  
+> **¿Quién lo usa?:** Encargados de Delivery y Administradores  
 
-> [!DONDE] Configuración › Configuración general › **Delivery y pedidos online**. Tu organización tiene que tener el módulo de delivery.
+---
 
-## Compartir tu carta
+## 🎯 ¿Qué es y para qué sirve esta pantalla?
 
-1. En **Link de tu carta**, tocá **Copiar** y mandalo.
-2. Para imprimirlo, tocá **Ver QR**.
+Permite configurar las reglas de recepción de pedidos a domicilio y la integración con Mercado Pago Delivery o Pedímelo Online (menu.paxapos.com):
 
-## Empezar a recibir pedidos
+1. **Zonas de cobertura y envíos:** Definición del radio de entrega, costos de envío por zona y monto mínimo de pedido.
+2. **Horarios de recepción:** Apertura y cierre automático de la tienda online de pedidos.
 
-1. En **Modo del catálogo online**, elegí **Activar Pedidos Online**.
-2. Tildá **Delivery abierto**.
-3. Completá **Horario y fechas de atención**.
-4. En **Mozo donde irán ventas por delivery**, elegí un mozo activo.
-5. Tocá **Guardar los cambios**.
+---
 
-> [!LISTO] al abrir el link de tu carta, los productos tienen el botón para comprar.
+## 🔑 Requisitos para empezar a usarlo
 
-## Dejar de recibir pedidos por un rato
+- Tener el permiso de **Configuración de Parámetros de Delivery** configurado en [Permisos por Rol](/user-guide/permisos-por-rol).
 
-1. Destildá **Delivery abierto**.
-2. Tocá **Guardar los cambios**.
+---
 
-Tus clientes ven un aviso de que no se aceptan pedidos.
+## 🎨 Botones y Campos: ¿Qué es cada cosa?
 
-> [!OJO] Cuando se pase el apuro, volvé a tildarlo. No se prende solo.
-
-## Elegir si los pedidos van directo a cocina
-
-En **Cómo entran las comandas que piden tus clientes**:
-
-- **Pendientes**: alguien del local las confirma antes.
-- **Aprobadas**: van directo a cocina.
-
-## Cobrar el envío
-
-1. En **Valor por Km.**, poné cuánto cobrás por kilómetro.
-2. En **Tiempo promedio de demora (segundos)**, poné la demora. 40 minutos son 2400.
-3. Tocá **Guardar los cambios**.
-
-Con varias sucursales, el envío, el radio y el monto mínimo se ajustan en **Sucursales**.
-
-## Si algo no da
-
-| Qué ves | Por qué pasa | Qué hacer |
+| Campo / Botón | ¿Dónde está? | ¿Qué hace al completar / tocar? |
 |---|---|---|
-| La carta se ve pero no deja comprar | Está en **Solo Menú (sin botones para comprar)** | Elegí **Activar Pedidos Online** |
-| Un pedido aparece en **Sin mozo** | El mozo elegido está inactivo | Elegí un mozo activo |
-| El costo de envío no se calcula | Falta el valor por km o la ubicación del local | Cargá **Latitud** y **Longitud** en **Organización**, o en **Sucursales** si tenés varias |
+| 🛵 **Costo de Envío** | Formulario | Establece el valor de la tarifa de delivery. |
+| 🔴 **Pausar Recepción** | Encabezado | Cierra temporalmente la recepción de pedidos si la cocina está colapsada. |
+
+---
+
+## 📑 Guía Paso a Paso: ¿Cómo se usa?
+
+### Paso 1: Configurar tarifa y zona de entrega
+1. Ingresá el **Costo de Envío Base**.
+2. Fijá el **Monto Mínimo de Pedido**.
+3. Tocá **Guardar**.
+
+---
+
+## ⚠️ ¿Qué hacer si algo no sale bien? (Problemas Comunes)
+
+| ¿Qué te pasa? | ¿Por qué puede ser? | ¿Cómo se soluciona? |
+|---|---|---|
+| Los clientes no pueden pedir online. | La tienda está en estado Pausada o fuera de horario. | Desactivá el botón **Pausar Recepción** en el encabezado. |

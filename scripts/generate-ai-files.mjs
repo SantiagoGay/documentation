@@ -9,7 +9,7 @@
  */
 
 import { writeFileSync, existsSync, mkdirSync, readFileSync, readdirSync, unlinkSync } from 'fs';
-import { join, basename, relative } from 'path';
+import { join, basename } from 'path';
 import {
 	fileNameToSlug,
 	findAllMarkdownFiles,
@@ -116,7 +116,7 @@ function generateManifest(processedFiles) {
 			original_md: f.originalMd,
 			title: f.title,
 			slug: fileNameToSlug(f.originalMd),
-			generated_from: relative(join(STATIC_DIR, '..'), f.path),
+			generated_from: f.path,
 		})),
 	};
 

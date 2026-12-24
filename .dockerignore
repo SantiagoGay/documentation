@@ -86,6 +86,7 @@ static/.gitkeep
 # Package manager
 package-lock.json
 yarn.lock
+pnpm-lock.yaml
 
 # Backup files
 *.bak

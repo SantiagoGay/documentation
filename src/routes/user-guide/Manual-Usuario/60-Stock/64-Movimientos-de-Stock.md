@@ -1,31 +1,46 @@
-# Movimientos
+# Movimientos de Stock
 
-Todo lo que subió o bajó el stock. También sirve para cargar una entrada o una salida a mano.
+> **¿Dónde está en el sistema?:** Menú principal → **Stock** → **Movimientos** → **Movimientos**  
+> **¿Quién lo usa?:** Depósito, Encargados de Salón y Cocina  
 
-> [!DONDE] Stock › Movimientos › **Movimientos**
+---
 
-> [!DATO] Es la pantalla anterior. La ves si en **Stock** te aparecen varias opciones. Si te aparece una sola, usá [Ver y deshacer movimientos](/user-guide/ver-y-deshacer-movimientos).
+## 🎯 ¿Qué es y para qué sirve esta pantalla?
 
-## Buscar un movimiento
+Permite registrar traspasos de mercadería entre depósitos (ejemplo: *del Depósito Central a la Barra*) o realizar ajustes de inventario manuales:
 
-1. Escribí el producto en **Buscar**.
-2. Tocá el botón **Buscar**.
+1. **Traspasos internos:** Transferencia de productos e insumos entre diferentes depósitos o sectores del local.
+2. **Ajustes manuales:** Correcciones por inventario físico o roturas.
 
-Para llevarlo a una planilla, tocá **Descargar Excel**.
+---
 
-## Cargar una entrada o una salida
+## 🔑 Requisitos para empezar a usarlo
 
-1. Tocá **Agregar Movimiento de Stock**.
-2. Poné la cantidad.
-3. Elegí **ALTA** si entró o **BAJA** si salió. Viene en **ALTA**.
-4. En **Descripción**, poné el motivo.
-5. Elegí el producto.
-6. Tocá **Guardar**.
+- Poseer el permiso de **Registro de Traspasos y Ajustes de Stock** configurado en [Permisos por Rol](/user-guide/permisos-por-rol).
 
-> [!LISTO] el movimiento queda primero en la lista.
+---
 
-> [!OJO] No lo uses con un subproducto que tiene receta: **ALTA** y **BAJA** le descuentan también los ingredientes. Si se tiró, cargá un [desperdicio](/user-guide/desperdicios). Si la cantidad está mal, [contalo](/user-guide/stock-subproductos#contar-lo-que-queda).
+## 🎨 Botones y Campos: ¿Qué es cada cosa?
 
-## Pasar mercadería a otro depósito
+| Botón / Campo | ¿Dónde está? | ¿Qué hace al tocarlo / completarlo? |
+|---|---|---|
+| 🔄 **Nuevo Movimiento** | Esquina superior | Abre el panel para registrar un movimiento de mercadería. |
+| ➡️ **Depósito Origen / Destino** | Formulario de movimiento | Selecciona los depósitos entre los cuales se transfiere la mercadería. |
 
-No hay traspaso en un solo paso. Cargá una **BAJA** en el depósito de origen y un **ALTA** en el de destino. La mercadería tiene que estar sumada en los dos.
+---
+
+## 📑 Guía Paso a Paso: ¿Cómo se usa?
+
+### Paso 1: Hacer un traspaso de depósito a barra
+1. Tocá **Nuevo Movimiento**.
+2. Seleccioná **Depósito Origen** (*Depósito General*) y **Depósito Destino** (*Barra*).
+3. Agregá los productos y cantidades enviadas (ejemplo: *12 Botellas de Vino*).
+4. Tocá **Confirmar Movimiento**.
+
+---
+
+## ⚠️ ¿Qué hacer si algo no sale bien? (Problemas Comunes)
+
+| ¿Qué te pasa? | ¿Por qué puede ser? | ¿Cómo se soluciona? |
+|---|---|---|
+| El depósito origen no tiene suficiente stock. | El saldo no fue ingresado previamente al depósito origen. | Verificá que el insumo esté cargado en el depósito de origen antes de traspasarlo. |

@@ -1,31 +1,42 @@
-# Stock Subproductos
+# Stock de Subproductos
 
-Lo que elaborás vos (masas, salsas, rellenos) y cuánto queda hecho de cada uno.
+> **¿Dónde está en el sistema?:** Menú principal → **Stock** → **Inventario** → **Stock Subproductos**  
+> **¿Quién lo usa?:** Chefs y Encargados de Producción  
 
-> [!DONDE] Stock › Inventario › **Stock Subproductos**
+---
 
-> [!DATO] Es la pantalla anterior. La ves si en **Stock** te aparecen varias opciones. Si te aparece una sola, usá [Stock](/user-guide/stock).
+## 🎯 ¿Qué es y para qué sirve esta pantalla?
 
-## Sumar un subproducto
+Muestra el stock de las preparaciones elaboradas previamente en la cocina o centro de producción (ejemplo: *Salsas listas, Masa para empanadas, Porciones de carne cortadas*):
 
-1. Tocá **Stockear Subproducto**.
-2. Elegí el subproducto y el depósito.
-3. Poné cuánto hay hecho hoy.
-4. Tocá **Guardar**.
+1. **Control de producción propia:** Existencias de productos semi-elaborados disponibles para el servicio.
 
-> [!LISTO] aparece en la lista con esa cantidad.
+---
 
-> [!OJO] Sumalo solo si vas a anotar cada tanda en [Producción Subproductos](/user-guide/produccion-subproductos). Si no, dejalo afuera: al vender bajan sus ingredientes.
+## 🔑 Requisitos para empezar a usarlo
 
-## Contar lo que queda
+- Tener el permiso de **Control de Stock de Subproductos** configurado en [Permisos por Rol](/user-guide/permisos-por-rol).
 
-1. En la fila, tocá **reinicializar**.
-2. En **Cantidad Actual en Stock**, poné lo que hay.
-3. Tocá **Guardar**.
+---
 
-## Si algo no da
+## 🎨 Botones y Pantallas: ¿Qué es cada cosa?
 
-| Qué ves | Por qué pasa | Qué hacer |
+| Botón / Campo | ¿Dónde está? | ¿Qué hace al tocarlo? |
 |---|---|---|
-| Está siempre en negativo | Se vende, pero nadie anota las tandas | Anotá cada tanda |
-| No aparece para sumar | Ya está bajo control, o tiene mercadería cargada | Buscalo en la lista o en [Stock Mercaderías](/user-guide/stock-mercaderias) |
+| 👩‍🍳 **Registrar Producción** | Encabezado | Registra un nuevo lote elaborado produciendo descuento en materias primas. |
+
+---
+
+## 📑 Guía Paso a Paso: ¿Cómo se usa?
+
+### Paso 1: Verificar disponibilidad de producciones
+1. Buscá el preparado en la lista.
+2. Comprobá las porciones o litros listos en heladera/freezer.
+
+---
+
+## ⚠️ ¿Qué hacer si algo no sale bien? (Problemas Comunes)
+
+| ¿Qué te pasa? | ¿Por qué puede ser? | ¿Cómo se soluciona? |
+|---|---|---|
+| No coincide la producción física con la registrada. | Se cocinó una tanda sin registrar la orden de producción. | Registrá la tanda desde **Producción de Subproductos**. |

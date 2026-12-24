@@ -1,46 +1,58 @@
-# Configuración › Cobros
+# Configuracion de Procesadores de Pago
 
-Conectás las cuentas para cobrar con QR, link de pago o terminal, y elegís cuál se usa en cada caso.
+> **Ubicacion en el sistema:** Menu principal → **Medios de Pago** → **Configuracion de Procesadores**  
+> **Usuarios habilitados:** Administradores del Comercio
 
-> [!DONDE] Cobros electrónicos › **Configuración › Cobros**
+---
 
-Por defecto, los botones los ven solo el encargado y el dueño.
+## Descripcion General
 
-## Conectar MercadoPago
+Este modulo permite vincular y configurar las pasarelas y procesadores de pago digitales disponibles en el sistema, incluyendo Prisma Payway, Mercado Pago y Macro Click de Pagos. Desde aqui el administrador gestiona las credenciales de acceso a cada plataforma, habilitando al comercio para recibir cobros integrados directamente desde la pantalla de venta.
 
-Lo hace el dueño. No hay que copiar claves.
+La configuracion de procesadores es el paso previo e indispensable para que los cajeros puedan operar con medios de pago electronicos. Sin las credenciales correctamente ingresadas y el procesador activo, las terminales y las pasarelas QR no podran comunicarse con las entidades financieras correspondientes.
 
-1. En **Cuentas conectadas**, junto a MercadoPago, tocá **Conectar**.
-2. Tocá **Conectar con MercadoPago**.
-3. Entrá con tu usuario de MercadoPago y autorizá.
+Cada procesador opera de forma independiente y puede activarse o desactivarse segun las necesidades del comercio, permitiendo habilitar unicamente los canales de cobro que se encuentren contratados y operativos en el local.
 
-> [!LISTO] al volver, la pantalla dice **Cuenta conectada**.
+---
 
-Si te muestra varias cuentas, elegí una y tocá **Guardar elección**.
+## Requisitos Previos
 
-## Conectar Payway o Banco Macro
+- Contar con el permiso de Configuracion de Pasarelas de Pago asignado al usuario.
+- Tener a disposicion las credenciales otorgadas por la entidad financiera o proveedor del procesador (API Keys, Secret Tokens u otros parametros de acceso).
 
-1. En **Cuentas conectadas**, tocá **Configurar** junto al nombre.
-2. Cargá los datos que te dio la empresa.
-3. Tocá **Guardar Configuración**.
+---
 
-En Payway, son el **Ambiente**, la **Public Key** y la **Secret Key**. Para cobrar de verdad, el ambiente es Producción.
+## Guia de Uso
 
-## Elegir con qué se cobra cada canal
+### Activar y configurar un procesador de pago
 
-Conectar la cuenta no alcanza: sin este paso no se cobra.
+1. Ingresar al modulo desde Menu principal → **Medios de Pago** → **Configuracion de Procesadores**.
+2. Localizar el procesador deseado en la lista (por ejemplo: Payway, Mercado Pago o Macro Click).
+3. Tocar el boton **Configurar** correspondiente al procesador seleccionado.
+4. Ingresar las credenciales proporcionadas por la entidad financiera, tales como API Key, Secret Token u otros campos requeridos.
+5. Tocar **Guardar Cambios** para que el sistema registre y valide las credenciales ingresadas.
+6. Verificar que el procesador quede marcado como activo en la columna de Estado.
 
-1. Tocá **Cambiar procesador por canal**.
-2. Elegí el procesador en **Cobro con QR**, **Link de Pago** y **Terminal SmartPOS**.
-3. En lo que no uses, dejá **Deshabilitado**.
-4. Tocá **Guardar Configuración**.
+### Desactivar un procesador de pago
 
-> [!LISTO] en **Procesador por canal**, el canal dice **Listo**.
+1. Localizar el procesador en la lista de procesadores configurados.
+2. Usar el toggle de la columna **Estado** para cambiarlo de Activo a Inactivo.
+3. El procesador dejara de aparecer como opcion disponible en la pantalla de cobro de forma inmediata.
 
-## Si algo no da
+---
 
-| Qué ves | Por qué pasa | Qué hacer |
-|---|---|---|
-| El canal dice **Sin asignar** | No elegiste procesador | Elegilo en **Cambiar procesador por canal** |
-| No está **Conectar con MercadoPago** | Solo la conecta el dueño | Pedíselo |
-| Los cobros con QR no suman en la caja | No son efectivo | Es normal: miralos en [Cobros](/user-guide/cobros) |
+## Acciones Disponibles
+
+| Accion | Descripcion |
+|---|---|
+| **Configurar** | Abre el panel de ingreso de credenciales del procesador seleccionado, donde se cargan las API Keys, Secret Tokens y demas parametros requeridos por la entidad financiera. |
+| **Activar / Desactivar** | Habilita o deshabilita el procesador en la pantalla de cobro sin eliminar las credenciales ya ingresadas. |
+
+---
+
+## Resolucion de Problemas
+
+| Situacion | Solucion |
+|---|---|
+| Las credenciales ingresadas generan error de autenticacion. | Verificar que las claves hayan sido copiadas correctamente y sin espacios adicionales. Ingresar al portal web del proveedor para confirmar que las credenciales esten vigentes y no hayan sido regeneradas. |
+| El procesador figura como activo pero no aparece en la pantalla de cobro. | Cerrar sesion y volver a ingresar al sistema. Si el problema persiste, verificar que el rol del cajero tenga habilitado el medio de pago correspondiente en la configuracion de perfiles de usuario. |

@@ -1,35 +1,78 @@
-# Productos más vendidos
+# Productos Más Vendidos (Ranking ABC)
 
-El ranking de lo que más se vende y lo que más plata deja, con una letra para decidir rápido.
+> **Ubicación en el sistema:** Menú principal → **Reportes** → **Análisis Ventas** → **Más Vendidos**  
+> **Perfil de usuario:** Chefs Ejecutivos, Encargados de Carta, Jefes de Compras y Gerentes  
 
-> [!DONDE] Reportes › Ventas › **Productos más vendidos**. Hace falta el permiso **Reportes Básicos**. Los importes piden además **Números y Montos**.
+---
 
-## Ver el ranking
+## ¿Qué es y para qué sirve esta pantalla?
 
-1. Elegí **Cálculo por Ventas** (plata) o **Cálculo por Unidades** (cantidad).
-2. Elegí las fechas. De entrada muestra los últimos 7 días.
-3. Tocá **Filtrar**.
+La pantalla de **Productos Más Vendidos** genera el ranking cuantitativo y financiero de todos los artículos de la carta comercial comercializados en el negocio:
 
-Para bajarlo, tocá **Descargar Excel**. Los demás filtros son opcionales: mozo, usuario, producto, categorías y tags.
+1. **Ingeniería de Menú y Matriz ABC:** Clasifica los platos y bebidas según su volumen de salida y aporte a la facturación, permitiendo identificar claramente:
+   - **Productos Estrella:** Artículos de alta rotación y alto margen/recaudación.
+   - **Productos Caballo de Batalla:** Artículos muy populares de venta masiva.
+   - **Rompecabezas / Oportunidades:** Artículos de alto precio pero baja salida.
+   - **Platos de Baja Rotación (Perros):** Artículos con escasa demanda que inmovilizan stock o generan mermas en cocina.
+2. **Optimización de compras y producción:** Ayuda al área de cocina y compras a planificar los volúmenes de insumos y materias primas requeridos con base en la demanda real.
+3. **Decisiones de precios y promociones:** Brinda fundamentos estadísticos para actualizar la carta, discontinuar artículos o diseñar combos promocionales.
 
-> [!LISTO] arriba dice cuántos días hay en el rango y la tabla empieza por el más vendido.
+---
 
-## Decidir con la letra
+## Requisitos para empezar a usarlo
 
-| Letra | Qué quiere decir | Qué hacer |
+- Tener catalogados los artículos en [Menú](/user-guide/menu) y [Categorías](/user-guide/categorias).
+- Contar con el permiso de **Consulta de Ranking de Productos Más Vendidos** configurado en [Permisos por Rol](/user-guide/permisos-por-rol).
+- Que existan ventas cerradas en el período de análisis.
+
+---
+
+## Botones, Filtros y Métricas: ¿Qué es cada cosa?
+
+| Elemento / Filtro | Ubicación | Función |
 |---|---|---|
-| **A** | Junta el 70 % de las ventas | Que no falte nunca |
-| **B** | El 20 % que sigue | Mantenelo |
-| **C** | El último 10 % | Revisá si vale la pena tenerlo |
+| **Filtro Rango de Fechas** | Encabezado superior | Delimita el período de tiempo a evaluar (semanal, mensual o personalizado). |
+| **Filtro Categoría / Familia** | Encabezado | Permite segmentar el ranking por grupos específicos (ejemplo: *Entradas*, *Platos Principales*, *Bebidas con Alcohol*, *Postres*). |
+| **Ordenar por Unidades / Recaudación** | Encabezado | Alterna el criterio de ordenamiento entre mayor cantidad de unidades vendidas o mayor volumen de dinero recaudado. |
+| **Columna Posición / Ranking** | Tabla principal | Número de orden del producto en la clasificación general. |
+| **Columna Producto** | Tabla principal | Denominación comercial del artículo en la carta. |
+| **Columna Categoría** | Tabla principal | Grupo o familia a la que pertenece el producto. |
+| **Columna Unidades Vendidas** | Tabla principal | Cantidad de porciones, platos o botellas expedidas. |
+| **Columna Recaudación Total** | Tabla principal | Importe total generado por las ventas de ese artículo. |
+| **Columna Participación (%)** | Tabla principal | Porcentaje que representa respecto a la venta total de la categoría o del local. |
+| **Exportar Planilla** | Esquina superior | Descarga el ranking completo en formato Excel. |
 
-Más abajo está la lista de **Productos sin ventas en este período**.
+---
 
-> [!OJO] Sin receta o sin precio de compra, el **Margen %** da más alto de lo real. Cargá primero la [receta](/user-guide/recetas).
+## Guía Paso a Paso: ¿Cómo se usa?
 
-## Si algo no da
+### Paso 1: Establecer los criterios de búsqueda
+1. Ingresá a **Reportes** → **Análisis Ventas** → **Más Vendidos**.
+2. Elegí el rango de fechas que deseás estudiar (por ejemplo, el último mes de actividad).
+3. Si necesitás auditar una categoría puntual (como *Coctelería* o *Pastas*), seleccioná la familia correspondiente.
 
-| Qué ves | Por qué pasa | Qué hacer |
+### Paso 2: Evaluar por Unidades vs Recaudación
+1. Seleccioná **Ordenar por Unidades** para conocer los platos más populares y pedidos por los comensales.
+2. Cambiá a **Ordenar por Recaudación** para verificar qué productos generan el mayor ingreso económico neto al establecimiento.
+3. Identificá los productos ubicados en el fondo de la tabla para analizar su permanencia o rediseño en la carta.
+
+### Paso 3: Descargar y compartir el reporte
+1. Hacé clic en **Exportar Excel**.
+2. Compartí los resultados con el equipo de cocina para coordinar la preparación de mise en place y pedidos a proveedores.
+
+---
+
+## Consejos de Gestión y Buenas Prácticas
+
+- **Revisión estacional de carta:** Realizá una auditoría mensual del ranking para retirar platos sin demanda y dar visibilidad a sugerencias de temporada.
+- **Negociación por volumen:** Utilizá el total de unidades vendidas de tus platos estrella para negociar descuentos por escala con tus proveedores habituales de insumos.
+
+---
+
+## ¿Qué hacer si algo no sale bien? (Problemas Comunes)
+
+| Situación | Causa Posible | Solución |
 |---|---|---|
-| El total no iguala a las ventas | No incluye el cubierto ni el envío | Para el total, usá el [Tablero General](/user-guide/tablero-general) |
-| Un producto dice **+variante** | También se vendió dentro de otro producto | Es correcto: suma las dos formas |
-| No ves los importes | Falta el permiso **Números y Montos** | Pedilo a quien administra los usuarios |
+| Un producto nuevo o tradicional no figura en el ranking. | No registró ninguna venta en el rango de fechas seleccionado o fue vendido bajo otro código/variante. | Ampliá el rango de fechas del filtro o verificá que no haya sido comercializado dentro de un combo o menú del día. |
+| Las unidades vendidas no coinciden con las bajas de stock. | No se realizaron los descargos automáticos de recetas o hubo desperdicios/mermas no asociadas a tickets de venta. | Revisá las fichas técnicas en [Recetas](/user-guide/recetas) y los movimientos en [Desperdicios](/user-guide/desperdicios). |
+| Figuran productos dados de baja en el menú. | Se vendieron previamente durante el período histórico que estás consultando. | El reporte respeta las operaciones reales ejecutadas en esas fechas. |

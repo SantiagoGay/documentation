@@ -1,32 +1,45 @@
-# Producción Subproductos
+# Producción de Subproductos
 
-Anotá cada tanda que hacés: sube el subproducto y bajan los ingredientes de su receta.
+> **¿Dónde está en el sistema?:** Menú principal → **Stock** → **Movimientos** → **Producción Subproductos**  
+> **¿Quién lo usa?:** Chefs y Encargados de Cocina  
 
-> [!DONDE] Stock › Movimientos › **Producción Subproductos**
+---
 
-> [!DATO] Es la pantalla anterior. La ves si en **Stock** te aparecen varias opciones. Si te aparece una sola, usá [Producir un elaborado](/user-guide/producir-un-elaborado).
+## 🎯 ¿Qué es y para qué sirve esta pantalla?
 
-## Dejarlo listo la primera vez
+Permite declarar lotes de producción elaborados en la cocina (ejemplo: *Cocinados 10 Litros de Tuco*):
 
-1. Cargá la [receta](/user-guide/recetas) del subproducto.
-2. Sumalo en [Stock Subproductos](/user-guide/stock-subproductos#sumar-un-subproducto).
-3. Sumá sus ingredientes en [Stock Mercaderías](/user-guide/stock-mercaderias#sumar-una-mercaderia).
+1. **Transformación de insumos:** Descuenta automáticamente del stock las materias primas utilizadas e incrementa el stock del subproducto terminado.
 
-## Anotar una tanda
+---
 
-1. Tocá **Agregar Lote de Producción**.
-2. Poné la cantidad que salió. Si hiciste 10 kilos de masa, es 10.
-3. Elegí el subproducto.
-4. Tocá **Guardar**.
+## 🔑 Requisitos para empezar a usarlo
 
-> [!LISTO] la tanda aparece en la lista con un **+** y la cantidad.
+- Tener armadas las recetas de subproductos en el módulo de Productos.
+- Tener el permiso de **Declaración de Producción en Cocina** configurado en [Permisos por Rol](/user-guide/permisos-por-rol).
 
-La descripción es opcional.
+---
 
-## Si algo no da
+## 🎨 Botones y Campos: ¿Qué es cada cosa?
 
-| Qué ves | Por qué pasa | Qué hacer |
+| Campo / Botón | ¿Dónde está? | ¿Qué hace al tocarlo / completarlo? |
 |---|---|---|
-| No encuentro el subproducto | No está bajo control | Sumalo en Stock Subproductos |
-| Subió el subproducto y no bajó un ingrediente | Ese ingrediente no está bajo control | Sumalo en Stock Mercaderías |
-| Un ingrediente quedó en negativo | Figuraba menos de lo que usaste | Contá ese ingrediente |
+| 🍳 **Registrar Tanda** | Formulario principal | Inicia la declaración de elaboración de un preparado. |
+| 🔢 **Cantidad Elaborada** | Campo de formulario | Especifica las unidades, kilos o litros producidos. |
+
+---
+
+## 📑 Guía Paso a Paso: ¿Cómo se usa?
+
+### Paso 1: Declarar una tanda de cocina
+1. Seleccioná el **Subproducto** preparado (ejemplo: *Salsa Boloñesa*).
+2. Ingresá la **Cantidad Elaborada** (ejemplo: 5 Litros).
+3. Tocá **Confirmar Producción**.
+
+---
+
+## ⚠️ ¿Qué hacer si algo no sale bien? (Problemas Comunes)
+
+| ¿Qué te pasa? | ¿Por qué puede ser? | ¿Cómo se soluciona? |
+|---|---|---|
+| Da error de materias primas insuficientes. | No hay suficiente stock de insumos básicos en la cocina. | Ingresá la compra o realiza el traspaso de insumos faltantes antes de producir. |

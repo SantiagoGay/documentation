@@ -1,22 +1,44 @@
 # Resumen de Stock
 
-Cuánto hay de cada mercadería y qué está por debajo del mínimo. Es solo para mirar.
+> **¿Dónde está en el sistema?:** Menú principal → **Stock** → **Inventario** → **Resumen de Stock**  
+> **¿Quién lo usa?:** Encargados de Depósito, Chefs y Administradores  
 
-> [!DONDE] Stock › Inventario › **Resumen de Stock**
+---
 
-> [!DATO] Es la pantalla anterior. La ves si en **Stock** te aparecen varias opciones. Si te aparece una sola, usá [Stock](/user-guide/stock).
+## 🎯 ¿Qué es y para qué sirve esta pantalla?
 
-## Ver qué falta
+Muestra el estado general consolidado del inventario de productos e insumos en todos los depósitos del local:
 
-1. Mirá **Alertas Stock Bajo**: dice cuántos productos están bajo el mínimo.
-2. Más abajo, en **Productos con Stock Bajo**, está la lista con lo que hay y cuánto falta.
+1. **Visión global de existencias:** Cantidades disponibles, punto de pedido y alertas de faltante.
+2. **Alertas de stock crítico:** Destaca en rojo aquellos artículos cuyo stock está por debajo del mínimo establecido.
 
-Solo avisa de los productos que tienen un mínimo cargado. Se carga en [Stock Mercaderías](/user-guide/stock-mercaderias#cargar-el-minimo).
+---
 
-## Buscar un producto
+## 🔑 Requisitos para empezar a usarlo
 
-Escribí el nombre en **Buscar por nombre de producto...**. Si no aparece, no está bajo control: [sumalo](/user-guide/stock-mercaderias#sumar-una-mercaderia).
+- Poseer el permiso de **Consulta de Resumen de Inventario** configurado en [Permisos por Rol](/user-guide/permisos-por-rol).
 
-## Corregir una cantidad
+---
 
-Desde acá no se puede. [Contá la mercadería](/user-guide/stock-mercaderias#contar) en **Stock Mercaderías**.
+## 🎨 Botones y Filtros: ¿Qué es cada cosa?
+
+| Botón / Filtro | ¿Dónde está? | ¿Qué hace al tocarlo? |
+|---|---|---|
+| 🏢 **Filtro Depósito** | Encabezado | Muestra el stock correspondiente a un depósito en particular. |
+| ⚠️ **Ver solo Críticos** | Barra superior | Filtra la pantalla mostrando únicamente los artículos que requieren compra urgente. |
+
+---
+
+## 📑 Guía Paso a Paso: ¿Cómo se usa?
+
+### Paso 1: Controlar insumos faltantes
+1. Tocá el filtro **Ver solo Críticos**.
+2. Revisá la lista de productos destacados para preparar la orden de compra.
+
+---
+
+## ⚠️ ¿Qué hacer si algo no sale bien? (Problemas Comunes)
+
+| ¿Qué te pasa? | ¿Por qué puede ser? | ¿Cómo se soluciona? |
+|---|---|---|
+| El stock físico en cocina no coincide con el del sistema. | Faltó registrar un movimiento, mermas o desperdicios. | Realizá un ajuste de inventario desde el módulo de **Movimientos de Stock**. |

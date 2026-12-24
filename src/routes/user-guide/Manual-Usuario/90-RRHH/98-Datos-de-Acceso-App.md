@@ -1,24 +1,43 @@
-# Datos de Acceso a la App
+# Datos de Acceso App de Fichaje
 
-El PIN para usar la app de fichaje en la tablet del local. Ahí el personal marca la entrada y la salida.
+> **¿Dónde está en el sistema?:** Menú principal → **RRHH** → **General** → **Datos de Acceso App**  
+> **¿Quién lo usa?:** Administradores de RRHH  
 
-> [!DONDE] RRHH › **Datos de Acceso a la App**
+---
 
-## Preparar la tablet para fichar
+## 🎯 ¿Qué es y para qué sirve esta pantalla?
 
-1. Abrí esta pantalla y anotá el PIN.
-2. En la tablet, entrá a la dirección web que figura debajo del PIN.
-3. Escribí el PIN.
+Muestra los códigos QR y credenciales de conexión para vincular tablets o teléfonos móviles con la aplicación móvil de fichaje por reconocimiento facial:
 
-> [!LISTO] la app carga los empleados de tu local.
+1. **Vincular dispositivos de fichaje:** Escaneo de código QR para autorizar a una tablet colocada en el ingreso al local.
 
-El PIN es del local, no de cada persona: es el mismo para todos. Si tenés varias sucursales, cada una tiene el suyo.
+---
 
-No es el mismo que el de [Usuarios con PIN](/user-guide/usuarios-con-pin), que sirve para entrar al sistema.
+## 🔑 Requisitos para empezar a usarlo
 
-## Si algo no da
+- Tener el permiso de **Vincular Dispositivos de Fichaje Facial** configurado en [Permisos por Rol](/user-guide/permisos-por-rol).
 
-| Qué ves | Por qué pasa | Qué hacer |
+---
+
+## 🎨 Botones y Pantallas: ¿Qué es cada cosa?
+
+| Botón / Campo | ¿Dónde está? | ¿Qué hace al tocarlo? |
 |---|---|---|
-| Faltan empleados o son de otro lado | Usaste el PIN de otra sucursal | Entrá a la sucursal correcta y copiá su PIN |
-| Una persona no aparece | No está cargada, o está de baja | Revisala en [Empleados](/user-guide/empleados) |
+| 📱 **Generar QR de Conexión** | Encabezado | Muestra el código QR para escanear con la cámara del dispositivo móvil. |
+
+---
+
+## 📑 Guía Paso a Paso: ¿Cómo se usa?
+
+### Paso 1: Configurar una tablet de fichaje
+1. Abrí la app móvil de fichaje en la tablet.
+2. Tocá **Generar QR de Conexión** en la pantalla del sistema.
+3. Escaneá el código QR con la tablet.
+
+---
+
+## ⚠️ ¿Qué hacer si algo no sale bien? (Problemas Comunes)
+
+| ¿Qué te pasa? | ¿Por qué puede ser? | ¿Cómo se soluciona? |
+|---|---|---|
+| La tablet no lee el código QR. | Brillo de pantalla bajo o reflejo sobre el monitor. | Aumentá el brillo de la pantalla y volvé a enfocar la cámara. |

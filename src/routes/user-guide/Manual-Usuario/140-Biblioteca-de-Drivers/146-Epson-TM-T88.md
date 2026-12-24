@@ -1,46 +1,45 @@
 # Epson TM-T88V
 
-Cómo instalar en Windows la comandera Epson TM-T88V conectada por USB.
+En el [siguiente enlace](https://support.epson.net/setupnavi/?PINF=swlist&OSC=WS&LG2=ES&MKN=TM-T88V) podrás descargar el driver (controlador) de la impresora de comandas marca Epson modelo TM-T88V.
 
-> [!DONDE] En la PC con Windows donde está enchufada la impresora.
+✅ Paso 1: Aceptar licencia
+Una vez allí:
 
-> [!DATO] Si está conectada por cable de red, no instales nada: cargala por su IP en [Impresoras](/user-guide/impresoras).
+Marcar la casilla 'Aceptar la licencia de software'.
 
-## Bajar el driver
+![Imagen](images/Epson-t88/1-install.webp)
 
-1. Abrí la [página de Epson para la TM-T88V](https://support.epson.net/setupnavi/?PINF=swlist&OSC=WS&LG2=ES&MKN=TM-T88V).
-2. Tildá **Aceptar la licencia del software**.
+✅ Paso 2: Buscar y descargar el driver
+En el listado buscar 'EPSON Advanced Printer Driver 5 for TM-T88V (English model) (Windows)'.
 
-   ![Acuerdo de licencia de Epson con la casilla para aceptarlo abajo](images/Epson-t88/1-install.webp)
+Hacer clic en 'Descargar'.
 
-3. Buscá **EPSON Advanced Printer Driver 5 for TM-T88V (English model) (Windows)** y tocá **Descargar**.
+![Imagen](images/Epson-t88/2-select.webp)
 
-   ![Fila del driver con el botón Descargar](images/Epson-t88/2-select.webp)
+✅ Paso 3: Abrir el instalador
+Selecciona el ícono de 'Descargas' en tu navegador y haz clic en ''Mostrar en carpeta' para abrir el archivo del instalador.
 
-## Instalarlo
+![Imagen](images/Epson-t88/3-download.webp)
 
-1. Abrí el archivo desde las descargas del navegador y tocá **Next**.
+✅ Paso 4: Iniciar instalación
+Abre el instalador, y haz clic en 'Next'.
+![Imagen](images/Epson-t88/4-page.webp)
 
-   ![Primera ventana del instalador de Epson](images/Epson-t88/4-page.webp)
+Haz clic en Agree y luego clic en 'Install'.
+![Imagen](images/Epson-t88/5-install.webp)
 
-2. Marcá **Agree** y tocá **Install**.
+✅ Paso 5: Continuar instalación
+Haz clic en 'Next'.
+![Imagen](images/Epson-t88/6-finish.webp)
 
-   ![Licencia del instalador con Agree marcado](images/Epson-t88/5-install.webp)
+✅ Paso 6: Configurar la impresora
+Se abrirá la siguiente ventana de configuración de impresora, En 'Port Type' haz clic en el desplegable y selecciona 'USB', luego haz clic en 'Set as Default Printer'
+![Imagen](images/Epson-t88/7-port.webp)
 
-3. Conectá la impresora, prendela y tocá **Next**.
+✅ Paso 7: Finalizar configuración
+Haz clic en 'Next'.
 
-   ![Ventana que avisa que la impresora está lista para registrarse](images/Epson-t88/6-finish.webp)
+![Imagen](images/Epson-t88/8-default.webp)
 
-## Elegir el puerto USB
-
-1. En **Port Type**, elegí **USB**.
-2. Tildá **Set as Default Printer**.
-3. Tocá **Save Settings**.
-
-   ![Configuración con USB elegido, la impresora como predeterminada y Save Settings señalado](images/Epson-t88/7-port.webp)
-
-4. Tocá **Next**.
-
-   ![La impresora figura como Installed y el botón Next está señalado](images/Epson-t88/8-default.webp)
-
-> [!LISTO] arriba, la impresora figura como «Installed». Ahora [cargala en el sistema](/user-guide/impresoras#agregar-una-impresora) con ese mismo nombre.
+✅ ¡Listo!
+Tu impresora Epson TM-T88V ya está instalada correctamente en tu computadora.

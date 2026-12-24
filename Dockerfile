@@ -3,11 +3,12 @@ FROM node:22-alpine AS builder
 
 WORKDIR /app
 
-RUN npm install -g pnpm
+# Actualizar npm y verificar instalación
+RUN npm install -g npm@latest patch-package && npm --version
 
 # Copiar archivos de dependencias
-COPY package.json pnpm-lock.yaml pnpm-workspace.yaml .npmrc ./
-RUN pnpm install --frozen-lockfile
+COPY package*.json ./
+RUN npm install
 
 # Copiar codigo fuente
 COPY . .
@@ -16,7 +17,7 @@ COPY . .
 RUN DOCKER_BUILD=true node scripts/generate-config.mjs
 
 # Build generico (sin variables de entorno)
-RUN pnpm run build
+RUN npm run build
 
 # Etapa final con nginx
 FROM nginx:1.27-alpine3.20

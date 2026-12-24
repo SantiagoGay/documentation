@@ -1,46 +1,84 @@
 # Sub-Productos (Elaborados)
 
-Lo que hacés vos y no vendés suelto: masas, salsas, rellenos. También aparecen acá las opciones de las variantes.
+> **Dónde está:** Productos → **Sub-Productos (Elaborados)**
+> **Para qué sirve:** listado de los productos que elaborás internamente — con stock y costo propio — en vez de comprarlos hechos.
+> **Quién lo usa:** encargados de cocina, administradores.
 
-> [!DONDE] Productos › **Sub-Productos (Elaborados)**
+---
 
-## Crear un subproducto
+## 🧭 Antes de entrar acá
 
-Se crea en otra pantalla.
+Esta pantalla es una **vista filtrada del [Maestro de Productos](/user-guide/maestro-de-productos)**: muestra solo los que son de tipo SUBPRODUCTO. Para crear uno nuevo, andá al Maestro y usá **Crear Nuevo Producto** — acá no hay alta propia.
 
-1. Entrá a Productos › [Maestro de Productos](/user-guide/maestro-de-productos).
-2. Tocá **Crear Nuevo Producto**.
-3. Escribí el **Nombre**.
-4. En **Contás el stock por**, elegí la unidad. Para una masa, **Kilo**.
-5. Tocá **Agregar**.
+---
 
-> [!LISTO] aparece en la lista de **Sub-Productos (Elaborados)**.
+## 📋 El listado
 
-Si después lo ponés en el menú o le cargás una mercadería, sale de esta lista.
+![Listado de Sub-Productos](images/productos/45-subproductos/01-listado.webp)
 
-## Cargarle la receta
+*"Productos no vendibles: opciones de variantes e ingredientes elaborados"*
 
-1. En la fila, tocá el ícono de lista, **Crear Receta**.
-2. Poné cuánto sale de una tanda. Si salen 10 kilos, poné 10.
-3. Cargá los ingredientes y tocá **Guardar**.
+### Las columnas
 
-El paso a paso está en [Recetas](/user-guide/recetas#crear-una-receta).
+| Columna | Qué es |
+|---|---|
+| **Nombre Interno** | El nombre del subproducto. |
+| **En Variantes** ① | El nombre de la [variante](/user-guide/variantes-grupo-sabores) donde este subproducto se usa como opción. `—` si no se usa en ninguna. |
+| **Como Variante** ② | Un número asociado a las variantes. Su comportamiento exacto todavía no está confirmado — no lo documentamos en detalle hasta verificarlo con más casos. |
+| **Ingredientes** | Cuántos ingredientes tiene cargados en su [receta](/user-guide/recetas). `—` si no tiene receta cargada. |
+| **Acciones** | Ver producto · Editar · Crear Receta · Borrar. |
 
-## Llevarle stock
+> 💡 **Un subproducto puede ser, a la vez, la opción de una variante.** Por ejemplo, un sabor de helado elaborado internamente puede aparecer acá como subproducto y, al mismo tiempo, ser una de las opciones que el cliente elige en la variante "Sabor".
 
-Es opcional. Sumalo al stock solo si vas a [anotar cada tanda](/user-guide/producir-un-elaborado). Si no, al vender bajan directo los ingredientes de su receta.
+---
 
-## Ver dónde se usa
+## ▶️ Cómo se usa
 
-![Lista de subproductos con las columnas En Variantes, Como Variante e Ingredientes](images/productos/45-subproductos/01-listado.webp)
+### Cargarle la receta a un subproducto
 
-- **En Variantes** (1): las variantes donde es una opción.
-- **Como Variante** (2): en cuántas opciones de variantes está.
-- **Ingredientes**: en cuántas recetas se usa. No es la cantidad de ingredientes que lleva.
+1. En la fila del subproducto, tocá **Crear Receta** (ícono de hoja).
+2. Te lleva al formulario de recetas, en el módulo Stock: cargá el rendimiento del lote y los ingredientes.
+3. Los ingredientes pueden ser mercaderías **o otros subproductos** — las recetas se pueden anidar en varios niveles.
 
-## Si algo no da
+Ver el detalle completo en [Recetas](/user-guide/recetas).
 
-| Qué ves | Por qué pasa | Qué hacer |
+### Revisar de qué está hecho o dónde se usa un subproducto
+
+Tocá **Ver producto** (ícono de ojo) para ver su ficha completa: cómo se compra, stock actual y, si tiene receta, sus ingredientes.
+
+---
+
+## 🔗 Cómo se conecta con el resto
+
+**Es una vista de:**
+- [Maestro de Productos](/user-guide/maestro-de-productos) → filtrado por tipo SUBPRODUCTO
+
+**Se conecta con:**
+- [Recetas](/user-guide/recetas) → dónde se cargan sus ingredientes
+- [Variantes](/user-guide/variantes-grupo-sabores) → si el subproducto es, además, una opción de variante
+- Stock → producción por lote y stock del elaborado
+
+---
+
+## ⚠️ Cuidado con esto
+
+> ⚠️ **Un subproducto puede publicarse en un menú como si fuera un producto de venta.** No es exclusivo de acá, pero conviene tenerlo presente: por ejemplo, podés vender el mismo relleno por kilo además de usarlo dentro de otras recetas. Esa acción se hace desde el [Maestro de Productos](/user-guide/maestro-de-productos), no desde esta pantalla.
+
+---
+
+## 🔧 Si algo no funciona
+
+| Lo que ves | Por qué pasa | Cómo se arregla |
 |---|---|---|
-| Su stock no baja al vender | No está bajo control | [Sumalo al stock](/user-guide/stock#sumar-un-producto-al-stock), o sumá sus ingredientes |
-| Está siempre en negativo | Se vende, pero nadie anota las tandas | [Anotá cada tanda](/user-guide/producir-un-elaborado) |
+| No encuentro un subproducto que acabo de crear. | Se crea desde el Maestro, no desde acá. | Confirmá que lo diste de alta con **Crear Nuevo Producto** en el [Maestro de Productos](/user-guide/maestro-de-productos). |
+| Un subproducto no descuenta stock al venderse. | Probablemente no tiene receta cargada, o no está vinculado como ingrediente de lo que se vendió. | Revisá la columna Ingredientes: si dice `—`, todavía no tiene receta. |
+
+---
+
+## ❓ Preguntas frecuentes
+
+**¿Para qué sirve un subproducto si al final lo puedo vender igual que un producto normal?**
+La diferencia es que el subproducto **lleva stock y costo propios**, elaborados por lote (por ejemplo, 20 kg de relleno de una sola vez). Eso permite reutilizarlo en varias recetas sin repetir los ingredientes crudos en cada una, y controlar cuánto tenés disponible.
+
+**¿Todos los subproductos tienen que tener receta?**
+No es obligatorio, pero sin receta no hay forma de que el sistema descuente sus ingredientes al producirlo, ni de calcular su costo automáticamente.

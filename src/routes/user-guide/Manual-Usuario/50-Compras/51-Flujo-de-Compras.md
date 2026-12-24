@@ -1,46 +1,45 @@
-# Cómo funciona una compra
+# Flujo de Compras
 
-El camino completo de una compra, de lo que falta a lo que se paga. Y cuándo podés saltearte casi todo.
+> **¿Dónde está en el sistema?:** Menú principal → **Compras** → **Flujo de Compras**  
+> **¿Quién lo usa?:** Encargados de Compras, Depósito y Gerentes  
 
-> [!DONDE] **Compras y pagos**, en el menú
+---
 
-## Elegir el camino
+## 🎯 ¿Qué es y para qué sirve esta pantalla?
 
-| Qué compraste | Qué hacés |
-|---|---|
-| Luz, alquiler, flete, sueldo, una compra chica | [Cargar gasto](/user-guide/cargar-gasto) y listo |
-| Mercadería que contás en el stock | El circuito de abajo |
+El **Flujo de Compras** ofrece un mapa de control del ciclo completo de abastecimiento de mercaderías e insumos del local:
 
-> [!OJO] Un gasto sin orden de compra nunca suma stock. El stock sube al recibir la orden.
+1. **Circuito simplificado:** Visualización de las etapas desde la Solicitud de Pedido, Emisión de Orden de Compra (OC), Recepción de Insumos y Registro del Gasto.
+2. **Tablero de estado:** Control en tiempo real de qué pedidos están pendientes de aprobación, cuáles en camino y cuáles recibidos en depósito.
 
-## Hacer el circuito entero
+---
 
-1. **Pedir.** Quien necesita algo lo anota en [Solicitar una compra](/user-guide/solicitar-una-compra). Este paso es opcional.
-2. **Ordenar.** Quien compra arma la [orden de compra](/user-guide/ordenes-de-compra) y se la manda al proveedor.
-3. **Recibir.** Cuando llega, contás y cargás lo que entró en [Recibir mercadería](/user-guide/recibir-mercaderia). Acá sube el stock.
-4. **Cargar el gasto.** Al recibir, tocá **Guardar y cargar el gasto**: queda unido a la orden.
-5. **Pagar.** Si no lo pagaste en el momento, lo hacés desde [Pagar](/user-guide/pagar).
+## 🔑 Requisitos para empezar a usarlo
 
-> [!LISTO] la orden ya no te pide ningún paso más.
+- Contar con el permiso de **Gestión de Flujo de Compras** configurado en [Permisos por Rol](/user-guide/permisos-por-rol).
 
-No hace falta memorizarlo. En la lista de órdenes, la columna **Qué sigue** trae el botón del próximo paso.
+---
 
-## Mostrar los pasos que no aparecen
+## 🎨 Botones y Pantallas: ¿Qué es cada cosa?
 
-El menú muestra solo lo que usaste en los últimos 12 meses. Si nunca hiciste una orden de compra, no la ves.
-
-1. Entrá a **Mis pendientes**.
-2. Tocá **Ver todos los pasos de compras**, al pie.
-3. Tildá **Ver todos los pasos de compras, aunque no los use**.
-4. Guardá los cambios.
-
-Hace falta permiso para editar la configuración.
-
-> [!LISTO] en el menú aparecen **Solicitudes de compra** y **Órdenes de compra**.
-
-## Si algo no da
-
-| Qué ves | Por qué pasa | Qué hacer |
+| Botón / Columna | ¿Dónde está? | ¿Qué hace al tocarlo? |
 |---|---|---|
-| Cargaste la factura y el stock no subió | Un gasto suelto no suma stock | Usá la orden y [recibila](/user-guide/recibir-mercaderia) |
-| La orden sigue pidiendo el gasto | La factura se cargó suelta, sin la orden | Abrí el gasto, tocá **Más** › **Vincular con una orden de compra** y elegila |
+| 📋 **Generar Pedido** | Panel principal | Inicia una nueva solicitud de pedido de insumos. |
+| 🚚 **Recibir Mercadería** | Columna En Tránsito | Abre la planilla para verificar las cantidades ingresadas al depósito. |
+
+---
+
+## 📑 Guía Paso a Paso: ¿Cómo se usa?
+
+### Paso 1: Seguir el circuito de compra
+1. Revisá el tablero de estados.
+2. Al llegar un proveedor, buscá la Orden de Compra y tocá **Recibir Mercadería**.
+3. Verificá que las cantidades coincidan con el remito entregado.
+
+---
+
+## ⚠️ ¿Qué hacer si algo no sale bien? (Problemas Comunes)
+
+| ¿Qué te pasa? | ¿Por qué puede ser? | ¿Cómo se soluciona? |
+|---|---|---|
+| No coincide la mercadería recibida con el pedido. | El proveedor envió una entrega parcial. | Registrá el ingreso parcial; el saldo quedará guardado en estado pendiente. |

@@ -1,15 +1,42 @@
-# Stock Cerrados
+# Histórico de Inventarios Cerrados
 
-El historial de conteos de la pantalla anterior: una fila por cada vez que se reinicializó o cerró un producto.
+> **¿Dónde está en el sistema?:** Menú principal → **Stock** → **Depósitos y Reportes** → **Stock Cerrados**  
+> **¿Quién lo usa?:** Contadores y Auditores  
 
-> [!DONDE] Stock › Depósitos y Reportes › **Stock Cerrados**
+---
 
-> [!DATO] No le aparece a todos. Si en **Stock** ves una sola opción, los conteos están en [Ver y deshacer movimientos](/user-guide/ver-y-deshacer-movimientos), con el filtro **Conteos**.
+## 🎯 ¿Qué es y para qué sirve esta pantalla?
 
-## Ver cuánto faltó en un conteo
+Muestra el histórico de las fotos de inventario tomadas en cierres mensuales o arqueos de stock pasados:
 
-1. Buscá el producto en la lista.
-2. Compará **Final**, lo que se contó, con **Inicial** y **Movimientos**.
-3. Mirá **Diferencia**: al lado dice **Faltante**, **Sobrante** u **OK**.
+1. **Auditoría histórica:** Permite reconstruir cuánto stock existía en una fecha específica del pasado.
 
-No hay un cierre mensual de stock. Si querés uno, contá todo el último día del mes en [Stock Mercaderías](/user-guide/stock-mercaderias#contar).
+---
+
+## 🔑 Requisitos para empezar a usarlo
+
+- Tener el permiso de **Consulta de Auditoría de Cierres de Stock** configurado en [Permisos por Rol](/user-guide/permisos-por-rol).
+
+---
+
+## 🎨 Botones y Filtros: ¿Qué es cada cosa?
+
+| Botón / Filtro | ¿Dónde está? | ¿Qué hace al tocarlo? |
+|---|---|---|
+| 📅 **Filtro Fecha Cierre** | Encabezado | Muestra la foto de stock correspondiente a esa fecha. |
+
+---
+
+## 📑 Guía Paso a Paso: ¿Cómo se usa?
+
+### Paso 1: Consultar inventario pasado
+1. Seleccioná la fecha del cierre de mes en el filtro.
+2. Descargá o visualizá el saldo de stock guardado a esa fecha.
+
+---
+
+## ⚠️ ¿Qué hacer si algo no sale bien? (Problemas Comunes)
+
+| ¿Qué te pasa? | ¿Por qué puede ser? | ¿Cómo se soluciona? |
+|---|---|---|
+| No hay cierres en la fecha elegida. | No se ejecutó el cierre de inventario ese mes. | Los cierres deben realizarse al finalizar cada período contable. |

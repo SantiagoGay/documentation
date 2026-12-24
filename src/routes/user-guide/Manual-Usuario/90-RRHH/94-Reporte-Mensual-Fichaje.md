@@ -1,36 +1,45 @@
-# Reporte Mensual
+# Reporte Mensual de Fichaje
 
-Las horas que trabajó cada empleado en el mes, con llegadas tarde y horas extras. Es lo que mirás antes de pagar los sueldos.
+> **¿Dónde está en el sistema?:** Menú principal → **RRHH** → **General** → **Reporte Mensual**  
+> **¿Quién lo usa?:** Recursos Humanos, Liquidadores de Sueldos y Gerentes  
 
-> [!DONDE] RRHH › **Reporte Mensual**
+---
 
-## Sacar las horas del mes
+## 🎯 ¿Qué es y para qué sirve esta pantalla?
 
-1. Elegí el mes con los botones de los costados.
-2. Si querés, filtrá por turno o departamento.
-3. Mirá la columna **Sin Egreso**: tiene que estar en 0 para todos.
-4. Si hay alguno, completalo en [Registro Diario](/user-guide/registro-diario-fichaje).
-5. Tocá **Descargar Excel**.
+Consolida el total de horas trabajadas, llegadas tarde, ausencias y horas extras del personal durante todo el mes:
 
-> [!OJO] Un día sin salida suma cero horas. Si descargás antes de completarlo, esa persona cobra de menos.
+1. **Insumo para liquidación de sueldos:** Cálculo automático de horas normales y adicionales acumuladas.
+2. **Exportación de planillas:** Descarga en formato Excel para el área contable o liquidadora.
 
-> [!LISTO] **Sin Egreso** está en 0 y **Hs Trabajadas** coincide con lo que sabés del mes.
+---
 
-## Qué dice cada columna
+## 🔑 Requisitos para empezar a usarlo
 
-| Columna | Qué es |
-|---|---|
-| **Hs esperadas** | Las que le tocaban, según sus horas semanales. En el mes en curso, hasta hoy |
-| **Hs Trabajadas** | Las que fichó |
-| **Dif.** | Trabajadas contra esperadas |
-| **Días Fich.** | Días en que marcó |
-| **Tarde**, **Puntual**, **Temprano** | Cómo llegó, según la hora y la tolerancia de su turno |
-| **Editados** | Marcas que alguien corrigió a mano. Tocá el número para ver cuáles |
+- Tener el permiso de **Exportación de Reportes Mensuales de Horas** configurado en [Permisos por Rol](/user-guide/permisos-por-rol).
 
-## Si algo no da
+---
 
-| Qué ves | Por qué pasa | Qué hacer |
+## 🎨 Botones y Filtros: ¿Qué es cada cosa?
+
+| Botón / Filtro | ¿Dónde está? | ¿Qué hace al tocarlo? |
 |---|---|---|
-| **Tarde** y **Puntual** en 0 | No tiene turno asignado | Asignáselo en [Empleados](/user-guide/empleados) |
-| **Dif.** con un guion | No tiene horas semanales cargadas | Cargalas en su ficha |
-| Muchísimas horas en un día | Le marcaron la salida un día después | Corregí esa hora en Registro Diario |
+| 📅 **Mes / Año** | Encabezado | Selecciona el período a consultar. |
+| 📊 **Exportar Excel** | Esquina superior | Descarga la grilla mensual consolidada. |
+
+---
+
+## 📑 Guía Paso a Paso: ¿Cómo se usa?
+
+### Paso 1: Generar el informe mensual de horas
+1. Seleccioná el mes (ejemplo: *Mayo 2026*).
+2. Revisá la columna **Total Horas Trabajadas**.
+3. Tocá **Exportar Excel**.
+
+---
+
+## ⚠️ ¿Qué hacer si algo no sale bien? (Problemas Comunes)
+
+| ¿Qué te pasa? | ¿Por qué puede ser? | ¿Cómo se soluciona? |
+|---|---|---|
+| Un empleado figura con menos horas de las reales. | Faltan marcaciones de salida en algunos días del mes. | Revisá el **Registro Diario** y completá las marcas faltantes antes de exportar. |

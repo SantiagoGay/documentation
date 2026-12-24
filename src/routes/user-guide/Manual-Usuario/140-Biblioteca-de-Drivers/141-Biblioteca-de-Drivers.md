@@ -1,46 +1,105 @@
 # Biblioteca de Drivers
 
-El driver es el programa del fabricante para que Windows reconozca la impresora. Muchas veces no hace falta: mirá la tabla antes de bajar nada.
+## 📋 **Guía de Instalación Rápida de drivers**
 
-> [!DONDE] Se instala en Windows, en la PC donde está enchufada la impresora. No es una pantalla de {{BRAND_NAME}}.
+> 🎯 **¿Para qué sirve esto?**  
+> Esta biblioteca contiene todos los drivers y controladores necesarios para conectar impresoras de comandas. Cada driver incluye instrucciones detalladas e instaladores oficiales.
 
-## Saber si te hace falta
+---
 
-| Tu impresora… | ¿Necesita driver? |
-|---|---|
-| está en la red, por cable o wifi | No. Cargala por su IP en [Impresoras](/user-guide/impresoras) |
-| está por USB y ya aparece en Windows | No |
-| está por USB y Windows no la muestra | Sí: buscá el modelo abajo |
-| se conecta por Bluetooth a un Android | No |
+## 📦 **Drivers Disponibles**
 
-El driver no reemplaza a [Fiscalberry](/user-guide/fiscalberry): sin Fiscalberry no imprime, aunque el driver esté bien.
+### **🏷️ Drivers con Guía Completa**
 
-## Instalar con guía paso a paso
+> 📚 **Estos modelos incluyen documentación paso a paso detallada:**
 
-| Marca | Modelo | Windows |
-|---|---|---|
-| SAM4S | [Giant 100](/user-guide/sam4s-giant-100) | 7, 8, 10 y 11 |
-| Citizen | [CT-S310II](/user-guide/citizen-ct-s310ii) | 10 o más nuevo |
-| Epson | [TM-T20, T20II y T20III](/user-guide/epson-tm-t20) | 7, 8, 10 y 11 |
-| Epson | [TM-T88V](/user-guide/epson-tm-t88) | 7, 8, 10 y 11 |
-| Sin marca o genérica | [POS de 80mm o 58mm](/user-guide/drivers-genericos) | 7, 8, 10 y 11 |
+| 🏭 **Fabricante** | 📱 **Modelo**       | 🖥️ **Windows** | 📋 **Manual**                                |
+| ----------------- | ------------------- | -------------- | -------------------------------------------- |
+| **SAM4S**         | Giant 100           | 7/8/10/11      | [📄 Ver Guía](/user-guide/sam4s-giant-100)   |
+| **CITIZEN**       | CT-S310II           | 10+            | [📄 Ver Guía](/user-guide/citizen-ct-s310ii) |
+| **EPSON**         | TM-T20/T20II/T20III | 7/8/10/11      | [📄 Ver Guía](/user-guide/epson-tm-t20)      |
+| **EPSON**         | TM-T88V             | 7/8/10/11      | [📄 Ver Guía](/user-guide/epson-tm-t88v)     |
+| **Genérico POS**  | 80mm / 58mm         | 7/8/10/11      | [📄 Ver Guía](/user-guide/drivers-genericos) |
 
-## Bajar el driver directo
+---
 
-| Marca | Modelos |
-|---|---|
-| 3nStar | [LTT214](/drivers/3nstar/LTT214.zip) · [RPT005](/drivers/3nstar/RPT005.zip) · [RPT006w](/drivers/3nstar/RPT006w.zip) |
-| Hasar | [85E](/drivers/hasar/85E.zip) · [180](/drivers/hasar/HASAR-180.zip) · [181](/drivers/hasar/HASAR-181.zip) · [250](/drivers/hasar/HASAR-250.zip) |
+### **⬇️ Descarga Directa de Drivers**
 
-1. Descargá el archivo y abrilo.
-2. Hacé clic derecho en el instalador y elegí **Ejecutar como administrador**.
-3. Seguí los pasos del asistente.
+> 💾 **Drivers disponibles para descarga inmediata sin guía paso a paso:**
 
-> [!LISTO] la impresora aparece en las impresoras de Windows. Copiá ese nombre: es el que va en [Impresoras](/user-guide/impresoras#agregar-una-impresora).
+| 🏭 **Fabricante** | 📱 **Modelo** | 🖥️ **Windows** | ⬇️ **Descarga**                              |
+| ----------------- | ------------- | -------------- | -------------------------------------------- |
+| **3nStar**        | LTT214        | 7/8/10/11      | [⬇️ Descargar](/drivers/3nstar/LTT214.zip)   |
+| **3nStar**        | RPT005        | 7/8/10/11      | [⬇️ Descargar](/drivers/3nstar/RPT005.zip)   |
+| **3nStar**        | RPT006w       | 7/8/10/11      | [⬇️ Descargar](/drivers/3nstar/RPT006w.zip)  |
+| **HASAR**         | 85E           | 7/8/10/11      | [⬇️ Descargar](/drivers/hasar/85E.zip)       |
+| **HASAR**         | 180           | 7/8/10/11      | [⬇️ Descargar](/drivers/hasar/HASAR-180.zip) |
+| **HASAR**         | 181           | 7/8/10/11      | [⬇️ Descargar](/drivers/hasar/HASAR-181.zip) |
+| **HASAR**         | 250           | 7/8/10/11      | [⬇️ Descargar](/drivers/hasar/HASAR-250.zip) |
 
-## Si algo no da
+---
 
-| Qué ves | Por qué pasa | Qué hacer |
-|---|---|---|
-| Windows no la detecta | Cable o puerto USB | Probá otro cable y otro puerto, y reinstalá el driver |
-| Imprime la prueba de Windows y no las comandas | Falta cargarla en el sistema | Seguí [Impresoras](/user-guide/impresoras) |
+## 📋 **Guía de Instalación Rápida**
+
+### **🔧 Antes de Empezar**
+
+> ⚠️ **REQUISITOS PREVIOS:**
+>
+> - ✅ Permisos de administrador en Windows
+> - ✅ Impresora conectada vía USB/Ethernet
+> - ✅ Antivirus temporalmente desactivado
+
+### **🚀 Proceso de Instalación**
+
+**1️⃣ Descargar**
+
+- Haz clic en el enlace del driver correspondiente a tu impresora
+
+**2️⃣ Ejecutar**
+
+- Ejecuta el instalador como administrador (clic derecho → "Ejecutar como administrador")
+
+**3️⃣ Seguir**
+
+- Sigue las instrucciones paso a paso del asistente de instalación
+
+**4️⃣ Configurar**
+
+- Configura la impresora desde el menú de configuración
+
+### **✅ Verificación Post-Instalación**
+
+| Verificar         | Cómo Hacerlo                      |
+| ----------------- | --------------------------------- |
+| **🔄 Reiniciar**  | Reinicia la impresora físicamente |
+| **🖨️ Probar**     | Realiza una impresión de prueba   |
+| **⚙️ Configurar** | Ajusta la configuración           |
+
+> 🔗 **Siguiente Paso:** Una vez verificada la instalación del driver, configura tu impresora fiscal con nuestra **[📄 Guía de FiscalBerry](/user-guide/configuracion-de-impresoras#que-es-fiscalberry)** para completar la integración con el sistema tributario.
+
+---
+
+## 🚨 **¿Problemas comunes?**
+
+- **"Impresora no detectada"** → Verificar conexión USB, reinstalar driver, cambiar puerto USB
+- **"Caracteres extraños"** → Verificar codificación, actualizar driver, configurar idioma
+- **"No imprime comandas"** → Verificar configuración, revisar papel térmico, limpiar cabezal
+- **"Impresión lenta"** → Actualizar driver, verificar cable USB, reiniciar spooler
+- **"Papel se atasca"** → Verificar tipo de papel, limpiar rodillos, ajustar guías
+
+---
+
+## 🆘 **Soporte Técnico Especializado**
+
+> 💬 **¿Necesitás ayuda personalizada?**  
+> Nuestro equipo técnico está disponible para asistirte con cualquier problema de instalación o configuración.
+
+### **📞 Contacto Directo**
+
+**💬 WhatsApp Business**
+
+- **Número:** <a href="https://wa.me/17867553113?" target="_blank">+1 (786) 755-3113</a>
+- **Horario:** Lunes a Viernes de 9:00 a 18:00 hs
+- **Respuesta:** Inmediata durante horario de atención
+
+> 🚀 **Tip:** _¡Hacé clic en WhatsApp para chatear directamente en una nueva pestaña!_

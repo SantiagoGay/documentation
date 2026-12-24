@@ -1,33 +1,46 @@
-# Turnos y Horarios
+# Turnos y Horarios de Fichaje
 
-El horario de trabajo del personal. Con esto el sistema sabe quién llegó tarde y quién hizo horas extras.
+> **¿Dónde está en el sistema?:** Menú principal → **RRHH** → **General** → **Turnos y Horarios**  
+> **¿Quién lo usa?:** Recursos Humanos y Encargados  
 
-> [!DONDE] RRHH › **Turnos y Horarios**
+---
 
-No son las franjas de venta del local: esas están en [Turnos](/user-guide/turnos-mesa).
+## 🎯 ¿Qué es y para qué sirve esta pantalla?
 
-Ya vienen creados Mañana (6 a 14), Tarde (14 a 22) y Noche (22 a 6), con 15 minutos de tolerancia.
+Permite configurar los esquemas de horarios de trabajo habituales (ejemplo: *Turno Mañana 08:00 a 16:00, Turno Noche 17:00 a 01:00*):
 
-## Crear o cambiar un turno
+1. **Definición de turnos:** Asignación de tolerancia de ingreso (ejemplo: *10 minutos de margen sin considerar llegada tarde*).
+2. **Cálculo de horas extras:** Determina a partir de qué hora trabajada se computan adicionales.
 
-1. Tocá **Nuevo turno**, o **editar** en uno que ya existe.
-2. Escribí el **Nombre**.
-3. Tildá los días de la semana en que se trabaja.
-4. Poné la hora de ingreso y la de egreso.
-5. En la tolerancia, poné cuántos minutos pueden llegar tarde sin que cuente.
-6. Tocá **Guardar**.
+---
 
-> [!LISTO] el turno aparece en la lista con sus días y su horario.
+## 🔑 Requisitos para empezar a usarlo
 
-## Asignarlo a la gente
+- Tener el permiso de **Configuración de Horarios y Tolerancias de Fichaje** configurado en [Permisos por Rol](/user-guide/permisos-por-rol).
 
-1. Andá a [Empleados](/user-guide/empleados) y tocá el lápiz.
-2. En **Turnos Asignados**, tildá el turno.
-3. Tocá **Guardar Cambios**.
+---
 
-## Si algo no da
+## 🎨 Botones y Campos: ¿Qué es cada cosa?
 
-| Qué ves | Por qué pasa | Qué hacer |
+| Campo / Botón | ¿Dónde está? | ¿Qué hace al completar / tocar? |
 |---|---|---|
-| Marca tarde a alguien puntual | La tolerancia es muy corta, o el turno es otro | Revisá los minutos y el turno asignado |
-| No cuenta tardanzas ni extras | La persona no tiene turno | Asignáselo en su ficha |
+| ⏰ **Hora Entrada / Salida** | Formulario de turno | Establece el horario teórico pactado. |
+| ⏱️ **Tolerancia (Minutos)** | Formulario | Margen de minutos permitidos antes de marcar llegada tarde. |
+
+---
+
+## 📑 Guía Paso a Paso: ¿Cómo se usa?
+
+### Paso 1: Configurar un turno
+1. Tocá **Nuevo Turno**.
+2. Escribí el nombre y fijá los horarios teóricos.
+3. Fijá la tolerancia (ejemplo: 15 minutos).
+4. Tocá **Guardar**.
+
+---
+
+## ⚠️ ¿Qué hacer si algo no sale bien? (Problemas Comunes)
+
+| ¿Qué te pasa? | ¿Por qué puede ser? | ¿Cómo se soluciona? |
+|---|---|---|
+| El sistema marca llegada tarde a empleados puntuales. | La tolerancia fijada es de 0 minutos o la hora del servidor está desfasada. | Aumentá el margen de tolerancia o sincronizá la hora del sistema. |
