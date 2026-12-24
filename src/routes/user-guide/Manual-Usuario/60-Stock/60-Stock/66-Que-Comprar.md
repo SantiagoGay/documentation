@@ -7,7 +7,7 @@ Una lista de lo que conviene pedir, según lo que se vendió, lo que hay y para 
 ## Pedir lo que falta
 
 1. Abrí **Qué comprar**.
-2. Tildá las mercaderías que querés pedir.
+2. Las más urgentes ya vienen tildadas. Destildá lo que no quieras y tildá lo que falte.
 3. Revisá la cantidad en **A pedir**.
 4. Tocá **Pedir** y confirmá.
 

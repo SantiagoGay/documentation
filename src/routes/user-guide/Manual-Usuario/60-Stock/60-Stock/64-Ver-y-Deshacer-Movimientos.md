@@ -25,7 +25,8 @@ Se deshacen las entradas y salidas a mano, las mermas y las producciones. Lo dem
 
 | Qué querés corregir | Qué hacer |
 |---|---|
-| Una venta | Anulá el ítem en la mesa |
-| Una compra | Corregí la [recepción](/user-guide/recibir-mercaderia) |
+| Una venta | Anulá el ítem en la mesa y contestá que **no** se preparó |
+| Una compra con menos de lo que llegó | Volvé a la [recepción](/user-guide/recibir-mercaderia) y cargá lo que faltó |
+| Una compra con más de lo que llegó | [Contá](/user-guide/contar-el-stock) el producto |
 | Un conteo | [Contá](/user-guide/contar-el-stock) de nuevo |
 | Dice **Ya se contó después de este movimiento** | [Contá](/user-guide/contar-el-stock) de nuevo |

@@ -28,9 +28,11 @@ Si en **Stock** te aparecen varias opciones, tenés la [pantalla anterior](#sabe
 | Comandar | Baja |
 | Cobrar en **Caja Rápida** | Baja en ese momento |
 | Cerrar o cobrar una mesa | No cambia: ya bajó al comandar |
-| Anular y elegir **No, vuelve al stock** | Vuelve a subir |
+| Anular y contestar que **no** se preparó | Vuelve a subir |
 | [Recibir una orden de compra](/user-guide/recibir-mercaderia) | Sube |
-| Cargar el gasto o pagarlo | No cambia, salvo que tu local reciba las órdenes al cargar la factura |
+| Cargar el gasto o pagarlo | No cambia |
+
+> [!DATO] De fábrica, el stock sube al recibir la orden. Se puede cambiar para que suba al cargar su factura o al autorizarla, en Configuración general › Compras y stock › **Recepción de mercadería**.
 
 ## Ver qué falta
 
@@ -43,7 +45,7 @@ Arriba de la lista, tocá **bajo el mínimo** o **sin stock**. Para pedir lo que
 3. En **Avisarme cuando baje de…**, poné la cantidad.
 4. Tocá **Guardar**.
 
-Llega por el chat del sistema, como mucho uno cada 24 horas.
+Llega por el chat del sistema a quien tiene permiso de stock o de compras.
 
 ## Saber qué pantalla tenés
 

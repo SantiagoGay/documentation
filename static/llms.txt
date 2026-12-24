@@ -1,5 +1,5 @@
 # PaxaPOS LLM Index
-# Updated: 2026-12-24T03:42:45.395Z
+# Updated: 2026-12-24T03:47:47.578Z
 https://doc.paxapos.com/llms/index.txt
 https://doc.paxapos.com/llms/01-primer-dia.txt
 https://doc.paxapos.com/llms/02-rutina-del-dia.txt

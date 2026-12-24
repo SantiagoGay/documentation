@@ -61,9 +61,11 @@ De fábrica, solo pueden el encargado y el dueño.
 
 1. Tocá los tres puntos de la mesa.
 2. Tocá **Anular mesa** y confirmá.
-3. Si tiene cobros, tocá **Anular igual**. Se borran con la mesa.
+3. Si tiene cobros, tocá **Anular igual**: se borran con la mesa.
 
-La venta se borra y los productos vuelven al stock. Si fue un error, se restaura en [Historico de Mesas](/user-guide/historico-de-mesas).
+Si un cobro es electrónico o de una caja cerrada, no te deja: corregí primero ese cobro.
+
+La venta se borra y los productos vuelven al stock, aunque el aviso diga lo contrario. Si fue un error, se restaura en [Historico de Mesas](/user-guide/historico-de-mesas).
 
 ## Si algo no da
 
@@ -71,5 +73,5 @@ La venta se borra y los productos vuelven al stock. Si fue un error, se restaura
 |---|---|---|
 | **Hacer checkout** apagado | Falta cobrar | El botón dice cuánto |
 | No deja reabrir la mesa | Tiene cobros | Anulalos primero |
-| **Pendiente de aprobación** | Lo informó un mozo | Tocá **Aprobar todos** |
+| **Pendiente de aprobación** | Lo informó un mozo | Aprobá ese cobro. Si hay varios, tocá **Aprobar todos** |
 | **Cobro guardado** | No hay internet | Se envía solo. No cambies de equipo |

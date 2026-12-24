@@ -9,7 +9,7 @@ Acá creás las cajas y elegís quién usa cada una. {{BRAND_NAME}} arranca con 
 La columna **Acciones** la ve solo el dueño.
 
 1. En la fila de «Caja Ventas», tocá el lápiz.
-2. Tildá **Computa Ingresos**. Sin eso no se abre desde el salón.
+2. Tildá **Computa Ingresos** (sin eso no se abre desde el salón) y **Computa Egresos**, si desde ahí se paga.
 3. En **Usuarios habilitados para usar esta caja**, tildá a quienes la van a usar.
 4. Tocá **Guardar**.
 
@@ -25,7 +25,7 @@ La columna **Acciones** la ve solo el dueño.
 
 Lo demás es opcional:
 
-- **Es Caja Ciega**: el cajero cuenta sin ver cuánto debería haber.
+- **Es Caja Ciega**: el cajero cuenta sin ver cuánto debería haber. La cierra desde el salón: en Arqueos de Caja no la ve.
 - Impresora: imprime el cierre. Si no querés, dejá **No imprimir Cierre de Arqueo**.
 
 > [!DATO] No crees una caja para MercadoPago ni para el banco. Los cobros con QR, link o terminal no entran en ninguna: se ven en [Cobros](/user-guide/cobros).

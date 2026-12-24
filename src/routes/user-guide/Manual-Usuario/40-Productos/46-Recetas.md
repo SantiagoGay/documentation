@@ -36,6 +36,7 @@ Podés usar una unidad distinta a la del stock si las dos están en la misma fil
 |---|
 | Gramo, Kilo, Tonelada |
 | Mililitro, Litro |
+| Centímetro, Metro |
 | Unidad, Media Docena, Docena, Ciento, Millar |
 
 > [!OJO] Los envases no se convierten: Botella, Caja, Lata, Pack, Bolsa, Porción. Si contás el vino por **Botella**, no podés poner mililitros en la receta.

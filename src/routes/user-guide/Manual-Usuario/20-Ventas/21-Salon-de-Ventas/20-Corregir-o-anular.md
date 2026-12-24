@@ -24,7 +24,7 @@ Cobraste como efectivo y era tarjeta. No hace falta anular.
 3. Marcá **¿Con qué pagó realmente?**
 4. Tocá **Corregir el medio**.
 
-Hacelo antes de cerrar la caja. Los cobros con QR, link o terminal no se cambian.
+Hacelo antes de cerrar la caja. Si lo pasás a efectivo, entra en la caja abierta de quien lo corrige. Los cobros con QR, link o terminal no se cambian.
 
 ## Anular un cobro
 
@@ -37,7 +37,7 @@ De fábrica, solo pueden el encargado y el dueño.
 
 > [!LISTO] dice **Cobro corregido** y la mesa vuelve a deber esa plata.
 
-Si la caja de ese cobro ya cerró, la plata se resta de la caja abierta de hoy. Es correcto.
+Si la caja de ese cobro ya cerró, la plata se resta de tu caja abierta. Es correcto. Si no tenés una abierta, abrila antes.
 
 > [!OJO] **Eliminar (forzado)** cambia una caja ya cerrada y no se deshace.
 

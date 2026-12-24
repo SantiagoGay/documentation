@@ -5,7 +5,7 @@ El stock baja cuando comandás y sube cuando recibís la compra. Solo se mueve l
 ## Las tres reglas
 
 1. **Lo que no sumaste al stock no se mueve.** Ni al vender ni al comprar.
-2. **Sube al recibir la orden de compra.** Cargar la factura o pagarla no suma nada.
+2. **Sube al recibir la orden de compra.** Cargar la factura o pagarla no suma nada, salvo que tu local [lo haya configurado así](/user-guide/stock#saber-cuando-sube-y-cuando-baja).
 3. **Si el plato tiene receta, se controlan los ingredientes, no el plato.**
 
 ## Poner un producto bajo control
@@ -13,8 +13,8 @@ El stock baja cuando comandás y sube cuando recibís la compra. Solo se mueve l
 > [!DONDE] Stock › **Stock**. Si tu menú muestra «Resumen de Stock» y otras entradas, tenés la [pantalla anterior](/user-guide/stock-mercaderias).
 
 1. Contá cuánto hay de verdad.
-2. Tocá **Sumar al stock** y buscá la mercadería.
-3. Tocá **Sumar**.
+2. Tocá **Sumar al stock**, buscá la mercadería y tocala.
+3. Elegí en qué depósito está.
 4. En **¿Cuánto hay ahora?**, escribí lo que contaste.
 5. Tocá **Guardar conteo**.
 

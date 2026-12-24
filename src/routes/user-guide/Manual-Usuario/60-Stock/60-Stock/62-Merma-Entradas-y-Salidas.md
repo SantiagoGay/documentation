@@ -16,7 +16,7 @@ Para anotar lo que se rompió, se venció o se movió sin venta ni compra.
 
 El motivo y la nota son opcionales.
 
-> [!OJO] Un plato que ya se comandó no se carga acá: su stock ya bajó. Anulalo en la mesa y elegí **Sí, se descarta**.
+> [!OJO] Un plato que ya se comandó no se carga acá: su stock ya bajó. Anulalo en la mesa y contestá que **sí**, ya se preparó.
 
 ## Cargar una entrada o una salida
 

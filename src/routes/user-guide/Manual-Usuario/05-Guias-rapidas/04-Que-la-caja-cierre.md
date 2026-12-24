@@ -24,9 +24,9 @@ Si contás 51.500, **faltan** 1.500. Si contás 54.000, **sobran** 1.000.
 1. Cargá los gastos que se pagaron con plata de la caja.
 2. Cargá los retiros e ingresos que falten.
 3. Aprobá los cobros pendientes.
-4. Aceptá la plata que llegó de otra caja.
+4. Aceptá la plata que llegó de otra caja (encargado o dueño).
 
-[Cerrá desde Finanzas › Arqueos de Caja](/user-guide/arqueos-de-caja): esa pantalla te avisa lo que quedó sin resolver. La del salón no.
+[Cerrá desde Finanzas › Arqueos de Caja](/user-guide/arqueos-de-caja): esa pantalla te avisa lo que quedó sin resolver. La del salón no. Si tu caja es ciega no la ves ahí: cerrala desde el salón o pedíselo al encargado.
 
 ## Falta plata
 
@@ -43,8 +43,8 @@ Si contás 51.500, **faltan** 1.500. Si contás 54.000, **sobran** 1.000.
 
 | Qué pudo pasar | Cómo se arregla |
 |---|---|
-| Un cobro en efectivo quedó como tarjeta | [Corregí el medio de cobro](/user-guide/cobros) |
-| Hay cobros pendientes o sin caja | En la pantalla de cierre: **Aprobar** o **Traer a esta caja** |
+| Un cobro en efectivo quedó como tarjeta | [Corregí el medio de cobro](/user-guide/cobros) con el usuario de esa caja: entra en la caja de quien corrige |
+| Hay cobros pendientes o sin caja | En la pantalla de cierre: **Aprobar** o **Traer a esta caja** (encargado o dueño) |
 | Pusiste cambio sin anotarlo | Cargá un **Ingreso** (encargado o dueño) |
 | Cargaste un pago como gasto y también como retiro | Borrá el retiro |
 | Abriste en $ 0 habiendo cambio | Editá el arqueo y corregí el importe inicial |

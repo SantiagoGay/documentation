@@ -32,7 +32,7 @@ La orden queda como recibida. Lo que faltó pasa a [Solicitudes de compra](/user
 
 1. Abrí la misma orden en [Órdenes de compra](/user-guide/ordenes-de-compra).
 2. Tocá **Recepción**, arriba de todo.
-3. En **Llegó**, poné solo lo que entró ahora.
+3. En **Llegó** (o **ahora llegaron…**), dejá solo lo que entró hoy. Viene cargado con lo que falta.
 4. Tocá **Guardar recepción**.
 
 ## Cuando llegó algo de más
@@ -47,4 +47,5 @@ La orden queda como recibida. Lo que faltó pasa a [Solicitudes de compra](/user
 |---|---|---|
 | «…no está bajo control de stock» | Se recibió, pero ese producto no se cuenta | Tocá **Ver mercadería** y [ponelo en control](/user-guide/stock-sin-sorpresas) |
 | «…no tiene una mercadería vinculada» | Se escribió el nombre sin elegirlo de la lista | Tocá **Vincular mercadería en la OC** |
+| Cargaste más de lo que llegó | La recepción solo suma | [Contá](/user-guide/contar-el-stock) el producto |
 | No aparece la orden | Falta autorizarla o enviarla, o tiene un problema sin resolver | Buscala en [Órdenes de compra](/user-guide/ordenes-de-compra) y mirá **Qué sigue** |

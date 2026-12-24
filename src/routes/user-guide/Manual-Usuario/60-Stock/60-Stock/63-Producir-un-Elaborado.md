@@ -28,7 +28,7 @@ Poné la cantidad en la unidad en que lo contás. Si hiciste 10 kilos de masa, e
 
 | Qué ves | Por qué pasa | Qué hacer |
 |---|---|---|
-| No aparece **Hice…** | El producto no tiene receta | [Cargá la receta](/user-guide/recetas) |
+| No aparece **Hice…** | No tiene receta, o figura como algo que se compra | [Cargá la receta](/user-guide/recetas). Un elaborado no lleva mercadería de compra |
 | **Hice…** está apagado | Te falta el permiso de producción | Pedíselo al dueño |
 | Un ingrediente dice **no lleva stock** | No está sumado al stock | [Sumalo](/user-guide/stock#sumar-un-producto-al-stock) |
 | Un ingrediente dice **queda en negativo** | Figura menos de lo que vas a usar. Igual podés guardar | [Contá](/user-guide/contar-el-stock) ese ingrediente |

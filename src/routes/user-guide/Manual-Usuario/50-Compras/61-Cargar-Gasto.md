@@ -54,6 +54,6 @@ Lo demás es opcional. Con dos o más centros de costo, también elegís **PDV /
 | Falta plata en la caja | El pago fue a otra caja o a ninguna | [Cambialo de caja](/user-guide/pagos-hechos#pasar-un-pago-a-la-caja-correcta) |
 | Falta plata y el gasto está a pagar | Quedó **No, queda a pagar** | Pagalo desde [Pagar](/user-guide/pagar) |
 | Sobra plata en la caja | Pusiste **Efectivo** y fue otro medio | [Corregí el medio](/user-guide/pagos-hechos#corregir-un-pago) |
-| El stock no subió | Un gasto no suma stock | [Recibí la orden](/user-guide/recibir-mercaderia) |
+| El stock no subió | Un gasto sin orden no suma stock | [Recibí la orden](/user-guide/recibir-mercaderia) |
 | «Este número de factura ya esta cargada…» | Alguien ya la cargó | Buscala en [Gastos](/user-guide/gastos) |
 | No pregunta si lo pagaste | No tenés permiso para pagar | Guardalo y avisá a quien paga |

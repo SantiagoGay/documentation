@@ -4,7 +4,7 @@ Abrís la caja al empezar y la cerrás contando el efectivo. El sistema te dice 
 
 > [!DONDE] Finanzas › Caja › **Arqueos de Caja**
 
-Los ingresos, retiros y reaperturas los hacen el encargado y el dueño. Se cambia en [Permisos por Rol](/user-guide/permisos-por-rol).
+Los ingresos, los retiros, aceptar plata de otra caja y reabrir los hacen el encargado y el dueño. Se cambia en [Permisos por Rol](/user-guide/permisos-por-rol).
 
 ## Cuánto efectivo tiene que haber
 
@@ -41,7 +41,7 @@ Contás menos: **Faltante**. Contás más: **Sobrante**. Tarjeta, transferencia 
 ## Cerrar la caja
 
 1. En el arqueo abierto, tocá el candado.
-2. Resolvé los avisos: **Aceptarlos en este arqueo**, **Aprobar** o **Traer a esta caja**.
+2. Resolvé los avisos: **Aprobar** los cobros pendientes, o **Traer a esta caja** los que quedaron sueltos (encargado o dueño).
 3. En **Contar Billetes**, cargá cuántos hay de cada uno.
 4. Tocá **Usar este total como Importe Final**.
 5. Tocá **Cerrar Arqueo**.
@@ -49,6 +49,8 @@ Contás menos: **Faltante**. Contás más: **Sobrante**. Tarjeta, transferencia 
 > [!LISTO] dice «Se ha cerrado el arqueo exitosamente.»
 
 O escribí directo el **Importe Final (Efectivo en Caja)**. Las mesas abiertas no impiden cerrar.
+
+**Aceptarlos en este arqueo** te lleva a otra pantalla: aceptá la plata ahí y volvé al candado.
 
 ## Reabrir un arqueo cerrado
 
@@ -66,4 +68,5 @@ O escribí directo el **Importe Final (Efectivo en Caja)**. Las mesas abiertas n
 | **SALDO Faltante** con la caja abierta | Todavía no contaste | Nada: se ajusta al cerrar |
 | **Saldo de Caja** negativo | Sobra plata, aunque la leyenda diga «falta» | Buscá un ingreso sin cargar |
 | Falta lo de un pago cargado | Quedó en la caja de quien lo cargó, o en ninguna | [Pagos hechos](/user-guide/pagos-hechos): **Cambiar de caja** |
+| No ves tu caja para cerrarla | Es una caja ciega | Cerrala desde el salón, o pedíselo al encargado |
 | «No hay cajas configuradas» | Están todas abiertas | No crees otra: buscalas más abajo |

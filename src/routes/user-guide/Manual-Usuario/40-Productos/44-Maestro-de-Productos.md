@@ -39,7 +39,7 @@ El tipo no se elige: sale de dónde usás el producto.
 
 ## Crear algo que no se compra ni se vende
 
-Una masa o una salsa que hacés vos se crea en [Sub-Productos](/user-guide/subproductos-elaborados), con su receta.
+Una masa o una salsa que hacés vos se crea acá, con **Crear Nuevo Producto**. El paso a paso, con su receta, está en [Sub-Productos](/user-guide/subproductos-elaborados#crear-un-subproducto).
 
 ## Si algo no da
 

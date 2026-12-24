@@ -38,15 +38,15 @@ Transferencia, tarjeta y cheque no tocan la caja.
 | Mercadería con stock controlado | Primero [recibí la orden de compra](/user-guide/recibir-mercaderia) y cargá el gasto desde ahí |
 | Pagaste una parte | **Pagar otro importe** y escribí cuánto |
 
-El gasto solo no suma stock.
+Un gasto sin orden de compra no suma stock.
 
 ## Si te equivocaste
 
 | Qué está mal | Qué hacer |
 |---|---|
-| Proveedor, fecha o total | **Gastos** › menú de la fila › **Editar** |
+| Proveedor, fecha o total | **Gastos** › menú de la fila › **Editar**. Si viene de una orden, el proveedor no se cambia |
 | Con qué se pagó | **Pagos hechos** › menú › **Editar** |
 | El importe del pago | **Pagos hechos** › **Eliminar**, y pagalo de nuevo |
-| Está cargado dos veces | **Gastos** › menú › **Borrar**. Se borra también su pago |
+| Está cargado dos veces | **Gastos** › menú › **Borrar**. Se borra también su pago, salvo que cubra otros gastos |
 
 > [!DATO] «Gastos» muestra los últimos 3 meses. Para ver uno anterior, buscalo o poné las fechas.

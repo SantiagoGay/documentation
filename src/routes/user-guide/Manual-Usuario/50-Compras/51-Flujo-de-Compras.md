@@ -11,7 +11,7 @@ El camino completo de una compra, de lo que falta a lo que se paga. Y cuándo po
 | Luz, alquiler, flete, sueldo, una compra chica | [Cargar gasto](/user-guide/cargar-gasto) y listo |
 | Mercadería que contás en el stock | El circuito de abajo |
 
-> [!OJO] Cargar un gasto no suma stock. El stock sube al recibir la orden de compra.
+> [!OJO] Un gasto sin orden de compra nunca suma stock. El stock sube al recibir la orden.
 
 ## Hacer el circuito entero
 
@@ -42,5 +42,5 @@ Hace falta permiso para editar la configuración.
 
 | Qué ves | Por qué pasa | Qué hacer |
 |---|---|---|
-| Cargaste la factura y el stock no subió | El gasto no suma stock | Usá la orden y [recibila](/user-guide/recibir-mercaderia) |
+| Cargaste la factura y el stock no subió | Un gasto suelto no suma stock | Usá la orden y [recibila](/user-guide/recibir-mercaderia) |
 | La orden sigue pidiendo el gasto | La factura se cargó suelta, sin la orden | Abrí el gasto, tocá **Más** › **Vincular con una orden de compra** y elegila |

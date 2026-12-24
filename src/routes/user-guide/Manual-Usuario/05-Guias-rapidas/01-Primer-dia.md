@@ -30,7 +30,7 @@ Si va a cobrar otra persona, creale su propio usuario. Necesita cuatro cosas: ro
 
 1. Entrá a Finanzas › **Arqueos de Caja** y tocá **Iniciar nuevo arqueo**.
 2. Escribí en **Importe Inicial** la plata que hay en el cajón y tocá **Abrir Arqueo**.
-3. Entrá a Ventas › **Salón de Ventas** y [vendé una mesa](/user-guide/salon-de-ventas): abrir, **Comandar**, **Cerrar**, **Cobrar** y **Checkout**.
+3. Entrá a Ventas › **Salón de Ventas** y [vendé una mesa](/user-guide/salon-de-ventas): abrir, **Comandar**, **Cerrar**, **Cobrar** y **Checkout**. Confirmá con **Sí, checkout**.
 4. Volvé a Arqueos de Caja y mirá el arqueo.
 
 > [!LISTO] el cobro en efectivo aparece sumado en la caja que abriste.

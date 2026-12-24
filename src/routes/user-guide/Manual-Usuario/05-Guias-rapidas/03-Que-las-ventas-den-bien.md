@@ -32,7 +32,7 @@ Miden cosas distintas. Que no coincidan no siempre es un error.
 
 El día de una venta no termina a medianoche. De fábrica, en un restaurante termina a las 6: una mesa abierta a la 1 cuenta para el día anterior.
 
-**Ejemplo.** Mesa abierta a las 23:30 y cobrada a las 00:30 con tarjeta. La venta es de ayer, el cobro es de hoy y en el efectivo de la caja no aparece.
+**Ejemplo.** Mesa abierta a las 23:30 y cobrada a las 00:30 con tarjeta. La venta es de ayer y el cobro es de hoy. En el efectivo de la caja no aparece, porque fue con tarjeta.
 
 ## Comparar ventas con caja sin confundirse
 
@@ -40,6 +40,8 @@ El día de una venta no termina a medianoche. De fábrica, en un restaurante ter
 2. Entrá a Reportes › **Ventas x Tipos de Cobro** y elegí el día.
 3. Mirá solo la fila **Efectivo**.
 4. Comparala con los cobros en efectivo de todos los arqueos de ese día.
+
+> [!OJO] Ese reporte corta a la medianoche y la caja no. Si tu turno la pasa, los cobros de la madrugada están en el día siguiente: sumalos antes de comparar.
 
 Si no coinciden, revisá Finanzas › **Cobros sin arqueo**: ahí están los cobros que no entraron en ninguna caja.
 
@@ -49,6 +51,6 @@ Si no coinciden, revisá Finanzas › **Cobros sin arqueo**: ahí están los cob
 |---|---|---|
 | Mesa abierta que nadie usó | Suma como venta | Anulala (lo hace el encargado) |
 | «Cambiar Estado» a Cobrada para sacarla | Venta sin plata en la caja | Usá Cobrar y Checkout |
-| «Checkout de todos modos» con pagos pendientes | Venta sin cobro | Elegí **Aprobar pagos primero** |
-| Se anuló la mesa para corregir un producto | Se borran la venta y sus cobros | Reabrila y sacá solo ese producto |
+| «Checkout de todos modos» con pagos pendientes | Venta sin cobro | Elegí **Aprobar pagos primero** y tocá **✓** en cada uno |
+| Se anuló la mesa para corregir un producto | Se borran la venta y los cobros a mano | Reabrila y sacá solo ese producto |
 | Cobraste en efectivo y era tarjeta | La caja da faltante | [Corregí el medio de cobro](/user-guide/cobros) |

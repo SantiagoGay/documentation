@@ -15,7 +15,7 @@ Lo que elaboraste y se tiró. Lo descuenta del stock.
 
 > [!LISTO] aparece **El Desperdicio ha sido guardado.**
 
-> [!OJO] Un plato que ya se comandó no se carga acá: su stock ya bajó. Anulalo en la mesa y elegí **Sí, se descarta**.
+> [!OJO] Un plato que ya se comandó no se carga acá: su stock ya bajó. Anulalo en la mesa y contestá que **sí**, ya se preparó.
 
 ## Cargar una mercadería que se tiró
 

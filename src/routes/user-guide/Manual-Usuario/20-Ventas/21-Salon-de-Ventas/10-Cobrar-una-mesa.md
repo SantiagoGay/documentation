@@ -14,13 +14,13 @@ Cobrás en efectivo, con tarjeta o en partes, y hacés la factura. En **Salón (
 4. Si hay vuelto, elegí el efectivo y escribí **¿Con cuánto paga el cliente?**
 5. Tocá **Cobrar con Efectivo**.
 6. Dale el **Vuelto** que marca la pantalla.
-7. Tocá **Checkout**.
+7. Tocá **Checkout** y confirmá con **Sí, checkout**.
 
 > [!LISTO] con el Checkout, la mesa sale del salón.
 
 A la caja entra el total, no el billete que te dieron.
 
-Si paga solo una parte, escribí ese monto y tocá **Confirmar Cobro Parcial**. Por el resto, **Agregar Cobro**.
+Si paga solo una parte, escribí ese monto, tocá **Cobrar con Efectivo** y después **Confirmar Cobro Parcial**. Por el resto, **Agregar Cobro**.
 
 ## Cobrar con tarjeta, transferencia o QR
 
@@ -28,7 +28,7 @@ Si paga solo una parte, escribí ese monto y tocá **Confirmar Cobro Parcial**. 
 2. Elegí el medio con el que pagó de verdad.
 3. Tocá **Cobrar con** ese medio.
 4. Con terminal, QR o link, esperá a verlo acreditado.
-5. Tocá **Checkout**.
+5. Tocá **Checkout** y confirmá con **Sí, checkout**.
 
 ## Dividir el pago
 
@@ -47,7 +47,7 @@ El mozo ve **Informar pago** en vez de **Cobrar**. Eso no entra a la caja hasta 
 
 > [!LISTO] pasa a **Cobros**. El efectivo entra en la caja de quien aprueba.
 
-> [!OJO] Con cobros pendientes no toques **Checkout de todos modos**: la venta queda sin plata en la caja. Tocá **Aprobar pagos primero**.
+> [!OJO] Con cobros pendientes no toques **Checkout de todos modos**: la venta queda sin plata en la caja. Tocá **Aprobar pagos primero**, después **✓** en cada cobro y otra vez **Checkout**.
 
 ## Hacer la factura
 

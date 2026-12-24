@@ -30,7 +30,7 @@ Lo que hay que hacer cada día para que ventas, caja y stock den bien. Son diez 
 ## Al cerrar
 
 1. Entrá a Finanzas › **Arqueos de Caja** y tocá el candado de tu caja.
-2. Resolvé los avisos que aparezcan arriba.
+2. Resolvé los avisos que aparezcan arriba. Si no te deja, llamá al encargado.
 3. Contá los billetes y escribí el **Importe Final (Efectivo en Caja)**.
 4. Tocá **Cerrar Arqueo**.
 

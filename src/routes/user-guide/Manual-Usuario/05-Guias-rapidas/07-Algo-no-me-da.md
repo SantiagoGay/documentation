@@ -10,7 +10,7 @@ Buscá lo que ves en la pantalla y andá directo a la solución.
 | «Cobrado hoy» es menos que lo que cobré | Hay mesas cobradas [sin checkout](/user-guide/que-las-ventas-den-bien) |
 | Las ventas son más que los cobros | Quedaron mesas abiertas o sin cobrar |
 | Una venta de la madrugada está en el día anterior | Es correcto: va al día en que se abrió la mesa |
-| Un cobro dice «Pendiente» | Lo aprueba quien tiene caja abierta |
+| Un cobro dice «Pendiente» | Lo aprueba un cajero o encargado con su caja abierta |
 | No aparece un medio al cobrar | En [Medios de cobro](/user-guide/medios-de-cobro), tildá **Activo** |
 | No puedo hacer Factura A | Asigná a la mesa un [cliente](/user-guide/clientes) con CUIT y su **Iva Responsabilidad** |
 | Anulé una mesa por error | [Histórico de Mesas](/user-guide/historico-de-mesas) › **Incluir anuladas** › **Restaurar** |
@@ -20,10 +20,10 @@ Buscá lo que ves en la pantalla y andá directo a la solución.
 | Qué ves | Qué hacer |
 |---|---|
 | Falta o sobra plata | [Tabla de causas](/user-guide/que-la-caja-cierre) |
-| «Debe abrir una caja para poder cobrar» | Tu usuario tiene caja asignada: [abrila](/user-guide/arqueos-de-caja) |
+| «Caja Cerrada» o «Tu caja está cerrada» al cobrar | Tocá **Abrir Caja** ahí mismo, o [abrila antes](/user-guide/arqueos-de-caja) |
 | No me aparece para abrir la caja en el salón | En [Listado de Cajas](/user-guide/listado-de-cajas), tildá **Computa Ingresos** y tu usuario |
 | La caja abierta dice «Faltante» | Es normal: todavía no contaste |
-| Me mandaron plata de otra caja y no suma | Tocá **Aceptar** en tu arqueo |
+| Me mandaron plata de otra caja y no suma | Pedile al encargado que toque **Aceptar** en tu arqueo |
 | Un cobro no está en ninguna caja | Finanzas › **Cobros sin arqueo** |
 
 ## Stock
@@ -40,7 +40,7 @@ Buscá lo que ves en la pantalla y andá directo a la solución.
 |---|---|
 | Cargué un gasto en efectivo y no bajó mi caja | **Pagos hechos** › **Cambiar de caja** |
 | No encuentro un gasto viejo | Poné fechas: sin ellas se ven solo 3 meses |
-| No veo Órdenes de compra en el menú | **Mis pendientes** › **Ver todos los pasos de compras** |
+| No veo Órdenes de compra en el menú | [Mostrá todos los pasos](/user-guide/flujo-de-compras#mostrar-los-pasos-que-no-aparecen). Lo hace quien configura el sistema |
 
 ## Cocina e impresión
 
