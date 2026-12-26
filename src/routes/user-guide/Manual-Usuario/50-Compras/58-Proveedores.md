@@ -31,7 +31,7 @@
 
    ![Menú Compras y pagos con la opción Proveedores resaltada, debajo del título Consultar](images/manual/50-compras/58-01-menu-proveedores.png)
 
-Arriba dice **Proveedores**. A la derecha está el botón verde **Nuevo Proveedor**. Si tu comercio usa **Mi red**, también ves **Buscar proveedores en PaxaPos**.
+Arriba dice **Proveedores**. A la derecha está el botón verde **Nuevo Proveedor**. Si tu organización usa **Mi red**, también ves **Buscar proveedores en PaxaPos**.
 
 Abajo está la lista con el **Rubro**, el **Nombre**, la **Conexión**, el **CUIT**, el **Correo Electrónico**, el **Teléfono**, el **Domicilio** y cuándo se **Creó**.
 

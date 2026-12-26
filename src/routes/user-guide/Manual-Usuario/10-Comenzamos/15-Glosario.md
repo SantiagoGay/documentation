@@ -71,7 +71,7 @@
 
 "Punto de venta" quiere decir tres cosas distintas:
 
-- **El punto de venta de ARCA**: el número que ARCA le da a tu comercio para hacer facturas electrónicas. Se carga en [Puntos de Venta (PDVs)](/user-guide/puntos-de-venta-pdv), después del [trámite en ARCA](/user-guide/punto-de-venta).
+- **El punto de venta de ARCA**: el número que ARCA le da a tu organización para hacer facturas electrónicas. Se carga en [Puntos de Venta (PDVs)](/user-guide/puntos-de-venta-pdv), después del [trámite en ARCA](/user-guide/punto-de-venta).
 - **PDV / Centro de costo**: un local o un sector de tu negocio, como _Sucursal Centro_ o _Cocina_. Separa gastos y deuda por área. Se crean en [Centros de Costo](/user-guide/centros-de-costo) y se ven en [Deuda con proveedores](/user-guide/deuda-con-proveedores#deuda-por-local-o-sector).
 - **El punto de venta de la factura de un proveedor**: el primer número de esa factura. Por ejemplo, _0001_ en _0001-00000557_. Es del proveedor, no tuyo. Se escribe al [cargar el gasto](/user-guide/cargar-gasto#paso-3-completa-lo-esencial).
 
