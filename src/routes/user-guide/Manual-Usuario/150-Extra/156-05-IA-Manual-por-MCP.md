@@ -20,18 +20,18 @@ https://doc.paxapos.com/mcp
 ```
 
 - **Es público:** no pide usuario ni contraseña, ni de PaxaPos ni de ningún otro lado.
-- **Solo lee el manual:** no ve los datos de tu comercio y no puede cambiar nada.
+- **Solo lee el manual:** no ve los datos de tu organización y no puede cambiar nada.
 - **Siempre al día:** cuando se actualiza el manual, el asistente lee la versión nueva.
 
 ---
 
-## 🔀 En qué se diferencia del conector de tu comercio
+## 🔀 En qué se diferencia del conector de tu organización
 
 <div id="diferencia"></div>
 
 PaxaPos tiene **dos tipos de conectores** para asistentes de IA. Son distintos y podés tener los dos agregados a la vez:
 
-|                           | Manual de PaxaPos (esta guía)           | Datos de tu comercio                                                                                                             |
+|                           | Manual de PaxaPos (esta guía)           | Datos de tu organización                                                                                                         |
 | ------------------------- | --------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------- |
 | Dirección                 | `https://doc.paxapos.com/mcp`           | `https://api.paxapos.com/mcp` (y uno por área)                                                                                   |
 | Para qué sirve            | Saber **cómo se hace** algo en PaxaPos. | Consultar y operar **tus datos**: ventas, stock, compras, caja, etc.                                                             |
@@ -39,7 +39,7 @@ PaxaPos tiene **dos tipos de conectores** para asistentes de IA. Son distintos y
 | ¿Puede modificar datos?   | No, solo lee el manual.                 | Sí, según los permisos de tu usuario y siempre que vos se lo pidas.                                                              |
 | Guía                      | Esta.                                   | [Claude](/user-guide/ia-conectar-claude), [ChatGPT](/user-guide/ia-conectar-chatgpt) o [Gemini](/user-guide/ia-conectar-gemini). |
 
-Ejemplo: con el del manual le preguntás _"¿cómo cargo una factura de proveedor?"_; con el de tu comercio le pedís _"¿qué facturas de proveedor tengo sin pagar?"_.
+Ejemplo: con el del manual le preguntás _"¿cómo cargo una factura de proveedor?"_; con el de tu organización le pedís _"¿qué facturas de proveedor tengo sin pagar?"_.
 
 ---
 
@@ -65,7 +65,7 @@ Elegí tu asistente. En todos los casos la dirección es la misma: `https://doc.
 
 ✅ **¡Listo!** Abrí un chat nuevo y preguntale cómo se hace algo en PaxaPos.
 
-> 💡 **Plan Free de Claude:** admite **un solo** conector personalizado. Si ya usás el de tu comercio, revisá tu plan en **Settings** → **Billing** antes de agregar este.
+> 💡 **Plan Free de Claude:** admite **un solo** conector personalizado. Si ya usás el de tu organización, revisá tu plan en **Settings** → **Billing** antes de agregar este.
 
 > 🧑‍💼 **En equipos (Claude Team o Enterprise):** los conectores personalizados los agrega un **Owner** de la organización en **Organization settings** → **Connectors** (**Add** → **Custom** → **Web**, con la URL `https://doc.paxapos.com/mcp`). Después cada miembro lo activa desde **Settings** → **Connectors**.
 
@@ -73,7 +73,7 @@ Elegí tu asistente. En todos los casos la dirección es la misma: `https://doc.
 
 <div id="chatgpt"></div>
 
-Necesitás una cuenta de ChatGPT que permita agregar apps MCP personalizadas. Es el mismo requisito que para el conector de tu comercio: lo explica [Antes de empezar](/user-guide/ia-conectar-chatgpt#requisitos) en la guía de ChatGPT.
+Necesitás una cuenta de ChatGPT que permita agregar apps MCP personalizadas. Es el mismo requisito que para el conector de tu organización: lo explica [Antes de empezar](/user-guide/ia-conectar-chatgpt#requisitos) en la guía de ChatGPT.
 
 1. Entrá a **ChatGPT** con tu cuenta.
 2. En el menú lateral, tocá **Plugins** y, arriba a la derecha, el botón **Add** (Agregar).
@@ -132,15 +132,15 @@ No abre el navegador ni pide iniciar sesión.
 
 <div id="problemas-comunes"></div>
 
-| ¿Qué te pasa?                                            | ¿Por qué puede ser?                                                                                 | ¿Cómo se soluciona?                                                                                                    |
-| -------------------------------------------------------- | --------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------- |
-| El asistente dice que la URL no es válida.               | La dirección está mal escrita o no empieza con `https://`.                                          | Copiá y pegá exactamente `https://doc.paxapos.com/mcp`.                                                                |
-| Me pide usuario y contraseña.                            | Pegaste la dirección del conector de tu comercio (`api.paxapos.com`), o en ChatGPT quedó **OAuth**. | Revisá que la dirección sea `https://doc.paxapos.com/mcp` y, en ChatGPT, elegí la opción sin autenticación.            |
-| El asistente responde sin usar el manual o sin link.     | El conector no está activo en esa conversación, o el pedido no deja claro que es sobre PaxaPos.     | Activalo en el chat (en Claude, desde el menú **+**) y nombralo en el pedido: _"Según el manual de PaxaPos, ..."_.     |
-| Le pregunto cuánto vendí y no sabe.                      | El manual explica cómo se usa PaxaPos, pero no tiene los datos de tu comercio.                      | Para tus datos, agregá el conector de tu comercio (ver [En qué se diferencia](#diferencia)).                           |
-| No encuentra el tema que busco.                          | El manual todavía no lo cubre, o el asistente lo buscó con otras palabras.                          | Preguntale de otra forma, con el nombre de la pantalla o del menú. Si no está en el manual, escribinos por soporte.    |
-| No puedo agregar otro conector personalizado en Claude.  | Tu plan de Claude no lo permite o alcanzaste el límite de conectores.                               | Revisá tu plan en **Settings** → **Billing**.                                                                          |
-| Abrí la dirección en el navegador y me muestra un error. | Es normal: la dirección es para el asistente, no para abrirla en el navegador.                      | Pegala en el asistente como se explica en el [Paso a paso](#paso-a-paso). El manual para leer está en doc.paxapos.com. |
+| ¿Qué te pasa?                                            | ¿Por qué puede ser?                                                                                     | ¿Cómo se soluciona?                                                                                                    |
+| -------------------------------------------------------- | ------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------- |
+| El asistente dice que la URL no es válida.               | La dirección está mal escrita o no empieza con `https://`.                                              | Copiá y pegá exactamente `https://doc.paxapos.com/mcp`.                                                                |
+| Me pide usuario y contraseña.                            | Pegaste la dirección del conector de tu organización (`api.paxapos.com`), o en ChatGPT quedó **OAuth**. | Revisá que la dirección sea `https://doc.paxapos.com/mcp` y, en ChatGPT, elegí la opción sin autenticación.            |
+| El asistente responde sin usar el manual o sin link.     | El conector no está activo en esa conversación, o el pedido no deja claro que es sobre PaxaPos.         | Activalo en el chat (en Claude, desde el menú **+**) y nombralo en el pedido: _"Según el manual de PaxaPos, ..."_.     |
+| Le pregunto cuánto vendí y no sabe.                      | El manual explica cómo se usa PaxaPos, pero no tiene los datos de tu organización.                      | Para tus datos, agregá el conector de tu organización (ver [En qué se diferencia](#diferencia)).                       |
+| No encuentra el tema que busco.                          | El manual todavía no lo cubre, o el asistente lo buscó con otras palabras.                              | Preguntale de otra forma, con el nombre de la pantalla o del menú. Si no está en el manual, escribinos por soporte.    |
+| No puedo agregar otro conector personalizado en Claude.  | Tu plan de Claude no lo permite o alcanzaste el límite de conectores.                                   | Revisá tu plan en **Settings** → **Billing**.                                                                          |
+| Abrí la dirección en el navegador y me muestra un error. | Es normal: la dirección es para el asistente, no para abrirla en el navegador.                          | Pegala en el asistente como se explica en el [Paso a paso](#paso-a-paso). El manual para leer está en doc.paxapos.com. |
 
 ---
 

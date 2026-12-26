@@ -73,7 +73,7 @@ Cada tarjeta tiene un título, un número grande y el botón **Ver**. Solo apare
 
 ---
 
-## ⚙️ Paso 3: Mostrá los pasos que tu comercio no usa
+## ⚙️ Paso 3: Mostrá los pasos que tu organización no usa
 
 <div id="paso-3-mostra-los-pasos-que-tu-comercio-no-usa"></div>
 
