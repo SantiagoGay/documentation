@@ -92,7 +92,7 @@ Al elegir una mercadería puede aparecer el recuadro **Sugerencia IA**, con el *
 
 En **Más opciones**, plegado, tenés:
 
-- **Recepción de esta orden**: si esta orden necesita que alguien reciba la mercadería, o no. Por defecto, **Como lo tiene el comercio**.
+- **Recepción de esta orden**: si esta orden necesita que alguien reciba la mercadería, o no. Por defecto, **Como lo tiene la organización**.
 - **Compartir por WhatsApp o copiar la orden**: si el proveedor tiene teléfono, abre WhatsApp con la orden escrita. Si no, la copia para que la pegues.
 
 ---
