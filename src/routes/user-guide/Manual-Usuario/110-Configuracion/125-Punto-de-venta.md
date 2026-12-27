@@ -27,13 +27,13 @@ Autorizás a PaxaPOS a hacer la facturación electrónica en tu nombre.
 
 🔹 Entrá a https://auth.afip.gob.ar/contribuyente/. También podés entrar desde www.afip.gob.ar, con el botón de acceso con clave fiscal.
 
-![Pantalla de ingreso a ARCA con clave fiscal](images/afip/1-Inicio-sesion.webp)
+![Ingreso a ARCA con clave fiscal: el campo CUIT/CUIL marcado y el botón Siguiente](images/afip/1-Ingreso-clave-fiscal.webp)
 
 🔹 Escribí tu **CUIT** y tocá **Siguiente**. Después escribí tu clave y tocá **Ingresar**.
 
 🔹 Abrí **Administrador de relaciones**. En algunas cuentas se llama "Administrador de Relaciones de Clave Fiscal".
 
-![Botón Administrador de relaciones en el menú principal de ARCA](images/afip/2-Administrador-relaciones.webp)
+![Menú principal de ARCA con el botón Administrador de relaciones marcado](images/afip/2-Menu-administrador-relaciones.webp)
 
 🔹 Si tenés más de un CUIT, ARCA te pide que elijas uno. Elegí el CUIT con el que vas a facturar.
 
@@ -43,7 +43,7 @@ Autorizás a PaxaPOS a hacer la facturación electrónica en tu nombre.
 
 🔹 Tocá **Nueva Relación**, el botón del medio. No toques "Adherir Servicio": ese se usa recién en el Paso 2.
 
-![Pantalla Administrador de Relaciones con los botones Adherir Servicio, Nueva Relación y Consultar](images/afip/3-Nueva-relacion.webp)
+![Administrador de Relaciones con el botón Nueva Relación marcado](images/afip/3-Boton-nueva-relacion.webp)
 
 🔹 Revisá que en **Representado** figure el CUIT con el que vas a facturar.
 
@@ -57,7 +57,7 @@ Autorizás a PaxaPOS a hacer la facturación electrónica en tu nombre.
 
 🔹 Tocá **ARCA** y después **WebServices**. No toques "Servicios Interactivos": ese se usa recién en el Paso 2.
 
-![Menú ARCA desplegado con las opciones Servicios Interactivos y WebServices](images/afip/5-Web-service.webp)
+![Menú ARCA desplegado con la opción WebServices marcada](images/afip/5-Menu-webservices.webp)
 
 🔹 En la lista, elegí **Facturación Electrónica**. Es la que sirve para las facturas A, B, C y M.
 
@@ -115,19 +115,19 @@ Creás el punto de venta que PaxaPOS va a usar para hacer tus facturas.
 
 🔹 Volvé a **Administrador de relaciones**.
 
-![Botón Administrador de relaciones en el menú principal de ARCA](images/afip/2-Administrador-relaciones.webp)
+![Menú principal de ARCA con el botón Administrador de relaciones marcado](images/afip/2-Menu-administrador-relaciones.webp)
 
 🔹 Tocá **Adherir Servicio**, el primer botón. Esta vez no es "Nueva Relación".
 
-![Pantalla Administrador de Relaciones con los botones Adherir Servicio, Nueva Relación y Consultar](images/afip/3-Nueva-relacion.webp)
+![Administrador de Relaciones con el botón Adherir Servicio marcado](images/afip/3-Boton-adherir-servicio.webp)
 
 🔹 Tocá **ARCA** y después **Servicios Interactivos**. Esta vez no es "WebServices".
 
-![Menú ARCA desplegado con las opciones Servicios Interactivos y WebServices](images/afip/5-Web-service.webp)
+![Menú ARCA desplegado con la opción Servicios Interactivos marcada](images/afip/5-Menu-servicios-interactivos.webp)
 
 🔹 En la lista, elegí **Administración de puntos de venta y domicilios**.
 
-![Servicio Administración de puntos de venta y domicilios en la lista](images/afip/10-Administrador-pdv.webp)
+![Lista de Servicios Interactivos con Administración de puntos de venta y domicilios marcado](images/afip/10-Lista-administracion-pdv.webp)
 
 🔹 Tocá **Confirmar**.
 
@@ -137,13 +137,19 @@ Creás el punto de venta que PaxaPOS va a usar para hacer tus facturas.
 
 🔹 Cerrá la sesión de ARCA y volvé a entrar en https://auth.afip.gob.ar/contribuyente/. Si no salís, el servicio nuevo no aparece.
 
-![Pantalla de ingreso a ARCA con clave fiscal](images/afip/1-Inicio-sesion.webp)
+![Ingreso a ARCA con clave fiscal: el campo CUIT/CUIL marcado y el botón Siguiente](images/afip/1-Ingreso-clave-fiscal.webp)
 
 🔹 En el buscador, escribí **Administración de puntos de venta y domicilios** y abrí el resultado.
 
 ![Buscador de ARCA con el servicio Administración de puntos de venta y domicilios](images/afip/9-Administrar-relaciones.webp)
 
-🔹 Elegí tu empresa y entrá a **A/B/M de Puntos de Venta**.
+🔹 Tocá el nombre de tu empresa.
+
+![Pantalla Seleccione la Empresa a representar](images/afip/11-Elegir-empresa.webp)
+
+🔹 Entrá a **A/B/M de puntos de venta / emisión**.
+
+![Menú Principal con el botón A/B/M de puntos de venta / emisión](images/afip/12-Menu-abm-pdv.webp)
 
 🔹 Si aparece un cartel, tocá **Cerrar**.
 
@@ -152,6 +158,8 @@ Creás el punto de venta que PaxaPOS va a usar para hacer tus facturas.
 <div id="crear-pvd"></div>
 
 🔹 Tocá **Agregar…**, debajo de la lista. Se abre un formulario.
+
+![Lista de puntos de venta con el botón Agregar abajo](images/afip/13-Boton-agregar-pdv.webp)
 
 🔹 Completá estos datos, pero **todavía no toques Aceptar**:
 
@@ -178,7 +186,7 @@ Creás el punto de venta que PaxaPOS va a usar para hacer tus facturas.
 
 ❌ **No elijas** ninguna que diga **Factura en Línea** ni **Bonos Fiscales**. Tienen nombres muy parecidos, pero no funcionan con PaxaPOS. "Factura en Línea" es para hacer las facturas a mano en la página de ARCA.
 
-![Formulario Alta de Punto de Venta con el campo Sistema marcado en rojo y el cartel No la dejes así](images/afip/11-abm-sistema.webp)
+![Formulario Alta de Punto de Venta con el campo Sistema marcado en rojo y el cartel No la dejes así](images/afip/14-Formulario-sistema.webp)
 _La opción que se ve en esta foto **no** es la correcta. Cambiala por la de la tabla._
 
 ¿Tu caso no está en la tabla? Consultá a tu contador antes de crear el punto de venta.
