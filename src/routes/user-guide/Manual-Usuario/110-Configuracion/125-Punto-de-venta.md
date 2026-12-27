@@ -78,7 +78,7 @@ Si hacés otro tipo de factura, el servicio es otro:
 
 🔹 Escribí este CUIT, sin guiones, y tocá **Buscar**: `20303683268`
 
-![CUIT del representante escrito, con el nombre Vilar Alejandro Ernesto al lado](images/afip/7-Representante.webp)
+![CUIT del representante escrito, con el nombre Vilar Alejandro Ernesto al lado](images/afip/7-Representante-cuit.webp)
 
 🔹 Revisá que al lado aparezca **VILAR ALEJANDRO ERNESTO**, el representante de PaxaPOS. Si aparece otro nombre, volvé a escribir el CUIT.
 
@@ -181,7 +181,7 @@ Creás el punto de venta que PaxaPOS va a usar para hacer tus facturas.
 ![Formulario Alta de Punto de Venta con el campo Sistema marcado en rojo y el cartel No la dejes así](images/afip/11-abm-sistema.webp)
 _La opción que se ve en esta foto **no** es la correcta. Cambiala por la de la tabla._
 
-¿Tu caso no está en la tabla? [Consultanos](#notificar-soporte) antes de crear el punto de venta.
+¿Tu caso no está en la tabla? Consultá a tu contador antes de crear el punto de venta.
 
 ### Aceptá y revisá
 
@@ -193,7 +193,7 @@ _La opción que se ve en esta foto **no** es la correcta. Cambiala por la de la 
 
 🔹 ARCA te da un PDF con el alta. Guardalo y anotá el **número** del punto de venta: los vas a necesitar.
 
-> ✅ **¡Terminaste los 2 pasos en ARCA!** Ahora **[avisanos por WhatsApp →](#notificar-soporte)**
+> ✅ **¡Terminaste los 2 pasos en ARCA!** Ahora **[cargá el punto de venta en PaxaPOS →](/user-guide/puntos-de-venta-pdv)**
 
 ### ¿Ya lo creaste con otro Sistema?
 
@@ -205,26 +205,7 @@ Tiene arreglo. El Sistema no se puede cambiar, así que hay que crear otro punto
 
 🔹 Esta vez, elegí el Sistema de [la tabla](#elegir-sistema).
 
-🔹 Avisanos con el número **nuevo**, no con el anterior.
-
----
-
-## 📞 Cuando termines los 2 pasos, avisanos
-
-<div id="notificar-soporte"></div>
-
-Sin tu aviso **no vas a poder facturar**, aunque hayas hecho todo bien en ARCA.
-
-- **WhatsApp:** <a href="{{WHATSAPP_URL}}?text=Hola!%20Ya%20hice%20los%202%20pasos%20en%20ARCA%20y%20necesito%20que%20configuren%20mi%20punto%20de%20venta.%20Mi%20CUIT%20es:%20__%20El%20n%C3%BAmero%20de%20punto%20de%20venta%20es:%20__%20El%20nombre%20de%20fantas%C3%ADa%20es:%20__%20El%20Sistema%20que%20eleg%C3%AD%20es:%20__" target="_blank">{{WHATSAPP_DISPLAY}}</a> _(se abre el chat con el mensaje ya escrito)_
-
-Completá el mensaje con estos datos:
-
-- **CUIT** de la organización.
-- **Número** del punto de venta. Por ejemplo: _3_.
-- **Nombre Fantasía** que le pusiste. Por ejemplo: _Factura Electrónica_.
-- **Sistema** que elegiste, copiado tal cual aparece en ARCA.
-
-Lo configuramos en **24 a 48 horas hábiles**.
+🔹 En PaxaPOS, [cargá el número](/user-guide/puntos-de-venta-pdv) **nuevo**, no el anterior.
 
 ---
 
@@ -242,5 +223,5 @@ Lo configuramos en **24 a 48 horas hábiles**.
 <div id="necesitas-ayuda"></div>
 
 - **Dudas fiscales** (tu condición, qué facturas hacés): consultá a tu contador.
-- **Dudas con estos pasos o con PaxaPOS:** escribinos por [WhatsApp](#notificar-soporte).
+- **Dudas con estos pasos o con PaxaPOS:** consultá a soporte.
 - **Problemas con la página o la clave fiscal:** consultá a ARCA.
